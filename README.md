@@ -16,7 +16,7 @@
 | **Robot Inventor** | [Set robots (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **EV3** | [Home set (31313)](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set (45544)](#ev3-education-set) |
 | **NXT** | [NXT 2.0 set (8547)](#nxt-20-set-8547) · [NXT 1.0 set (8527)](#nxt-10-set-8527) |
-| **RCX** | Coming soon |
+| **RCX** | [RIS 1.0 set (9719)](#rcx) |
 | **SPIKE Prime** | [Units (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
@@ -168,7 +168,15 @@ The four robots of set 8527, with PDF building instructions and guides. **[See e
 
 ## RCX
 
-Coming soon.
+The six models of the Robotics Invention System 1.0 (9719), with PDF building instructions and videos. **[See every model →](Lego%20RCX%201.0)**
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>2 models</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>2 models</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>2 models</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
 ## SPIKE Prime
 
@@ -210,6 +218,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 1.0/`, `Lego RCX 1.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

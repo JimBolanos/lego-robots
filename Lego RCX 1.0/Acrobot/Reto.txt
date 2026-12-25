@@ -1,0 +1,5 @@
+Acrobot
+
+Acrobot 1: Quickly turns left and right. Even does "wheelies." Requires two motors.
+
+Acrobot 2: Moves fast and flips upside down. Requires two motors.

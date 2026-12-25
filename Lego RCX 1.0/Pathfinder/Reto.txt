@@ -1,0 +1,5 @@
+Pathfinder
+
+Pathfinder 1: Quickly turns left and right. Requires two motors.
+
+Pathfinder 2: Slowly turns left and right. Requires two motors.

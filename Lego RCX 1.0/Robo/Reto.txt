@@ -1,0 +1,5 @@
+Robo
+
+Robo 1: Slowly moves back and forth. Requires one motor.
+
+Robo 2: Slowly rotates in one direction. Requires one motor.
