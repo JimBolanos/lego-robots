@@ -4,8 +4,6 @@
 
 **LEGO® MINDSTORMS® Droid Developer Kit (9748)**, 1999: the building animations and MicroScout demo videos of the CD-ROM.
 
-<p align="center"><img src="../assets/strip-droid.png" width="70%" alt="MicroScout"></p>
-
 > 🎬 The videos are `.webm` files: click one, **Download raw file**, and open it with [VLC](https://www.videolan.org/vlc/), Chrome, Edge or Firefox.
 
 <table><tr>
@@ -14,10 +12,6 @@
 <td align="center" valign="top" width="25%"><a href="#bot-frames"><img src="Frames/Frame%20V.png" height="120" alt="Frames"></a><br><a href="#bot-frames"><b>Frames</b></a><br><sub>3 building videos</sub></td>
 <td align="center" valign="top" width="25%"><a href="#bot-modules"><img src="Modules/Module%207.png" height="120" alt="Modules"></a><br><a href="#bot-modules"><b>Modules</b></a><br><sub>7 building videos</sub></td>
 </tr></table>
-
-## The MicroScout
-
-<p align="center"><img src="MicroScout.png" width="70%" alt="MicroScout: light sensor, display, control buttons and motor output"></p>
 
 <a name="bot-r2-d2"></a>
 
@@ -101,4 +95,4 @@ The MicroScout has its programs built in (1 to 7, and P), so there are no progra
 
 ## Credits
 
-LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which owns these animations and videos. The MicroScout photos and diagram belong to their authors. Star Wars is a trademark of Lucasfilm Ltd. This project is not affiliated with or endorsed by either company.
+LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which owns these animations and videos. Star Wars is a trademark of Lucasfilm Ltd. This project is not affiliated with or endorsed by either company.

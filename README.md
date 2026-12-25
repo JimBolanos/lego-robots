@@ -30,8 +30,6 @@
 
 R2-D2 and the MicroScout droids, with building videos, PDF steps and program videos. **[See every model →](Lego%20Droid%20Developer%20Kit)**
 
-<a href="Lego%20Droid%20Developer%20Kit"><img src="assets/strip-droid.png" width="70%" alt="MicroScout"></a>
-
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><img src="Lego%20Droid%20Developer%20Kit/R2-D2/R2-D2%20-%20sequence%20A.png" height="120" alt="R2-D2"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><b>R2-D2</b></a><br><sub>4 building videos</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><img src="Lego%20Droid%20Developer%20Kit/MicroScout%20Droid/Body.png" height="120" alt="MicroScout Droid"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><b>MicroScout Droid</b></a><br><sub>5 building videos</sub></td>
