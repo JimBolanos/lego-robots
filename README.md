@@ -14,7 +14,7 @@
 
 | Brick | Go to |
 |---|---|
-| **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit) |
+| **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit)<br>[LEGO MINDSTORMS Star Wars Dark Side Developer Kit (9754)](#dark-side-developer-kit) |
 | **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
@@ -40,9 +40,40 @@ R2-D2 and the MicroScout droids, with building videos, PDF steps and program vid
 **Plus models**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Battle Droid on STAP</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Battle Droid on STAP</b></a><br><sub>Plus model · video<br>Instructions by Arturo Moncada-Torres</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Submarine</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Piranha</b></a><br><sub>Plus model · video</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+<a name="dark-side-developer-kit"></a>
+
+## LEGO MINDSTORMS Star Wars Dark Side Developer Kit (9754)
+
+Three Constructopedia books with the MicroScout models, plus step-by-step AAT instructions by Arturo Moncada-Torres. **[See every model →](Lego%20Dark%20Side%20Developer%20Kit)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/L-8GO%20Navigator.png" height="120" alt="L-8GO Navigator"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>L-8GO Navigator</b></a><br><sub>Book 1, page 14</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Micro%20Walker.png" height="120" alt="Micro Walker"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Micro Walker</b></a><br><sub>Book 1, page 36</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Droid%20Starfighter.png" height="120" alt="Droid Starfighter"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Droid Starfighter</b></a><br><sub>Book 1, page 38</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Stomper.png" height="120" alt="Stomper"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Stomper</b></a><br><sub>Book 1, page 52</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Destroyer%20Droid.png" height="120" alt="Destroyer Droid"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Destroyer Droid</b></a><br><sub>Book 2, page 8</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Stepper.png" height="120" alt="Stepper"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Stepper</b></a><br><sub>Book 2, page 42</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/X-Walker.png" height="120" alt="X-Walker"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>X-Walker</b></a><br><sub>Book 2, page 54</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/AT-AT.png" height="120" alt="AT-AT"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>AT-AT</b></a><br><sub>Book 3, page 24</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Trade%20Federation%20AAT.png" height="120" alt="Trade Federation AAT"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Trade Federation AAT</b></a><br><sub>Book 3, page 56</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><img src="Lego%20Dark%20Side%20Developer%20Kit/Models/Swamp%20Creature.png" height="120" alt="Swamp Creature"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-models"><b>Swamp Creature</b></a><br><sub>Book 3, page 62</sub></td>
+</tr>
+</table>
+
+<table><tr>
+<td align="center" valign="top" width="100%"><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-aat"><img src="Lego%20Dark%20Side%20Developer%20Kit/AAT%20Battle%20Tank.png" height="120" alt="AAT Battle Tank"></a><br><a href="Lego%20Dark%20Side%20Developer%20Kit/README.md#bot-aat"><b>AAT Battle Tank</b></a><br><sub>Instructions by Arturo Moncada-Torres</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -303,6 +334,8 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 ## License
 
 [MIT](LICENSE) for my own code.
+
+Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres).
 
 The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
