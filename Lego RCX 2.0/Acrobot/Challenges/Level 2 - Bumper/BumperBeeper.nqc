@@ -1,0 +1,83 @@
+// BumperBeeper
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+void bb_Backward(const int l, const int r, int t)
+{
+  Rev(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_SpinRight(const int l, const int r, int t)
+{
+  Fwd(l);
+  Rev(r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+task TouchWatcher0()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 1));
+    until (touch1 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        repeat (5)
+        {
+          PlaySound(SOUND_CLICK);
+          bb_Backward(OUT_A, OUT_C, 10);
+        }
+        bb_SpinRight(OUT_A, OUT_C, 100);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  SetPriority(8);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      while (true)
+      {
+        bb_Forward(OUT_A, OUT_C, 100);
+      }
+      done = 1;
+    }
+  }
+}

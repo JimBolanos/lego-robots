@@ -1,0 +1,37 @@
+// CatcDunk
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define s1  SENSOR_1
+
+task w1()
+{
+  while (true)
+  {
+    until (!(s1 >= 36 && s1 <= 100));
+    until (s1 >= 36 && s1 <= 100);
+    OnFor(OUT_C, 100);
+    Wait(100);
+    OnFor(OUT_B, 60);
+    Toggle(OUT_B + OUT_C);
+    OnFor(OUT_B + OUT_C, 100);
+    Toggle(OUT_B + OUT_C);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start w1;
+  Fwd(OUT_B);
+  Fwd(OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 7);
+}

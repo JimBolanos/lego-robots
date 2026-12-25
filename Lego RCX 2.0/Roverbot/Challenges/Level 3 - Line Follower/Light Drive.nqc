@@ -1,0 +1,75 @@
+// Light Drive
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define light2  SENSOR_2
+
+int LightNear;
+int LightFar;
+int myBrightness;
+
+void bb_Backward(const int l, const int r, int t)
+{
+  Rev(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  LightNear = 0;
+  LightFar = 0;
+  myBrightness = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  SetUserDisplay(light2, 0);
+  LightNear = (light2*10);
+  LightNear += 200;
+  LightFar = (light2*10);
+  LightFar += 100;
+  until (light2 >= (LightNear / 10) && light2 <= 100);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      while (true)
+      {
+        myBrightness = (light2*10);
+        if (myBrightness >= LightNear && myBrightness <= 1000)
+        {
+          bb_Backward(OUT_A, OUT_C, 10);
+        }
+        else
+        {
+          if (myBrightness >= LightFar && myBrightness <= LightNear)
+          {
+            Off(OUT_A + OUT_B + OUT_C);
+          }
+          else
+          {
+            bb_Forward(OUT_A, OUT_C, 10);
+          }
+        }
+      }
+      done = 1;
+    }
+  }
+}

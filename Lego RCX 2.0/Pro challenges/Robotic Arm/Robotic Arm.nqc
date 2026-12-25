@@ -1,0 +1,167 @@
+// Robotic Arm
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+#define light3  SENSOR_3
+#define DARK    40    // light reading that counts as dark
+
+int LeftRight;
+int counter1;
+
+void bb_LowerArm(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_RaiseArm(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_RotateLeft(const int m, int t)
+{
+  Rev(m);
+  OnFor(m, t);
+}
+
+void bb_RotateRight(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+task variableWatcher0()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 > 0));
+    until (counter1 > 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+      {
+        if (LeftRight == 10)
+        {
+          bb_RotateRight(OUT_C, 200);
+          do
+          {
+            bb_LowerArm(OUT_A, 100);
+          } while (!(touch1 == 1));
+          Off(OUT_A + OUT_B + OUT_C);
+          bb_RotateLeft(OUT_C, 250);
+        }
+        else
+        {
+          bb_RotateLeft(OUT_C, 200);
+          do
+          {
+            bb_LowerArm(OUT_A, 100);
+          } while (!(touch1 == 1));
+          Off(OUT_A + OUT_B + OUT_C);
+          bb_RotateRight(OUT_C, 250);
+        }
+        do
+        {
+          bb_RaiseArm(OUT_A, 100);
+        } while (!(touch1 == 1));
+        Off(OUT_A + OUT_B + OUT_C);
+        bb_RotateRight(OUT_C, 500);
+        bb_LowerArm(OUT_A, 100);
+        do
+        {
+          bb_LowerArm(OUT_A, 100);
+        } while (!(touch1 == 1));
+        Off(OUT_A + OUT_B + OUT_C);
+        PlaySound(SOUND_FAST_UP);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_LIGHT);
+  LeftRight = 0;
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start variableWatcher0;
+  SetPriority(8);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A)
+    {
+      do
+      {
+        bb_RaiseArm(OUT_A, 100);
+      } while (!(touch1 == 1));
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      Off(OUT_A + OUT_B + OUT_C);
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A)
+    {
+      bb_LowerArm(OUT_A, 250);
+      done = 1;
+    }
+  }
+  // rcx_Calibrate(3,4)  (sensor calibration: adjust BRIGHT and DARK instead)
+  // calibrate (Light3)  (sensor calibration: adjust BRIGHT and DARK instead)
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      do
+      {
+        LeftRight = 10;
+        bb_RotateLeft(OUT_C, 500);
+        LeftRight = 0;
+        bb_RotateRight(OUT_C, 500);
+        Wait(100);
+      } while (!(light3 < DARK));
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      Off(OUT_A + OUT_B + OUT_C);
+      done = 1;
+    }
+  }
+  counter1 += 10;
+}

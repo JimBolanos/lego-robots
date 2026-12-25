@@ -1,0 +1,117 @@
+// prog2
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+#define touch3  SENSOR_3
+
+task TouchWatcher0()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 1));
+    until (touch1 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        Off(OUT_A);
+        done = 1;
+      }
+    }
+  }
+}
+
+task TouchWatcher1()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 0));
+    until (touch1 == 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        On(OUT_A);
+        done = 1;
+      }
+    }
+  }
+}
+
+task TouchWatcher2()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch3 == 1));
+    until (touch3 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        Off(OUT_C);
+        done = 1;
+      }
+    }
+  }
+}
+
+task TouchWatcher3()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch3 == 0));
+    until (touch3 == 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        On(OUT_C);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start TouchWatcher1;
+  start TouchWatcher2;
+  start TouchWatcher3;
+  SetPriority(8);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      SetPower(OUT_A + OUT_C, 7);
+      Fwd(OUT_A + OUT_C);
+      On(OUT_A + OUT_C);
+      done = 1;
+    }
+  }
+}

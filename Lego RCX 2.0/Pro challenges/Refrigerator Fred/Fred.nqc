@@ -1,0 +1,103 @@
+// Fred
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define light3  SENSOR_3
+#define BRIGHT  55    // light reading that counts as bright
+#define DARK    40    // light reading that counts as dark
+
+int DarkLevel;
+int counter2;
+int BrightLevel;
+int counter1;
+
+void bb_LowerGlasses(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_RaiseGlasses(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+task LightWatcher0()
+{
+  int done;
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light3 < DARK));
+    until (light3 < DARK);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        DarkLevel = (light3*10);
+        DarkLevel += 50;
+        bb_RaiseGlasses(OUT_C, 100);
+        until (light3 > (DarkLevel / 10));
+        Wait(50);
+        PlaySound(SOUND_DOWN);
+        bb_LowerGlasses(OUT_C, 100);
+        counter1 += 10;
+        done = 1;
+      }
+    }
+  }
+}
+
+task LightWatcher1()
+{
+  int done;
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light3 > BRIGHT));
+    until (light3 > BRIGHT);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        BrightLevel = (light3*10);
+        BrightLevel -= 50;
+        Wait(50);
+        PlaySound(SOUND_DOWN);
+        bb_LowerGlasses(OUT_C, 100);
+        until (light3 < (BrightLevel / 10));
+        counter1 += 10;
+        bb_RaiseGlasses(OUT_C, 100);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_3, SENSOR_LIGHT);
+  DarkLevel = 0;
+  counter2 = 0;
+  BrightLevel = 0;
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start LightWatcher0;
+  start LightWatcher1;
+  SetPriority(8);
+  SetUserDisplay(counter1, 1);
+}

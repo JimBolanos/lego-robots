@@ -1,0 +1,98 @@
+// Blink Control
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define light2  SENSOR_2
+#define BRIGHT  55    // light reading that counts as bright
+
+int counter1;
+
+void bb_MoveArm(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void bb_RotateLeft(const int m, int t)
+{
+  Rev(m);
+  OnFor(m, t);
+}
+
+void bb_RotateRight(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+task LightWatcher0()
+{
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light2 > BRIGHT));
+    until (light2 > BRIGHT);
+    until (!(light2 > BRIGHT));
+    counter1 += 10;
+    ClearTimer(0);
+  }
+}
+
+task TimerWatcher1()
+{
+  int done;
+  SetPriority(8);
+  while (true)
+  {
+    until (!(Timer(0) > 10));
+    until (Timer(0) > 10);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        if (counter1 == 10)
+        {
+          bb_RotateLeft(OUT_C, 100);
+        }
+        else
+        {
+          if (counter1 == 20)
+          {
+            bb_RotateRight(OUT_C, 100);
+          }
+          else
+          {
+            if (counter1 == 30)
+            {
+              bb_MoveArm(OUT_A, 200);
+            }
+            else
+            {
+            }
+          }
+        }
+        counter1 = 0;
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start LightWatcher0;
+  start TimerWatcher1;
+  SetPriority(8);
+  SetUserDisplay(counter1, 1);
+}

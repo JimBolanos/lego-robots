@@ -1,0 +1,61 @@
+// Pitchcrt
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define s2  SENSOR_2
+
+int counter1;
+
+task w1()
+{
+  while (true)
+  {
+    until (!(s2 >= 0 && s2 <= 35));
+    until (s2 >= 0 && s2 <= 35);
+    counter1 += 10;
+  }
+}
+
+task w2()
+{
+  while (true)
+  {
+    until (!(counter1 == 10));
+    until (counter1 == 10);
+    PlaySound(SOUND_DOUBLE_BEEP);
+    OnFor(OUT_A, 10);
+  }
+}
+
+task w3()
+{
+  while (true)
+  {
+    until (!(counter1 == 20));
+    until (counter1 == 20);
+    PlaySound(SOUND_DOWN);
+    OnFor(OUT_C, 10);
+    counter1 = 0;
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start w1;
+  start w2;
+  start w3;
+  Fwd(OUT_A);
+  Fwd(OUT_C);
+  counter1 = 0;
+  SetPower(OUT_A + OUT_C, 4);
+}

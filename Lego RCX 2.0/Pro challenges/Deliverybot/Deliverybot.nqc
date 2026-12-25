@@ -1,0 +1,194 @@
+// Deliverybot
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch3  SENSOR_3
+#define light1  SENSOR_1
+#define touch2  SENSOR_2
+#define DARK    40    // light reading that counts as dark
+
+int myBrightness;
+int LoadTime;
+int counter1;
+
+void bb_BackTurn(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_GoForward(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_Load(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_Unload(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+task TouchWatcher0()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch3 == 1));
+    until (touch3 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        bb_BackTurn(OUT_C, 100);
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher1()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 > 0));
+    until (counter1 > 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        bb_Unload(OUT_A, 500);
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher2()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 > 0));
+    until (counter1 > 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_C)
+      {
+        bb_BackTurn(OUT_C, 500);
+        repeat (3)
+        {
+          PlaySound(SOUND_FAST_UP);
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  SetSensor(SENSOR_2, SENSOR_TOUCH);
+  myBrightness = 0;
+  LoadTime = 0;
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start variableWatcher1;
+  start variableWatcher2;
+  SetPriority(8);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      do
+      {
+        bb_GoForward(OUT_C, 100);
+      } while (!(light1 < DARK));
+      done = 1;
+    }
+  }
+  PlaySound(SOUND_DOWN);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      bb_GoForward(OUT_C, 20);
+      done = 1;
+    }
+  }
+  ClearTimer(0);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A)
+    {
+      do
+      {
+        bb_Load(OUT_A, 100);
+      } while (!(touch2 == 1));
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      Off(OUT_A + OUT_B + OUT_C);
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      bb_BackTurn(OUT_C, 500);
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      bb_GoForward(OUT_C, 1000);
+      done = 1;
+    }
+  }
+  counter1 += 10;
+}

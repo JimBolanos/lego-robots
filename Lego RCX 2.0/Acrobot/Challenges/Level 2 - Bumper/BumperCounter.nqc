@@ -1,0 +1,145 @@
+// BumperCounter
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+int counter1;
+
+void bb_Backward(const int l, const int r, int t)
+{
+  Rev(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_Dance(const int l, const int r, int n, int t)
+{
+  repeat (n)
+  {
+    Fwd(l + r);  On(l + r);  Wait(t);
+    Rev(l + r);  Wait(t);  Wait(t);
+    Fwd(l + r);  Wait(t);  Wait(t);
+    Rev(l + r);  Wait(t);
+    Fwd(l);  Rev(r);  Wait(t);
+    Fwd(r);  Rev(l);  Wait(t);  Wait(t);
+    Fwd(l);  Rev(r);  Wait(t);  Wait(t);
+    Fwd(r);  Rev(l);  Wait(t);
+    Off(l + r);
+  }
+}
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_PlayNote(const int f, const int t, int p)
+{
+  PlayTone(f, t);
+  Wait(p);
+}
+
+void bb_SpinRight(const int l, const int r, int t)
+{
+  Fwd(l);
+  Rev(r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void ACROSONG()
+{
+  bb_PlayNote(659, 20, 20);
+  bb_PlayNote(831, 20, 20);
+  bb_PlayNote(988, 20, 20);
+  bb_PlayNote(831, 20, 20);
+  bb_PlayNote(659, 20, 20);
+}
+
+task TouchWatcher0()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 1));
+    until (touch1 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        if (counter1 == 50)
+        {
+        }
+        else
+        {
+          counter1 += 10;
+          bb_Backward(OUT_A, OUT_C, 100);
+          bb_SpinRight(OUT_A, OUT_C, 100);
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher1()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 == 50));
+    until (counter1 == 50);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        bb_Backward(OUT_A, OUT_C, 50);
+        ACROSONG();
+        bb_Dance(OUT_A, OUT_C, 1, 25);
+        counter1 = 0;
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start variableWatcher1;
+  SetPriority(8);
+  SetUserDisplay(counter1, 1);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      while (true)
+      {
+        bb_Forward(OUT_A, OUT_C, 100);
+      }
+      done = 1;
+    }
+  }
+}

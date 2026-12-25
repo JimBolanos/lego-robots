@@ -1,0 +1,189 @@
+// Security Vault
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define light3  SENSOR_3
+#define touch1  SENSOR_1
+
+int TrayStatus;
+int FrontCode;
+int RearCode;
+int CodeCount;
+int BrightWhite;
+int DarkLine;
+
+void bb_CloseDoor(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_OpenDoor(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_TrayIn(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_TrayOut(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+task LightWatcher0()
+{
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light3 >= (BrightWhite / 10) && light3 <= 100));
+    until (light3 >= (BrightWhite / 10) && light3 <= 100);
+    ClearTimer(0);
+  }
+}
+
+task LightWatcher1()
+{
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light3 >= 0 && light3 <= (DarkLine / 10)));
+    until (light3 >= 0 && light3 <= (DarkLine / 10));
+    if (DarkLine == 0)
+    {
+    }
+    else
+    {
+      CodeCount += 10;
+    }
+  }
+}
+
+task TimerWatcher2()
+{
+  int done;
+  SetPriority(8);
+  while (true)
+  {
+    until (!(Timer(0) > 20));
+    until (Timer(0) > 20);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+      {
+        if (TrayStatus == 0)
+        {
+          if (CodeCount == FrontCode)
+          {
+            bb_OpenDoor(OUT_A, 100);
+            bb_TrayOut(OUT_C, 50);
+            do
+            {
+              bb_TrayOut(OUT_C, 10);
+            } while (!(touch1 == 1));
+            Off(OUT_A + OUT_B + OUT_C);
+            TrayStatus = 10;
+            CodeCount = 0;
+          }
+          else
+          {
+            if (CodeCount == RearCode)
+            {
+              bb_TrayIn(OUT_C, 50);
+              do
+              {
+                bb_TrayIn(OUT_C, 10);
+              } while (!(touch1 == 1));
+              Off(OUT_A + OUT_B + OUT_C);
+              TrayStatus = -10;
+              CodeCount = 0;
+            }
+            else
+            {
+              if (CodeCount > 0)
+              {
+                PlaySound(SOUND_LOW_BEEP);
+                CodeCount = 0;
+              }
+              else
+              {
+              }
+            }
+          }
+        }
+        else
+        {
+          if (TrayStatus > 0)
+          {
+            bb_TrayIn(OUT_C, 50);
+            do
+            {
+              bb_TrayIn(OUT_C, 10);
+            } while (!(touch1 == 1));
+            Off(OUT_A + OUT_B + OUT_C);
+            bb_CloseDoor(OUT_A, 100);
+            TrayStatus = 0;
+            CodeCount = 0;
+          }
+          else
+          {
+            bb_TrayOut(OUT_C, 50);
+            do
+            {
+              bb_TrayOut(OUT_C, 10);
+            } while (!(touch1 == 1));
+            Off(OUT_A + OUT_B + OUT_C);
+            TrayStatus = 0;
+            CodeCount = 0;
+          }
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_3, SENSOR_LIGHT);
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  TrayStatus = 0;
+  FrontCode = 0;
+  RearCode = 0;
+  CodeCount = 0;
+  BrightWhite = 0;
+  DarkLine = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start LightWatcher0;
+  start LightWatcher1;
+  start TimerWatcher2;
+  SetPriority(8);
+  SetUserDisplay(CodeCount, 1);
+  BrightWhite = (light3*10);
+  BrightWhite += 50;
+  DarkLine = (light3*10);
+  DarkLine -= 20;
+  FrontCode = 30;
+  RearCode = 50;
+}

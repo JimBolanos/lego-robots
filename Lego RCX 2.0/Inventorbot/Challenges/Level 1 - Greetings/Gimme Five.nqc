@@ -1,0 +1,87 @@
+// Gimme Five
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+int counter1;
+
+void bb_MoveArm(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void bb_PlayNote(const int f, const int t, int p)
+{
+  PlayTone(f, t);
+  Wait(p);
+}
+
+task TouchWatcher0()
+{
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 0));
+    until (touch1 == 0);
+    counter1 += 10;
+  }
+}
+
+task variableWatcher1()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 > 0));
+    until (counter1 > 0);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        bb_MoveArm(OUT_A, 400);
+        counter1 = 0;
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher2()
+{
+  SetPriority(2);
+  while (true)
+  {
+    until (!(counter1 > 0));
+    until (counter1 > 0);
+    repeat (3)
+    {
+      bb_PlayNote(659, 20, 20);
+      bb_PlayNote(831, 20, 20);
+      bb_PlayNote(988, 20, 20);
+      bb_PlayNote(831, 20, 20);
+    }
+    bb_PlayNote(659, 80, 80);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start variableWatcher1;
+  start variableWatcher2;
+  SetPriority(8);
+}

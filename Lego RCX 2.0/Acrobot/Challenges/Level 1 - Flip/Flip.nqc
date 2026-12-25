@@ -1,0 +1,45 @@
+// Flip
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+void bb_Backward(const int l, const int r, int t)
+{
+  Rev(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+task main()
+{
+  int done;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      while (true)
+      {
+        bb_Forward(OUT_A, OUT_C, 100);
+        bb_Backward(OUT_A, OUT_C, 100);
+      }
+      done = 1;
+    }
+  }
+}

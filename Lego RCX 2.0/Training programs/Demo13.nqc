@@ -1,0 +1,25 @@
+// Demo13
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+int MyTone;
+
+task main()
+{
+  MyTone = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  MyTone = 270;
+  repeat (5)
+  {
+    MyTone = ((MyTone / 10) * 20) + ((MyTone - (10 * (MyTone / 10))) * 20 / 10);
+    PlayTone((MyTone/10), 100);
+    Wait(100);
+  }
+}

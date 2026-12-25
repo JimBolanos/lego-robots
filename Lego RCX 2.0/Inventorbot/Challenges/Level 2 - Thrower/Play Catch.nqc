@@ -1,0 +1,50 @@
+// Play Catch
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+void bb_MoveArm(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void bb_RotateLeft(const int m, int t)
+{
+  Rev(m);
+  OnFor(m, t);
+}
+
+void bb_RotateRight(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+task main()
+{
+  int done;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  Wait(100);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      repeat (5)
+      {
+        bb_RotateLeft(OUT_C, (1 + Random(9)) * 10);
+        bb_MoveArm(OUT_A, (1 + Random(9)) * 10);
+        bb_RotateRight(OUT_C, (1 + Random(9)) * 10);
+        bb_MoveArm(OUT_A, 30);
+      }
+      done = 1;
+    }
+  }
+}

@@ -1,0 +1,92 @@
+// CollDunk
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define s1  SENSOR_1
+#define s3  SENSOR_3
+
+int counter1;
+
+task w1()
+{
+  while (true)
+  {
+    until (!(s3 == 1));
+    until (s3 == 1);
+    Rev(OUT_A);
+    Wait(100);
+    Fwd(OUT_A);
+  }
+}
+
+task w2()
+{
+  while (true)
+  {
+    until (!(s1 >= 50 && s1 <= 58));
+    until (s1 >= 50 && s1 <= 58);
+    if (counter1 == 0)
+    {
+      counter1 += 10;
+    }
+  }
+}
+
+task w3()
+{
+  while (true)
+  {
+    until (!(counter1 == 10));
+    until (counter1 == 10);
+    Off(OUT_A);
+    PlaySound(SOUND_DOWN);
+    Wait(30);
+    Fwd(OUT_C);
+    OnFor(OUT_C, 30);
+    On(OUT_A);
+    counter1 += 10;
+  }
+}
+
+task w4()
+{
+  while (true)
+  {
+    until (!(counter1 == 20));
+    until (counter1 == 20);
+    until (s1 >= 0 && s1 <= 36);
+    PlaySound(SOUND_UP);
+    Off(OUT_A);
+    Rev(OUT_B);
+    OnFor(OUT_B, 30);
+    Fwd(OUT_B);
+    OnFor(OUT_B, 30);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start w1;
+  start w2;
+  start w3;
+  start w4;
+  counter1 = 0;
+  SetPower(OUT_A + OUT_B, 7);
+  SetPower(OUT_C, 0);
+  Fwd(OUT_A);
+  Fwd(OUT_B);
+  Rev(OUT_C);
+  OnFor(OUT_B + OUT_C, 30);
+  On(OUT_A);
+}

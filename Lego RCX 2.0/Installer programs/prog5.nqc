@@ -1,0 +1,56 @@
+// prog5
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+task touchWatcher0()
+{
+  int done;
+  SetPriority(5);
+  while (true)
+  {
+    until (!(touch1 == 1));
+    until (touch1 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        Toggle(OUT_A + OUT_C);
+        Wait(100);
+        Toggle(OUT_A);
+        Wait(50);
+        Toggle(OUT_C);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  SetPriority(8);
+  start touchWatcher0;
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      SetPower(OUT_A + OUT_C, 7);
+      Fwd(OUT_A + OUT_C);
+      On(OUT_A + OUT_C);
+      done = 1;
+    }
+  }
+}

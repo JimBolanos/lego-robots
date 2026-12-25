@@ -1,0 +1,304 @@
+// Simon Says
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+int LastSqueeze;
+int ToneSelect;
+int ToneList1;
+int ToneList2;
+int ToneList3;
+int ToneList4;
+int HandSqueezes;
+int Mistakes;
+int Ready;
+int counter1;
+
+void bb_MoveArm(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void bb_PlayNote(const int f, const int t, int p)
+{
+  PlayTone(f, t);
+  Wait(p);
+}
+
+task TouchWatcher0()
+{
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 0));
+    until (touch1 == 0);
+    if (Ready == 10)
+    {
+      counter1 += 10;
+      PlaySound(SOUND_CLICK);
+      ClearTimer(0);
+    }
+    else
+    {
+    }
+  }
+}
+
+task TimerWatcher1()
+{
+  int done;
+  SetPriority(8);
+  while (true)
+  {
+    until (!(Timer(0) > 5));
+    until (Timer(0) > 5);
+    SetPriority(1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        if (counter1 == 0)
+        {
+        }
+        else
+        {
+          if (counter1 > 20)
+          {
+            Ready = 0;
+            bb_MoveArm(OUT_A, 200);
+            PlaySound(SOUND_LOW_BEEP);
+            Wait(100);
+            StopAllTasks();
+          }
+          else
+          {
+            if (counter1 == 20)
+            {
+              LastSqueeze = 20;
+            }
+            else
+            {
+              LastSqueeze = 10;
+            }
+            HandSqueezes += 10;
+            counter1 = 0;
+          }
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher2()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(HandSqueezes == 10));
+    until (HandSqueezes == 10);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        if (LastSqueeze == ToneList1)
+        {
+        }
+        else
+        {
+          Ready = 0;
+          bb_MoveArm(OUT_A, 200);
+          PlaySound(SOUND_LOW_BEEP);
+          Wait(100);
+          StopAllTasks();
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher3()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(HandSqueezes == 20));
+    until (HandSqueezes == 20);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        if (LastSqueeze == ToneList2)
+        {
+        }
+        else
+        {
+          Ready = 0;
+          bb_MoveArm(OUT_A, 200);
+          PlaySound(SOUND_LOW_BEEP);
+          Wait(100);
+          StopAllTasks();
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher4()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(HandSqueezes == 30));
+    until (HandSqueezes == 30);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        if (LastSqueeze == ToneList3)
+        {
+        }
+        else
+        {
+          Ready = 0;
+          bb_MoveArm(OUT_A, 200);
+          PlaySound(SOUND_LOW_BEEP);
+          Wait(100);
+          StopAllTasks();
+        }
+        done = 1;
+      }
+    }
+  }
+}
+
+task variableWatcher5()
+{
+  int done;
+  SetPriority(2);
+  while (true)
+  {
+    until (!(HandSqueezes == 40));
+    until (HandSqueezes == 40);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A)
+      {
+        if (LastSqueeze == ToneList4)
+        {
+          repeat (3)
+          {
+            bb_PlayNote(659, 20, 20);
+            bb_PlayNote(831, 20, 20);
+            bb_PlayNote(988, 20, 20);
+            bb_PlayNote(831, 20, 20);
+          }
+          bb_PlayNote(659, 80, 80);
+        }
+        else
+        {
+          Ready = 0;
+          bb_MoveArm(OUT_A, 200);
+          PlaySound(SOUND_LOW_BEEP);
+          Wait(100);
+        }
+        StopAllTasks();
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  LastSqueeze = 0;
+  ToneSelect = 0;
+  ToneList1 = 0;
+  ToneList2 = 0;
+  ToneList3 = 0;
+  ToneList4 = 0;
+  HandSqueezes = 0;
+  Mistakes = 0;
+  Ready = 0;
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start TimerWatcher1;
+  start variableWatcher2;
+  start variableWatcher3;
+  start variableWatcher4;
+  start variableWatcher5;
+  SetPriority(8);
+  SetUserDisplay(LastSqueeze, 1);
+  Wait(100);
+  ToneSelect = (10 + Random(10));
+  if (ToneSelect < 15)
+  {
+    ToneList1 = 10;
+    PlayTone(1000, 50);
+  }
+  else
+  {
+    ToneList1 = 20;
+    PlaySound(SOUND_DOUBLE_BEEP);
+  }
+  Wait(100);
+  ToneSelect = (10 + Random(10));
+  if (ToneSelect < 15)
+  {
+    ToneList2 = 10;
+    PlayTone(1000, 50);
+  }
+  else
+  {
+    ToneList2 = 20;
+    PlaySound(SOUND_DOUBLE_BEEP);
+  }
+  Wait(100);
+  ToneSelect = (10 + Random(10));
+  if (ToneSelect < 15)
+  {
+    ToneList3 = 10;
+    PlayTone(1000, 50);
+  }
+  else
+  {
+    ToneList3 = 20;
+    PlaySound(SOUND_DOUBLE_BEEP);
+  }
+  Wait(100);
+  ToneSelect = (10 + Random(10));
+  if (ToneSelect < 15)
+  {
+    ToneList4 = 10;
+    PlayTone(1000, 50);
+  }
+  else
+  {
+    ToneList4 = 20;
+    PlaySound(SOUND_DOUBLE_BEEP);
+  }
+  Wait(100);
+  Ready = 10;
+  PlaySound(SOUND_FAST_UP);
+}

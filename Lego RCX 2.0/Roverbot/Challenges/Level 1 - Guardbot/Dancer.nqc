@@ -1,0 +1,56 @@
+// Dancer
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+void bb_Dance(const int l, const int r, int n, int t)
+{
+  repeat (n)
+  {
+    Fwd(l + r);  On(l + r);  Wait(t);
+    Rev(l + r);  Wait(t);  Wait(t);
+    Fwd(l + r);  Wait(t);  Wait(t);
+    Rev(l + r);  Wait(t);
+    Fwd(l);  Rev(r);  Wait(t);
+    Fwd(r);  Rev(l);  Wait(t);  Wait(t);
+    Fwd(l);  Rev(r);  Wait(t);  Wait(t);
+    Fwd(r);  Rev(l);  Wait(t);
+    Off(l + r);
+  }
+}
+
+task TouchWatcher0()
+{
+  int done;
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 1));
+    until (touch1 == 1);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        bb_Dance(OUT_A, OUT_C, 2, 25);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  SetPriority(8);
+}

@@ -1,0 +1,58 @@
+// Guardbot
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_SpinLeft(const int l, const int r, int t)
+{
+  Fwd(r);
+  Rev(l);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      do
+      {
+        bb_Forward(OUT_A, OUT_C, 200);
+        bb_SpinLeft(OUT_A, OUT_C, 180);
+      } while (!(touch1 == 1));
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      Off(OUT_A + OUT_B + OUT_C);
+      done = 1;
+    }
+  }
+}

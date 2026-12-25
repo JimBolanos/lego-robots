@@ -1,0 +1,123 @@
+// Candy Sorter
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch3  SENSOR_3
+#define light1  SENSOR_1
+
+int CandyColor1;
+int CandyColor2;
+int LowRange1;
+int HighRange1;
+int LowRange2;
+int HighRange2;
+int LastColor;
+
+void bb_Dispense(const int m, int t)
+{
+  Fwd(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_DropOff(const int m, int t)
+{
+  Rev(m);
+  On(m);
+  Wait(t);
+  Float(m);
+}
+
+void bb_RotateLeft(const int m, int t)
+{
+  Rev(m);
+  OnFor(m, t);
+}
+
+void bb_RotateRight(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void RANGEMAKER()
+{
+  LowRange1 = CandyColor1;
+  LowRange1 -= 10;
+  HighRange1 = CandyColor1;
+  HighRange1 += 10;
+  LowRange2 = CandyColor2;
+  LowRange2 -= 10;
+  HighRange2 = CandyColor2;
+  HighRange2 += 10;
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  CandyColor1 = 0;
+  CandyColor2 = 0;
+  LowRange1 = 0;
+  HighRange1 = 0;
+  LowRange2 = 0;
+  HighRange2 = 0;
+  LastColor = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  CandyColor1 = 0;
+  CandyColor2 = 0;
+  SetUserDisplay(LastColor, 1);
+  RANGEMAKER();
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_B + ACQUIRE_OUT_C)
+    {
+      repeat (10)
+      {
+        do
+        {
+          bb_Dispense(OUT_A, 100);
+        } while (!(touch3 == 1));
+        Float(OUT_A + OUT_B + OUT_C);
+        Wait(100);
+        LastColor = (light1*10);
+        Wait(100);
+        if (LastColor >= LowRange1 && LastColor <= HighRange1)
+        {
+          bb_RotateLeft(OUT_C, 300);
+          bb_Dispense(OUT_A, 100);
+          bb_DropOff(OUT_A, 300);
+          bb_RotateRight(OUT_C, 300);
+        }
+        else
+        {
+          if (LastColor >= LowRange2 && LastColor <= HighRange2)
+          {
+            bb_RotateRight(OUT_C, 300);
+            bb_Dispense(OUT_A, 100);
+            bb_DropOff(OUT_A, 300);
+            bb_RotateLeft(OUT_C, 300);
+          }
+          else
+          {
+            PlaySound(SOUND_LOW_BEEP);
+            Wait(100);
+            bb_Dispense(OUT_A, 100);
+            bb_DropOff(OUT_A, 300);
+          }
+        }
+      }
+      done = 1;
+    }
+  }
+}

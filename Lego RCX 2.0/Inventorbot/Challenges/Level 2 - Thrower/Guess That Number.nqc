@@ -1,0 +1,97 @@
+// Guess That Number
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define touch1  SENSOR_1
+
+int Number;
+int myTone;
+int counter1;
+
+void bb_PlayNote(const int f, const int t, int p)
+{
+  PlayTone(f, t);
+  Wait(p);
+}
+
+void MYSONG()
+{
+  repeat (3)
+  {
+    bb_PlayNote(659, 20, 20);
+    bb_PlayNote(831, 20, 20);
+    bb_PlayNote(988, 20, 20);
+    bb_PlayNote(831, 20, 20);
+  }
+  bb_PlayNote(659, 80, 80);
+}
+
+task TouchWatcher0()
+{
+  SetPriority(3);
+  while (true)
+  {
+    until (!(touch1 == 0));
+    until (touch1 == 0);
+    PlaySound(SOUND_CLICK);
+    counter1 += 10;
+    ClearTimer(0);
+  }
+}
+
+task TimerWatcher1()
+{
+  SetPriority(8);
+  while (true)
+  {
+    until (!(Timer(0) > 10));
+    until (Timer(0) > 10);
+    if (Number < counter1)
+    {
+      counter1 = 0;
+      myTone -= 5000;
+      PlayTone((myTone/10), 100);
+      myTone += 5000;
+    }
+    else
+    {
+      if (Number == counter1)
+      {
+        MYSONG();
+        StopAllTasks();
+      }
+      else
+      {
+        counter1 = 0;
+        myTone += 5000;
+        PlayTone((myTone/10), 100);
+        myTone -= 5000;
+      }
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  Number = 0;
+  myTone = 0;
+  counter1 = 0;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start TouchWatcher0;
+  start TimerWatcher1;
+  SetPriority(8);
+  SetUserDisplay(counter1, 1);
+  Wait(100);
+  Number = (1 + Random(8));
+  Number = ((Number / 10) * 100) + ((Number - (10 * (Number / 10))) * 100 / 10);
+  myTone = 10000;
+  PlayTone((myTone/10), 100);
+}

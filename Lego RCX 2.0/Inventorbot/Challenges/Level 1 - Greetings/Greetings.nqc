@@ -1,0 +1,73 @@
+// Greetings
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+void bb_MoveArm(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+void bb_PlayNote(const int f, const int t, int p)
+{
+  PlayTone(f, t);
+  Wait(p);
+}
+
+void bb_RotateLeft(const int m, int t)
+{
+  Rev(m);
+  OnFor(m, t);
+}
+
+void bb_RotateRight(const int m, int t)
+{
+  Fwd(m);
+  OnFor(m, t);
+}
+
+task main()
+{
+  int done;
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      bb_RotateLeft(OUT_C, 100);
+      done = 1;
+    }
+  }
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A)
+    {
+      bb_MoveArm(OUT_A, 400);
+      done = 1;
+    }
+  }
+  bb_PlayNote(659, 20, 20);
+  bb_PlayNote(831, 20, 20);
+  bb_PlayNote(988, 20, 20);
+  bb_PlayNote(831, 20, 20);
+  bb_PlayNote(659, 20, 20);
+  bb_PlayNote(659, 80, 80);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_C)
+    {
+      bb_RotateRight(OUT_C, 100);
+      done = 1;
+    }
+  }
+}

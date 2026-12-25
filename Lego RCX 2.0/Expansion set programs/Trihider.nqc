@@ -1,0 +1,54 @@
+// Trihider
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define s2  SENSOR_2
+
+task w1()
+{
+  while (true)
+  {
+    until (!(s2 >= 0 && s2 <= 47));
+    until (s2 >= 0 && s2 <= 47);
+    Off(OUT_A + OUT_C);
+  }
+}
+
+task w2()
+{
+  while (true)
+  {
+    until (!(s2 >= 48 && s2 <= 100));
+    until (s2 >= 48 && s2 <= 100);
+    while (s2 >= 48 && s2 <= 100)
+    {
+      OnFor(OUT_C, 70);
+      OnFor(OUT_A, 40);
+      Rev(OUT_A);
+      OnFor(OUT_A, 10);
+      Fwd(OUT_A);
+      Rev(OUT_C);
+      OnFor(OUT_C, 100);
+      Fwd(OUT_C);
+    }
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start w1;
+  start w2;
+  Fwd(OUT_A);
+  Fwd(OUT_C);
+  SetPower(OUT_A, 4);
+  SetPower(OUT_C, 7);
+}

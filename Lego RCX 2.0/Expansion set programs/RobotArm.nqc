@@ -1,0 +1,45 @@
+// RobotArm
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define s1  SENSOR_1
+
+task w1()
+{
+  while (true)
+  {
+    until (!(s1 == 1));
+    until (s1 == 1);
+    Toggle(OUT_C);
+    OnFor(OUT_C, 600);
+    Off(OUT_C);
+    Fwd(OUT_A);
+    OnFor(OUT_A, 400);
+    Fwd(OUT_C);
+    OnFor(OUT_C, 330);
+    Off(OUT_C);
+    Toggle(OUT_C);
+    OnFor(OUT_C, 330);
+    PlaySound(SOUND_DOWN);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start w1;
+  Wait(50);
+  SetPower(OUT_A + OUT_C, 4);
+  Rev(OUT_A);
+  OnFor(OUT_A, 400);
+  Fwd(OUT_C);
+  On(OUT_C);
+}

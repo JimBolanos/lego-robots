@@ -1,0 +1,80 @@
+// Clean Sweep
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define light2  SENSOR_2
+#define DARK    40    // light reading that counts as dark
+
+void bb_Backward(const int l, const int r, int t)
+{
+  Rev(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_Forward(const int l, const int r, int t)
+{
+  Fwd(l + r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+void bb_SpinRight(const int l, const int r, int t)
+{
+  Fwd(l);
+  Rev(r);
+  On(l + r);
+  Wait(t);
+  Float(l + r);
+}
+
+task LightWatcher0()
+{
+  int done;
+  SetPriority(4);
+  while (true)
+  {
+    until (!(light2 < DARK));
+    until (light2 < DARK);
+    done = 0;
+    while (done == 0)
+    {
+      acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+      {
+        bb_Backward(OUT_A, OUT_C, 100);
+        bb_SpinRight(OUT_A, OUT_C, (3 + Random(7)) * 10);
+        done = 1;
+      }
+    }
+  }
+}
+
+task main()
+{
+  int done;
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  ClearTimer(0);
+  ClearTimer(1);
+  ClearTimer(2);
+  Off(OUT_A + OUT_B + OUT_C);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, OUT_FULL);
+  ClearMessage();
+  start LightWatcher0;
+  SetPriority(8);
+  done = 0;
+  while (done == 0)
+  {
+    acquire (ACQUIRE_OUT_A + ACQUIRE_OUT_C)
+    {
+      while (true)
+      {
+        bb_Forward(OUT_A, OUT_C, 100);
+      }
+      done = 1;
+    }
+  }
+}
