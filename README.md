@@ -40,7 +40,7 @@ R2-D2 and the MicroScout droids, with building videos, PDF steps and program vid
 **Plus models**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Walker%20droid.png" height="140" alt="Walker droid"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Walker droid</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Battle Droid on STAP</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Submarine</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Piranha</b></a><br><sub>Plus model · video</sub></td>
 </tr></table>

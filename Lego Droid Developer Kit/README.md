@@ -74,13 +74,15 @@ Seven modules to add to a frame.
 
 ## Plus models
 
-Extra models shown on the CD-ROM. These are videos of the finished models; the CD has no building steps for them that could be identified.
+Extra models shown on the CD-ROM. These are videos of the finished models; the CD has no building steps for them that could be identified (see below for the Battle Droid).
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Plus%20models/Walker%20droid.webm"><img src="Plus%20models/Walker%20droid.png" height="140" alt="Walker droid"></a><br><a href="Plus%20models/Walker%20droid.webm"><b>Walker droid</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Plus%20models/Battle%20Droid%20on%20STAP.webm"><img src="Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Plus%20models/Battle%20Droid%20on%20STAP.webm"><b>Battle Droid on STAP</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Plus%20models/Submarine.webm"><img src="Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Plus%20models/Submarine.webm"><b>Submarine</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Plus%20models/Piranha.webm"><img src="Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Plus%20models/Piranha.webm"><b>Piranha</b></a><br><sub>Plus model · video</sub></td>
 </tr></table>
+
+**[📘 Battle Droid on STAP: building instructions](Plus%20models/Battle%20Droid%20on%20STAP%20-%20instructions.pdf)** (PDF) by Arturo Moncada-Torres (@amoncadatorres), made with BrickLink Studio. [Original file](https://arturomoncadatorres.com/pdfs/lego/9748_battle_droid_stap.pdf).
 
 ## MicroScout programs
 
