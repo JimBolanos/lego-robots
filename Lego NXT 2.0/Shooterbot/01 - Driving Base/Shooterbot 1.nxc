@@ -1,0 +1,10 @@
+// Shooterbot 1 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: drive motors on B and C.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  RotateMotorEx(OUT_BC, 75, 1800, 0, true, true);    // forward, 5 rotations
+  RotateMotorEx(OUT_BC, -75, 1800, 0, true, true);   // back to the start
+}

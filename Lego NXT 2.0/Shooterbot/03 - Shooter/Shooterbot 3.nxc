@@ -1,0 +1,29 @@
+// Shooterbot 3 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: shooter on A, drive motors on B and C, color sensor (lamp) on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Turns on the spot: one motor forward and the other backward.
+void spin(byte fwd, byte rev, int power, long degrees)
+{
+  ResetTachoCount(OUT_BC);
+  OnFwd(fwd, power);
+  OnRev(rev, power);
+  until (abs(MotorTachoCount(fwd)) >= degrees);
+  Off(OUT_BC);
+}
+
+task main()
+{
+  while (true)
+  {
+    SetSensorColorGreen(S3);
+    RotateMotorEx(OUT_BC, 50, 540, 0, true, true);
+    SetSensorColorRed(S3);
+    Wait(500);
+    RotateMotor(OUT_A, 100, 360);                    // shoot
+    SetSensorColorBlue(S3);
+    RotateMotorEx(OUT_BC, -75, 540, 0, true, true);
+    spin(OUT_C, OUT_B, 75, 360);
+  }
+}

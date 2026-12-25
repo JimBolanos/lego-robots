@@ -1,0 +1,76 @@
+// Color Sorter 3 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: dispenser on B, sorting tray on C, touch sensors on 1 and 2, color sensor on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 2.0 software:
+// copy them to the brick before running the program.
+
+// Waits for a press and release of the touch sensor on port 1.
+void bump()
+{
+  until (Sensor(S1) == 1);
+  until (Sensor(S1) == 0);
+}
+// Plays a sound file and waits until it ends.
+void say(string file)
+{
+  PlayFile(file);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorTouch(S2);
+  SetSensorColorFull(S3);
+  OnFwd(OUT_C, 50);                      // send the tray to its start position
+  until (Sensor(S2) == 1);
+  RotateMotor(OUT_C, 50, 55);
+  while (true)
+  {
+    int color = Sensor(S3);
+    if (color == INPUT_BLUECOLOR)
+    {
+      PlayFile("Blue.rso");
+      OnFwd(OUT_B, 50);
+      bump();
+      RotateMotor(OUT_B, 50, 288);
+      Wait(300);
+    }
+    else if (color == INPUT_REDCOLOR)
+    {
+      PlayFile("Red.rso");
+      RotateMotor(OUT_C, 40, 90);
+      OnFwd(OUT_B, 50);
+      bump();
+      RotateMotor(OUT_B, 50, 288);
+      RotateMotor(OUT_C, 40, 270);
+    }
+    else if (color == INPUT_YELLOWCOLOR)
+    {
+      PlayFile("Yellow.rso");
+      RotateMotor(OUT_C, 40, 180);
+      OnFwd(OUT_B, 50);
+      bump();
+      RotateMotor(OUT_B, 50, 288);
+      RotateMotor(OUT_C, 40, 180);
+    }
+    else if (color == INPUT_GREENCOLOR)
+    {
+      PlayFile("Green.rso");
+      RotateMotor(OUT_C, 40, 270);
+      OnFwd(OUT_B, 50);
+      bump();
+      RotateMotor(OUT_B, 50, 288);
+      RotateMotor(OUT_C, 40, 90);
+    }
+    else
+    {
+      say("Try Again.rso");
+      OnFwd(OUT_B, 50);
+      bump();
+      RotateMotor(OUT_B, 50, 288);
+    }
+  }
+}

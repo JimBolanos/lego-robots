@@ -1,0 +1,24 @@
+// Alpha Rex 3 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: arms and head on A, legs on B and C, touch sensors on 1 and 2, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorTouch(S2);
+  SetSensorLowspeed(S4);
+  Wait(500);
+  until (SensorUS(S4) < 25);
+  OnFwd(OUT_B, 45);  until (Sensor(S1) == 1);  Off(OUT_B);
+  OnFwd(OUT_C, 45);  until (Sensor(S2) == 1);
+  RotateMotor(OUT_C, 45, 180);
+  OnFwd(OUT_ABC, 45);
+  until (SensorUS(S4) < 25);
+  Off(OUT_ABC);
+  OnFwd(OUT_B, 45);  until (Sensor(S1) == 1);
+  RotateMotor(OUT_B, 46, 216);
+  OnFwd(OUT_C, 45);  until (Sensor(S2) == 1);
+  RotateMotor(OUT_C, 50, 7200);
+  RotateMotor(OUT_ABC, 45, 2520);
+}

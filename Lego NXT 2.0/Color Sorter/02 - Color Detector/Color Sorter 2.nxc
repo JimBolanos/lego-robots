@@ -1,0 +1,32 @@
+// Color Sorter 2 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: dispenser on B, touch sensor on 1, color sensor on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 2.0 software:
+// copy them to the brick before running the program.
+
+// Waits for a press and release of the touch sensor on port 1.
+void bump()
+{
+  until (Sensor(S1) == 1);
+  until (Sensor(S1) == 0);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorColorFull(S3);
+  while (true)
+  {
+    OnFwd(OUT_B, 50);
+    bump();
+    RotateMotor(OUT_B, 50, 288);
+    Wait(300);
+    int color = Sensor(S3);
+    if (color == INPUT_BLUECOLOR)        PlayFile("Blue.rso");
+    else if (color == INPUT_REDCOLOR)    PlayFile("Red.rso");
+    else if (color == INPUT_YELLOWCOLOR) PlayFile("Yellow.rso");
+    else if (color == INPUT_GREENCOLOR)  PlayFile("Green.rso");
+    else                                 PlayFile("Error.rso");
+  }
+}

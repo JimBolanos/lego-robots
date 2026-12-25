@@ -1,0 +1,40 @@
+// Alpha Rex 1 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: legs on B and C, touch sensors on 1 and 2.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 2.0 software:
+// copy them to the brick before running the program.
+
+// Moves the eyes on the screen for 35 seconds, while the robot works.
+task eyes()
+{
+  long begin = CurrentTick();
+  while (CurrentTick() - begin < 35000)
+  {
+    ClearScreen();
+    GraphicOut(8, 13, "Looking Left.ric");
+    Wait(1000);
+    ClearScreen();
+    GraphicOut(8, 13, "Looking Right.ric");
+    Wait(1000);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorTouch(S2);
+  start eyes;
+  OnFwd(OUT_B, 45);  until (Sensor(S1) == 1);  Off(OUT_B);
+  OnFwd(OUT_C, 45);  until (Sensor(S2) == 1);  Off(OUT_C);
+  RotateMotor(OUT_B, 45, 54);
+  RotateMotor(OUT_C, 45, 1800);
+  RotateMotor(OUT_B, -45, 54);
+  RotateMotor(OUT_C, 45, 54);
+  RotateMotor(OUT_B, 45, 1800);
+  RotateMotor(OUT_C, -45, 54);
+  RotateMotor(OUT_B, 45, 180);
+  RotateMotorEx(OUT_BC, 45, 2520, 0, true, true);    // walk forward
+  Wait(2000);
+  RotateMotorEx(OUT_BC, -45, 2520, 0, true, true);   // walk back
+}

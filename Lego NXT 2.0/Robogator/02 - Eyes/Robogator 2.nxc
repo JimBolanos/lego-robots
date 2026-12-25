@@ -1,0 +1,21 @@
+// Robogator 2 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: jaws on A, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task jaws()
+{
+  while (true)
+  {
+    until (SensorUS(S4) < 20);
+    OnFwd(OUT_A, 100);  Wait(80);  Off(OUT_A);
+    Wait(200);
+    OnRev(OUT_A, 100);  Wait(80);  Off(OUT_A);
+  }
+}
+
+task main()
+{
+  SetSensorLowspeed(S4);
+  start jaws;
+}

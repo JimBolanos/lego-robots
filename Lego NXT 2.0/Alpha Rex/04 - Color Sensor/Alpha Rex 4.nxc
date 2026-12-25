@@ -1,0 +1,75 @@
+// Alpha Rex 4 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: arms on A, legs on B and C, touch sensors on 1 and 2, color sensor on 3, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 2.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file)
+{
+  PlayFile(file);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+task arms()
+{
+  RotateMotor(OUT_A, 70, 4208);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorTouch(S2);
+  SetSensorColorFull(S3);
+  SetSensorLowspeed(S4);
+  Wait(500);
+  until (SensorUS(S4) < 25);
+  OnFwd(OUT_B, 45);  until (Sensor(S1) == 1);  Off(OUT_B);
+  OnFwd(OUT_C, 45);  until (Sensor(S2) == 1);
+  RotateMotor(OUT_C, 45, 180);
+  start arms;                            // the arms move while it walks
+  RotateMotorEx(OUT_BC, 46, 2520, 0, true, true);
+  say("Green.rso");
+  Wait(500);
+  say("Please.rso");
+  while (true)
+  {
+    int color = Sensor(S3);
+    if (color == INPUT_GREENCOLOR)       // turn when it sees green
+    {
+      say("Green.rso");
+      say("Yes.rso");
+      Wait(1000);
+      OnFwd(OUT_B, 45);  until (Sensor(S1) == 1);  Off(OUT_B);
+      OnFwd(OUT_C, 46);  until (Sensor(S2) == 1);  Off(OUT_C);
+      RotateMotor(OUT_B, 45, 216);
+      ResetTachoCount(OUT_BC);
+      OnFwd(OUT_B, 42);
+      OnRev(OUT_C, 42);
+      until (abs(MotorTachoCount(OUT_B)) >= 1800);
+      Off(OUT_BC);
+      Wait(1000);
+      RotateMotor(OUT_A, 60, 601);
+    }
+    else if (color == INPUT_YELLOWCOLOR)
+    {
+      say("Yellow.rso");
+      Wait(1000);
+      RotateMotor(OUT_A, 60, 601);
+    }
+    else if (color == INPUT_REDCOLOR)
+    {
+      say("Red.rso");
+      Wait(1000);
+      RotateMotor(OUT_A, 60, 601);
+    }
+    else if (color == INPUT_BLUECOLOR)
+    {
+      say("Blue.rso");
+      Wait(1000);
+      RotateMotor(OUT_A, 60, 601);
+    }
+  }
+}

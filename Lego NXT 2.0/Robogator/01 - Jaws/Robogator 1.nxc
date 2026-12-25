@@ -1,0 +1,14 @@
+// Robogator 1 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: jaws on A.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  repeat (5)
+  {
+    OnFwd(OUT_A, 75);  Wait(100);  Off(OUT_A);
+    Wait(200);
+    OnRev(OUT_A, 75);  Wait(100);  Off(OUT_A);
+  }
+}

@@ -1,0 +1,41 @@
+// Shooterbot 4 - LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: shooter on A, drive motors on B and C, color lamp on 3, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 2.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file)
+{
+  PlayFile(file);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+task main()
+{
+  SetSensorLowspeed(S4);
+  while (true)
+  {
+    if (SensorUS(S4) < 40)
+    {
+      SetSensorColorBlue(S3);
+      Off(OUT_BC);
+      say("Object.rso");
+      Wait(1000);
+      if (SensorUS(S4) < 40)                         // still there
+      {
+        SetSensorColorRed(S3);
+        say("Alarm.rso");
+        RotateMotor(OUT_A, 100, 720);                // shoot
+      }
+    }
+    else
+    {
+      SetSensorColorGreen(S3);                       // keep scanning
+      OnFwd(OUT_B, 50);
+      OnRev(OUT_C, 50);
+    }
+  }
+}
