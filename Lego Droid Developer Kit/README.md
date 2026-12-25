@@ -70,6 +70,18 @@ Seven modules to add to a frame.
 | <img src="Modules/Module%206.png" width="200" alt="Module 6"> | **Module 6** | [🎬](Modules/Module%206.webm) | [📄 PDF](Modules/Module%206%20-%20steps.pdf) |
 | <img src="Modules/Module%207.png" width="200" alt="Module 7"> | **Module 7** | [🎬](Modules/Module%207.webm) | [📄 PDF](Modules/Module%207%20-%20steps.pdf) |
 
+<a name="bot-plus-models"></a>
+
+## Plus models
+
+Extra models shown on the CD-ROM. These are videos of the finished models; the CD has no building steps for them that could be identified.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Plus%20models/Walker%20droid.webm"><img src="Plus%20models/Walker%20droid.png" height="140" alt="Walker droid"></a><br><a href="Plus%20models/Walker%20droid.webm"><b>Walker droid</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Plus%20models/Submarine.webm"><img src="Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Plus%20models/Submarine.webm"><b>Submarine</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Plus%20models/Piranha.webm"><img src="Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Plus%20models/Piranha.webm"><b>Piranha</b></a><br><sub>Plus model · video</sub></td>
+</tr></table>
+
 ## MicroScout programs
 
 The MicroScout has its programs built in (1 to 7, and P), so there are no program files to download. These videos show each one. The `P` program is reserved for use with other LEGO MINDSTORMS products.
