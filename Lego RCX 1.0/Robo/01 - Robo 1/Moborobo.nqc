@@ -1,0 +1,21 @@
+// Moborobo (Robo 1) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motor on A.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+
+#define FOOT    150     // time to travel about 12", adjust it
+
+task main()
+{
+  repeat (3)
+  {
+    OnFwd(MOTORS);
+    Wait(FOOT);
+    OnRev(MOTORS);
+    Wait(FOOT);
+  }
+  Off(MOTORS);
+}

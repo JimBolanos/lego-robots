@@ -1,0 +1,36 @@
+// Acroscanner (Acrobot 3) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motors on A and C, light sensor on 2.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+#define EYE     SENSOR_2
+
+#define CHANGE  8       // difference between the floor and the color
+#define FLIP    30
+
+int floorLight;
+
+sub flip()
+{
+  OnRev(MOTORS);
+  Wait(FLIP);
+  OnFwd(MOTORS);
+}
+
+task main()
+{
+  SetSensor(EYE, SENSOR_LIGHT);
+  Wait(100);
+  floorLight = EYE;
+  OnFwd(MOTORS);
+  until (EYE > floorLight + CHANGE || EYE < floorLight - CHANGE);
+
+  PlaySound(SOUND_DOUBLE_BEEP);
+  flip();               // onto its back
+  Wait(300);
+  flip();               // onto its front again
+  Wait(100);
+  Off(MOTORS);
+}

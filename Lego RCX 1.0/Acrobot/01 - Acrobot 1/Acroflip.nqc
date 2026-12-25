@@ -1,0 +1,23 @@
+// Acroflip (Acrobot 1) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motors on A and C.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+
+#define FOOT    100     // time to travel about 12", adjust it
+#define FLIP    30      // length of the jerk that flips it
+
+task main()
+{
+  OnFwd(MOTORS);
+  Wait(FOOT);
+  OnRev(MOTORS);        // sudden reverse flips the robot
+  Wait(FLIP);
+  OnFwd(MOTORS);
+  Wait(FOOT);           // keep going on its back
+  OnRev(MOTORS);
+  Wait(FOOT + FOOT);    // come back to the start
+  Off(MOTORS);
+}

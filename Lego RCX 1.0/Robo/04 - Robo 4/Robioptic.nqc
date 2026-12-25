@@ -1,0 +1,27 @@
+// Robioptic (Robo 4) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motor on A, light sensor on 2.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+#define EYE     SENSOR_2
+
+#define CHANGE  5       // light change that counts as a signal
+
+int room;
+
+task main()
+{
+  SetSensor(EYE, SENSOR_LIGHT);
+  while (true)
+  {
+    Wait(100);
+    room = EYE;         // light of the room
+    until (EYE > room + CHANGE || EYE < room - CHANGE);
+    PlaySound(SOUND_DOUBLE_BEEP);
+    OnFwd(MOTORS);
+    Wait(200);
+    Off(MOTORS);
+  }
+}

@@ -1,0 +1,62 @@
+// Track Talker (Pathfinder 4) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motors on A and C, touch sensor on 1, light sensor on 2.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+#define BUMPER  SENSOR_1
+#define EYE     SENSOR_2
+
+// Before it starts: put the sensor over the chosen color and press the
+// touch sensor, then put it over the line and press it again.
+#define MARGIN  5
+
+int color;
+int line;
+int count;
+
+sub waitPress()
+{
+  until (BUMPER == 1);
+  until (BUMPER == 0);
+  PlaySound(SOUND_CLICK);
+}
+
+task main()
+{
+  SetSensor(BUMPER, SENSOR_TOUCH);
+  SetSensor(EYE, SENSOR_LIGHT);
+  waitPress();
+  color = EYE;
+  waitPress();
+  line = EYE;
+  Wait(100);
+  count = 0;
+
+  while (true)
+  {
+    if (EYE <= line + MARGIN)
+    {
+      OnFwd(OUT_A);
+      Off(OUT_C);
+    }
+    else
+    {
+      OnFwd(OUT_C);
+      Off(OUT_A);
+    }
+
+    if (EYE >= color - 2 && EYE <= color + 2)
+    {
+      count += 1;
+      if (count == 10)  // the color stayed there: beep once
+        PlaySound(SOUND_DOUBLE_BEEP);
+    }
+    else
+    {
+      count = 0;
+    }
+    Wait(1);
+  }
+}

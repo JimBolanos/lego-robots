@@ -1,0 +1,32 @@
+// Triacrobot (Acrobot 4) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motors on A and C, touch sensor on 1.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+#define BUMPER  SENSOR_1
+
+task main()
+{
+  SetSensor(BUMPER, SENSOR_TOUCH);
+  while (true)
+  {
+    until (BUMPER == 1);
+
+    PlaySound(SOUND_FAST_UP);   // trick 1: beep
+    Wait(100);
+
+    OnFwd(MOTORS);              // trick 2: flip
+    Wait(80);
+    OnRev(MOTORS);
+    Wait(30);
+    Off(MOTORS);
+    Wait(100);
+
+    OnFwd(OUT_A);               // trick 3: spin
+    OnRev(OUT_C);
+    Wait(200);
+    Off(MOTORS);
+  }
+}

@@ -1,0 +1,28 @@
+// Outback Tracker (Pathfinder 1) - RCX 1.0 (9719)
+// New NQC program written for this repository from the goals of the
+// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// Wiring: motors on A and C, hand-held touch sensor on 1.
+// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+
+#define MOTORS  OUT_A + OUT_C
+#define BUMPER  SENSOR_1
+
+// The touch sensor on a long wire is a remote control:
+// released = go straight, pressed = turn.
+
+task main()
+{
+  SetSensor(BUMPER, SENSOR_TOUCH);
+  while (true)
+  {
+    if (BUMPER == 1)
+    {
+      OnFwd(OUT_A);
+      OnRev(OUT_C);
+    }
+    else
+    {
+      OnFwd(MOTORS);
+    }
+  }
+}
