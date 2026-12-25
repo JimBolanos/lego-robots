@@ -10,7 +10,7 @@
 
 <img src="../assets/strip-inventor.png" width="100%" alt="Robot Inventor">
 
-# 🤖 Lego Robot Inventor
+# 🤖 LEGO MINDSTORMS Robot Inventor (51515)
 
 The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the community models, with their videos, building instructions and programs.
 

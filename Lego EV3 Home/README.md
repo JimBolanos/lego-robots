@@ -10,7 +10,7 @@
 
 <img src="../assets/strip-ev3.png" width="100%" alt="EV3 Home">
 
-# 🤖 Lego EV3 Home
+# 🤖 LEGO MINDSTORMS EV3 Home Edition (31313)
 
 The robots of the **LEGO® MINDSTORMS® EV3 (31313)** set, plus the *More Robots* and *Robot Remix* models of its original app (EV3 Home Edition, the LabVIEW version): building instructions, programs, guides and videos.
 

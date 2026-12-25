@@ -10,7 +10,7 @@
 
 <img src="../assets/strip-nxt.png" width="100%" alt="NXT 2.0">
 
-# 🤖 Lego NXT 2.0
+# 🤖 LEGO MINDSTORMS NXT 2.0 (8547)
 
 The four official robots of the **LEGO® MINDSTORMS® NXT 2.0 (8547)** set, taken from its app: building instructions, programs and guides.
 

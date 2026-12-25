@@ -1,6 +1,6 @@
 <p align="center"><a href="../README.md"><b>⌂ All robots</b></a> &nbsp;•&nbsp; <a href="../Lego%20NXT%202.0/README.md">NXT 2.0</a> &nbsp;•&nbsp; <b>NXT 1.0</b></p>
 
-# 🤖 Lego NXT 1.0
+# 🤖 LEGO MINDSTORMS NXT 1.0 (8527)
 
 The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1): building instructions and guides.
 

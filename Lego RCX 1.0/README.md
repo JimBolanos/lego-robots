@@ -1,6 +1,6 @@
 <p align="center"><a href="../README.md"><b>⌂ All robots</b></a> &nbsp;•&nbsp; <b>RCX 1.0</b></p>
 
-# 🤖 Lego RCX 1.0
+# 🤖 LEGO MINDSTORMS Robotics Invention System 1.0 (9719)
 
 **LEGO® MINDSTORMS® Robotics Invention System 1.0 (9719)**, 1998: the six models of the Constructopedia and the videos of the CD-ROM.
 

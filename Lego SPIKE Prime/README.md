@@ -10,7 +10,7 @@
 
 <img src="../assets/strip-spike.png" width="100%" alt="SPIKE Prime">
 
-# 🤖 Lego SPIKE Prime
+# 🤖 LEGO Education SPIKE Prime (45678)
 
 The lessons of the **LEGO® Education SPIKE™ Prime (45678)** set, taken from the LEGO Education SPIKE app: building videos, programs, guides and videos.
 

@@ -13,16 +13,18 @@
 
 | Brick | Go to |
 |---|---|
-| **RCX** | [RIS 2.0 set (3804)](#rcx-20-set-3804) · [RIS 1.0 set (9719)](#rcx) |
-| **NXT** | [NXT 2.0 set (8547)](#nxt-20-set-8547) · [NXT 1.0 set (8527)](#nxt-10-set-8527) |
-| **EV3** | [Home set (31313)](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set (45544)](#ev3-education-set) |
-| **SPIKE Prime** | [Units (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
-| **Robot Inventor** | [Set robots (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx) |
+| **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
+| **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
+| **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
+| **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 > 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
 
-## RCX 2.0 set (3804)
+<a name="rcx-20-set-3804"></a>
+
+## LEGO MINDSTORMS Robotics Invention System 2.0 (3804)
 
 Roverbot, Acrobot and Inventorbot of the Robotics Invention System 2.0, plus the Pro challenges, with PDF building instructions, programs and videos. **[See every model →](Lego%20RCX%202.0)**
 
@@ -34,7 +36,9 @@ Roverbot, Acrobot and Inventorbot of the Robotics Invention System 2.0, plus the
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-## RCX
+<a name="rcx"></a>
+
+## LEGO MINDSTORMS Robotics Invention System 1.0 (9719)
 
 The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with PDF building instructions for six models and videos. **[See every model →](Lego%20RCX%201.0)**
 
@@ -50,7 +54,9 @@ The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with
 
 <a href="Lego%20NXT%202.0"><img src="assets/strip-nxt.png" width="100%" alt="NXT"></a>
 
-### NXT 2.0 set (8547)
+<a name="nxt-20-set-8547"></a>
+
+### LEGO MINDSTORMS NXT 2.0 (8547)
 
 The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
 
@@ -61,7 +67,9 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
 </tr></table>
 
-### NXT 1.0 set (8527)
+<a name="nxt-10-set-8527"></a>
+
+### LEGO MINDSTORMS NXT 1.0 (8527)
 
 The four robots of set 8527, with PDF building instructions and guides. **[See every stage →](Lego%20NXT%201.0)**
 
@@ -78,7 +86,9 @@ The four robots of set 8527, with PDF building instructions and guides. **[See e
 
 <a href="Lego%20EV3%20Home"><img src="assets/strip-ev3.png" width="100%" alt="EV3"></a>
 
-### EV3: Home set
+<a name="ev3-home-set"></a>
+
+### LEGO MINDSTORMS EV3 Home Edition (31313)
 
 The five robots of set 31313, with PDF building instructions, EV3-G programs, guides and videos. **[See every mission →](Lego%20EV3%20Home)**
 
@@ -119,7 +129,9 @@ The bonus models of the EV3 Home app: 12 *More Robots* by fans and 2 *Robot Remi
 </tr>
 </table>
 
-### EV3: Education set
+<a name="ev3-education-set"></a>
+
+### LEGO MINDSTORMS Education EV3 Core Set (45544)
 
 The four models of the Education core set (45544), with building videos and EV3 Classroom programs. **[See the files and first lessons →](Lego%20EV3%20Education)**
 
@@ -132,7 +144,9 @@ The four models of the Education core set (45544), with building videos and EV3 
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-## SPIKE Prime
+<a name="spike-prime"></a>
+
+## LEGO Education SPIKE Prime (45678)
 
 <a href="Lego%20SPIKE%20Prime"><img src="assets/strip-spike.png" width="100%" alt="SPIKE Prime"></a>
 
@@ -153,7 +167,9 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-## Robot Inventor
+<a name="robot-inventor"></a>
+
+## LEGO MINDSTORMS Robot Inventor (51515)
 
 <a href="Lego%20Robot%20Inventor"><img src="assets/strip-inventor.png" width="100%" alt="Robot Inventor"></a>
 

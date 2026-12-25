@@ -10,7 +10,7 @@
 
 <img src="../assets/strip-ev3.png" width="100%" alt="EV3 Education">
 
-# 🤖 Lego EV3 Education
+# 🤖 LEGO MINDSTORMS Education EV3 Core Set (45544)
 
 The four core set models of the **LEGO® MINDSTORMS® Education EV3 (45544)** set, taken from the EV3 Classroom app: building videos, programs and demonstration videos.
 
