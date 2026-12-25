@@ -1,0 +1,25 @@
+Robotic Arm
+
+== Challenge ==
+The Challenge is to create a Robotic Arm that can pick up an object, rotate to a new location and drop it off.
+Use the Light Sensor to have the arm scan for an object, then rotate to the side, open the claw, rotate back over the object and pick it up.
+The arm works well picking up things like LEGO beams or pens.
+
+== Design ==
+KEY FEATURES:
+1. Light Sensor can detect when the arm is over an object
+2. Claw can open and close
+3. Arm and be raised and lowered
+4. Rotating base allows the arm to swivel left and right
+
+== Program ==
+The Robotic Arm can raise, lower and rotate but it can't move in and out so make sure to put the object you want it to pick up in a place it can reach.
+
+== Check list ==
+Does your Robot:
+·Pick up objects?
+·Rotate?
+·Drop off objects?
+
+== Take-offs ==
+Have your Robot put items in different places based on their color or length.

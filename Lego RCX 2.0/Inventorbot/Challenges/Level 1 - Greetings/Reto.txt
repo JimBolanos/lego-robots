@@ -1,0 +1,27 @@
+Inventorbot level 1: Greetings
+
+== Challenge ==
+Welcome to Inventorbot Challenges.
+The Challenge is to make your Inventorbot turn to one side, greet you by playing a song and lifting its hat, and then turn back.
+
+== Design ==
+Create your own Inventorbot or look in the Inventorbot Section of the Constructopedia to build the Inventorbot.
+Your Inventorbot needs:
+-2 motors
+-1 hat arm attachment
+-1 slap arm attachment
+-1 head
+
+== Program ==
+Make your Inventorbot:
+1) Rotate Left for 1 second
+2) Move Arm for 4 seconds
+3) Play a song
+4) Rotate Right for 1 second
+You will need green RCX Code blocks.
+
+== Check list ==
+Does your Inventorbot:
+·Turn to the side for 1 second?
+·Greet you for 4 seconds?
+·Turn back to its starting point?

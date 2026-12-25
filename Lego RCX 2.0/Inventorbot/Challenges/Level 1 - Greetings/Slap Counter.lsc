@@ -1,0 +1,53 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tRelease_touch1EventRelease when touch1.released
+	
+	event timer1_timer1Event when timer1 > 10
+	event greater_counter1EventHigh when counter1 > 0
+	
+	main {
+		ext InterfaceType "kInventorBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		start TimerWatcher1
+		rcx_Priority( 8)
+		trigger tRelease_touch1EventRelease
+		trigger timer1_timer1Event
+		try {
+			display counter1:1
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tRelease_touch1EventRelease
+	{ 
+		rcx_Priority( 3 )
+		try {
+			clear Timer1
+			counter1 += 10
+		} restart on fail
+	} restart on event
+	watcher TimerWatcher1 monitor timer1_timer1Event
+	{
+		rcx_Priority( 8)
+		try {
+			if counter1 > 0{
+				repeat (counter1/10) {
+					sound 3
+					bb_MoveArm(A, 200)
+				}
+			}
+			else
+			{
+			} 
+			counter1 = 0
+		} restart on fail
+	} restart on event
+}

@@ -1,0 +1,64 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	event equal_counter1EventEqual when counter1 = 50
+	macro ACROSONG {
+		bb_PlayNote( 659, 20, 20 )
+		bb_PlayNote( 831, 20, 20 )
+		bb_PlayNote( 988, 20, 20 )
+		bb_PlayNote( 831, 20, 20 )
+		bb_PlayNote( 659, 20, 20 )
+	}
+	
+	main {
+		ext InterfaceType "kAcroBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		start variableWatcher1
+		rcx_Priority( 8)
+		trigger tPress_touch1EventPress
+		trigger equal_counter1EventEqual
+		try {
+			display counter1:1
+		} retry on fail
+		try {
+			forever {
+				bb_Forward(A, C, 100)
+			}
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tPress_touch1EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			if counter1 = 50{
+			}
+			else
+			{
+				counter1 += 10
+				bb_Backward(A, C, 100)
+				bb_SpinRight(A, C, 100)
+			} 
+		} restart on fail
+	} restart on event
+	watcher variableWatcher1 monitor equal_counter1EventEqual
+	{
+		rcx_Priority( 2 )
+		try {
+			bb_Backward(A, C, 50)
+			ACROSONG
+			bb_Dance(A, C, 1, 25 )
+			counter1 = 0
+		} restart on fail
+	} restart on event
+}

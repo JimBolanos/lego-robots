@@ -1,0 +1,26 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        direction [A] []
+        direction [C] []
+        power [A B C] 6
+        on [A C] for 300
+        direction [C] [A]
+        on [A C] for 100
+        direction [A] [C]
+        on [A C] for 200
+        direction [C] [A]
+        on [A C] for 100
+        direction [A] []
+        direction [C] []
+        on [A C] for 200
+        sound 3
+    }
+}

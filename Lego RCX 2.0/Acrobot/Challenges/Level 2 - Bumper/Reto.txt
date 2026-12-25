@@ -1,0 +1,26 @@
+Acrobot level 2: Bumper
+
+== Challenge ==
+The Challenge is to make your Acrobot avoid obstacles.  When your Acrobot's bumper hits an obstacle, make your Acrobot beep, move backward, turn, and then move forward again.
+
+== Design ==
+Create your own Acrobot or look in the Acrobot Section of the Constructopedia to build an Acrobot Driving Base.
+Your Acrobot needs:
+-2 motors
+-1 big wheel set (2 wheels)
+-1 pivot wheel
+-1 single bumper
+
+== Program ==
+Make your Acrobot:
+1) Move  Forward
+2) When it hits an obstacle Beep and go Backward for 1 second
+3) Spin Right for 1 second
+4) Move Forward again
+You will need green RCX Code blocks, an orange Repeat block and a blue Touch Sensor Watcher.
+
+== Check list ==
+Does your Acrobot?
+·Beep and go backward when it hits an obstacle?
+·Turn right to avoid the obstacle?
+·Go forward again?

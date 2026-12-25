@@ -1,0 +1,67 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var DarkLevel = 0
+	var counter2 = 0
+	var BrightLevel = 0
+	sensor light3 on 3
+	light3 is light as percent
+	event lDark_light3EventLow when light3.low
+	
+	
+	event lBrite_light3EventHigh when light3 > (DarkLevel / 10)
+	
+	event lBrite_light3EventHigh0 when light3.high
+	
+	
+	event lDark_light3EventLow0 when light3 < (BrightLevel / 10)
+	
+	
+	main {
+		ext InterfaceType "kFredBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start LightWatcher0
+		start LightWatcher1
+		trigger lBrite_light3EventHigh
+		rcx_Priority( 8)
+		trigger lDark_light3EventLow
+		trigger lBrite_light3EventHigh0
+		try {
+			display counter1:1
+		} retry on fail
+	}
+	
+	
+	watcher LightWatcher0 monitor lDark_light3EventLow
+	{
+		rcx_Priority( 4 )
+		try {
+			DarkLevel = (light3*10)
+			DarkLevel += 50
+			bb_RaiseGlasses(C, 100)
+			wait until lBrite_light3EventHigh
+			wait 50
+			sound 3
+			bb_LowerGlasses(C, 100)
+			counter1 += 10
+		} restart on fail
+	} restart on event
+	watcher LightWatcher1 monitor lBrite_light3EventHigh0
+	{
+		rcx_Priority( 4 )
+		try {
+			BrightLevel = (light3*10)
+			BrightLevel -= 50
+			wait 50
+			sound 3
+			bb_LowerGlasses(C, 100)
+			wait until lDark_light3EventLow0
+			counter1 += 10
+			bb_RaiseGlasses(C, 100)
+		} restart on fail
+	} restart on event
+}

@@ -1,0 +1,95 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var LeftRight = 0
+	event greater_counter1EventHigh when counter1 > 0
+	
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	
+	sensor light3 on 3
+	light3 is light as percent
+	event lDark_light3EventLow when light3.low
+	
+	
+	
+	main {
+		ext InterfaceType "kRoboticArm"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start variableWatcher0
+		rcx_Priority( 8)
+		trigger greater_counter1EventHigh
+		try {
+			repeat {
+				bb_RaiseArm(A, 100)
+			} until tPress_touch1EventPress
+		} retry on fail
+		try {
+			bb_Stop( [ A B C  ] )
+		} retry on fail
+		try {
+			bb_LowerArm(A, 250)
+		} retry on fail
+		try {
+			rcx_Calibrate(3,4)
+			calibrate (Light3)
+		} retry on fail
+		try {
+			repeat {
+				LeftRight = 10
+				bb_RotateLeft(C, 500)
+				LeftRight = 0
+				bb_RotateRight(C, 500)
+				wait 100
+			} until lDark_light3EventLow
+		} retry on fail
+		try {
+			bb_Stop( [ A B C  ] )
+		} retry on fail
+		try {
+			counter1 += 10
+		} retry on fail
+	}
+	
+	
+	watcher variableWatcher0 monitor greater_counter1EventHigh
+	{
+		rcx_Priority( 2 )
+		try {
+			if LeftRight = 10{
+				bb_RotateRight(C, 200)
+				repeat {
+					bb_LowerArm(A, 100)
+				} until tPress_touch1EventPress
+				bb_Stop( [ A B C  ] )
+				bb_RotateLeft(C, 250)
+			}
+			else
+			{
+				bb_RotateLeft(C, 200)
+				repeat {
+					bb_LowerArm(A, 100)
+				} until tPress_touch1EventPress
+				bb_Stop( [ A B C  ] )
+				bb_RotateRight(C, 250)
+			} 
+			repeat {
+				bb_RaiseArm(A, 100)
+			} until tPress_touch1EventPress
+			bb_Stop( [ A B C  ] )
+			bb_RotateRight(C, 500)
+			bb_LowerArm(A, 100)
+			repeat {
+				bb_LowerArm(A, 100)
+			} until tPress_touch1EventPress
+			bb_Stop( [ A B C  ] )
+			sound 6
+		} restart on fail
+	} restart on event
+}

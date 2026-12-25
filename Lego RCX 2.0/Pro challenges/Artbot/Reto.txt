@@ -1,0 +1,24 @@
+Artbot
+
+== Challenge ==
+The Challenge is to make your Robot draw lines and curves using 1, 2 or 3 pens.
+You can use the Light Sensor to follow a line that has already been drawn.
+Make sure to put down newspaper or have a large piece of paper to draw on.
+
+== Design ==
+KEY FEATURES:
+1. The Roverbot Driving Base allows the Artbot to move smoothly (instructions for building the Roverbot Driving Base can be found in the Constructopedia)
+2. The Light Sensor can see what lines have already been drawn
+3. The Artbot can draw with up to three pens at a time.
+
+== Program ==
+Try starting out by using just one pen, then add others for additional interest.
+Try putting a series of motor commands, such as forward, turn right, etc. in a repeat loop and repeat 20 or 30 times.
+
+== Check list ==
+Does your Robot:
+·Draw lines and curves?
+·Make interesting patterns?
+
+== Take-offs ==
+Modify your Robot to have the Light Sensor stick out in front (similar to Roverbot 3) then see if you can program it to draw only within a circle.

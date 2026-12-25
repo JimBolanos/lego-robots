@@ -1,0 +1,37 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	
+	main {
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		rcx_Priority( 8)
+		start touchWatcher0
+		trigger tPress_touch1EventPress 
+		try {
+			power [ A C  ] 8
+			direction [ A C  ] [ ]
+			on [ A C  ] 
+		} retry on fail
+	}
+	
+	
+	watcher touchWatcher0 monitor tPress_touch1EventPress
+	{
+		rcx_Priority( 5 )
+		try {
+			reverse [ A C  ] 
+			wait 100
+			reverse [ A  ] 
+			wait 50
+			reverse [ C  ] 
+		} restart on fail
+	}
+}

@@ -1,0 +1,30 @@
+Inventorbot level 3: Security Guard
+
+== Challenge ==
+The Challenge is to make your Inventorbot into a security guard.  It should wait for three seconds after it sees a bright light.  If in that time, the Inventorbot's hand is NOT squeezed, it should throw an object.  If in that time, the Inventorbot's hand IS squeezed, it should not throw the object.
+
+== Design ==
+Create your own Inventorbot or look in the Inventorbot Section of the Constructopedia to build the Inventorbot.
+Your Inventorbot needs:
+-2 motors
+-1 squeeze arm attachment
+-1 thrower arm attachment
+-1 Light Sensor
+-1 head
+
+== Program ==
+Make your Inventorbot:
+1) React when it sees a bright light
+2) Wait For 3 seconds
+3) Not move if its hand is squeezed
+4) Do the following if its hand is not squeezed:
+· Rotate Left for 1 second
+· Throw an object
+· Return to its starting position
+You will need green RCX Code blocks, a blue Light Sensor Watcher, a blue Touch Sensor Watcher, and a purple Yes or No block.
+
+== Check list ==
+Does your Inventorbot:
+·Detect a bright light?
+·Throw the ball if you have not deactivated the alarm?
+·Remain still if you have deactivated the alarm?

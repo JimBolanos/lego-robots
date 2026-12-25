@@ -1,0 +1,134 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	counter TrayStatus = 0
+	counter FrontCode = 0
+	var RearCode = 0
+	var CodeCount = 0
+	var BrightWhite = 0
+	var DarkLine = 0
+	sensor light3 on 3
+	light3 is light as percent
+	event lRange_light3EventRange when light3 is (BrightWhite / 10)..100
+	event lRange_light3EventRange0 when light3 is 0..(DarkLine / 10)
+	event equal_DarkLineEventEqual when DarkLine = 0
+	event timer1_timer1Event when timer1 > 20
+	event equal_TrayStatusEventEqual when TrayStatus = 0
+	event equal_CodeCountEventEqual when CodeCount = FrontCode
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	event equal_CodeCountEventEqual0 when CodeCount = RearCode
+	event greater_CodeCountEventHigh when CodeCount > 0
+	event greater_TrayStatusEventHigh when TrayStatus > 0
+	
+	main {
+		ext InterfaceType "kSecurityVault"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start LightWatcher0
+		start LightWatcher1
+		start TimerWatcher2
+		rcx_Priority( 8)
+		trigger lRange_light3EventRange
+		trigger lRange_light3EventRange0
+		trigger timer1_timer1Event
+		try {
+			display CodeCount:1
+			BrightWhite = (light3*10)
+			BrightWhite += 50
+			DarkLine = (light3*10)
+			DarkLine -= 20
+			FrontCode = 30
+			RearCode = 50
+		} retry on fail
+	}
+	
+	
+	watcher LightWatcher0 monitor lRange_light3EventRange
+	{
+		rcx_Priority( 4 )
+		try {
+			clear Timer1
+		} restart on fail
+	} restart on event
+	watcher LightWatcher1 monitor lRange_light3EventRange0
+	{
+		rcx_Priority( 4 )
+		try {
+			if DarkLine = 0{
+			}
+			else
+			{
+				CodeCount += 10
+			} 
+		} restart on fail
+	} restart on event
+	watcher TimerWatcher2 monitor timer1_timer1Event
+	{
+		rcx_Priority( 8)
+		try {
+			if TrayStatus = 0{
+				if CodeCount = FrontCode{
+					bb_OpenDoor(A, 100)
+					bb_TrayOut(C, 50)
+					repeat {
+						bb_TrayOut(C, 10)
+					} until tPress_touch1EventPress
+					bb_Stop( [ A B C  ] )
+					TrayStatus = 10
+					CodeCount = 0
+				}
+				else
+				{
+					if CodeCount = RearCode{
+						bb_TrayIn(C, 50)
+						repeat {
+							bb_TrayIn(C, 10)
+						} until tPress_touch1EventPress
+						bb_Stop( [ A B C  ] )
+						TrayStatus = -10
+						CodeCount = 0
+					}
+					else
+					{
+						if CodeCount > 0{
+							sound 5
+							CodeCount = 0
+						}
+						else
+						{
+						} 
+					} 
+				} 
+			}
+			else
+			{
+				if TrayStatus > 0{
+					bb_TrayIn(C, 50)
+					repeat {
+						bb_TrayIn(C, 10)
+					} until tPress_touch1EventPress
+					bb_Stop( [ A B C  ] )
+					bb_CloseDoor(A, 100)
+					TrayStatus = 0
+					CodeCount = 0
+				}
+				else
+				{
+					bb_TrayOut(C, 50)
+					repeat {
+						bb_TrayOut(C, 10)
+					} until tPress_touch1EventPress
+					bb_Stop( [ A B C  ] )
+					TrayStatus = 0
+					CodeCount = 0
+				} 
+			} 
+		} restart on fail
+	} restart on event
+}

@@ -1,0 +1,25 @@
+Roverbot level 1: Guardbot
+
+== Challenge ==
+Welcome to Roverbot Challenges.
+The Challenge is to make your Robot patrol back and forth until touched.
+
+== Design ==
+Create your own Roverbot or look in the Roverbot Section of the Constructopedia to build a Roverbot Driving Base.
+Your Roverbot needs:
+-2 motors
+-wheel attachments
+-1 single bumper
+
+== Program ==
+Make your Roverbot:
+1) Go Forward for 2 seconds
+2) Spin Left for 180 degrees (about 2 seconds)
+3) Repeat Until Touched
+You will need green RCX Code blocks and an Orange Repeat block.  You will have to adjust the time you spin left depending on the friction of the surface.
+
+== Check list ==
+Does your Roverbot:
+·Go Forward for 2 seconds?
+·Spin Left for 2 seconds?
+·Continue until you hit the bumper?

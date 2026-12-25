@@ -1,0 +1,229 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var LastSqueeze = 0
+	var ToneSelect = 0
+	var ToneList1 = 0
+	var ToneList2 = 0
+	var ToneList3 = 0
+	var ToneList4 = 0
+	var HandSqueezes = 0
+	var Mistakes = 0
+	var Ready = 0
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tRelease_touch1EventRelease when touch1.released
+	
+	event timer1_timer1Event when timer1 > 5event equal_HandSqueezesEventEqual when HandSqueezes = 10
+	event equal_HandSqueezesEventEqual0 when HandSqueezes = 20
+	event equal_HandSqueezesEventEqual1 when HandSqueezes = 30
+	event equal_HandSqueezesEventEqual2 when HandSqueezes = 40
+	
+	main {
+		ext InterfaceType "kInventorBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		start TimerWatcher1
+		start variableWatcher2
+		start variableWatcher3
+		start variableWatcher4
+		start variableWatcher5
+		rcx_Priority( 8)
+		trigger tRelease_touch1EventRelease
+		trigger timer1_timer1Event
+		trigger equal_HandSqueezesEventEqual
+		trigger equal_HandSqueezesEventEqual0
+		trigger equal_HandSqueezesEventEqual1
+		trigger equal_HandSqueezesEventEqual2
+		try {
+			display LastSqueeze:1
+		} retry on fail
+		wait 100
+		try {
+			ToneSelect = ( Random 10 to 20 )
+		} retry on fail
+		try {
+			if ToneSelect < 15{
+				ToneList1 = 10
+				tone 1000 for 50
+			}
+			else
+			{
+				ToneList1 = 20
+				sound 2
+			} 
+		} retry on fail
+		wait 100
+		try {
+			ToneSelect = ( Random 10 to 20 )
+		} retry on fail
+		try {
+			if ToneSelect < 15{
+				ToneList2 = 10
+				tone 1000 for 50
+			}
+			else
+			{
+				ToneList2 = 20
+				sound 2
+			} 
+		} retry on fail
+		wait 100
+		try {
+			ToneSelect = ( Random 10 to 20 )
+		} retry on fail
+		try {
+			if ToneSelect < 15{
+				ToneList3 = 10
+				tone 1000 for 50
+			}
+			else
+			{
+				ToneList3 = 20
+				sound 2
+			} 
+		} retry on fail
+		wait 100
+		try {
+			ToneSelect = ( Random 10 to 20 )
+		} retry on fail
+		try {
+			if ToneSelect < 15{
+				ToneList4 = 10
+				tone 1000 for 50
+			}
+			else
+			{
+				ToneList4 = 20
+				sound 2
+			} 
+		} retry on fail
+		wait 100
+		try {
+			Ready = 10
+			sound 6
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tRelease_touch1EventRelease
+	{ 
+		rcx_Priority( 3 )
+		try {
+			if Ready = 10{
+				counter1 += 10
+				sound 1
+				clear Timer1
+			}
+			else
+			{
+			} 
+		} restart on fail
+	} restart on event
+	watcher TimerWatcher1 monitor timer1_timer1Event
+	{
+		rcx_Priority( 8)
+		priority 1
+		try {
+			if counter1 = 0{
+			}
+			else
+			{
+				if counter1 > 20{
+					Ready = 0
+					bb_MoveArm(A, 200)
+					sound 5
+					wait 100
+					stop tasks
+				}
+				else
+				{
+					if counter1 = 20{
+						LastSqueeze = 20
+					}
+					else
+					{
+						LastSqueeze = 10
+					} 
+					HandSqueezes += 10
+					counter1 = 0
+				} 
+			} 
+		} restart on fail
+	} restart on event
+	watcher variableWatcher2 monitor equal_HandSqueezesEventEqual
+	{
+		rcx_Priority( 2 )
+		try {
+			if LastSqueeze = ToneList1{
+			}
+			else
+			{
+				Ready = 0
+				bb_MoveArm(A, 200)
+				sound 5
+				wait 100
+				stop tasks
+			} 
+		} restart on fail
+	} restart on event
+	watcher variableWatcher3 monitor equal_HandSqueezesEventEqual0
+	{
+		rcx_Priority( 2 )
+		try {
+			if LastSqueeze = ToneList2{
+			}
+			else
+			{
+				Ready = 0
+				bb_MoveArm(A, 200)
+				sound 5
+				wait 100
+				stop tasks
+			} 
+		} restart on fail
+	} restart on event
+	watcher variableWatcher4 monitor equal_HandSqueezesEventEqual1
+	{
+		rcx_Priority( 2 )
+		try {
+			if LastSqueeze = ToneList3{
+			}
+			else
+			{
+				Ready = 0
+				bb_MoveArm(A, 200)
+				sound 5
+				wait 100
+				stop tasks
+			} 
+		} restart on fail
+	} restart on event
+	watcher variableWatcher5 monitor equal_HandSqueezesEventEqual2
+	{
+		rcx_Priority( 2 )
+		try {
+			if LastSqueeze = ToneList4{
+				repeat 3 {
+					bb_PlayNote( 659, 20, 20 )
+					bb_PlayNote( 831, 20, 20 )
+					bb_PlayNote( 988, 20, 20 )
+					bb_PlayNote( 831, 20, 20 )
+				}
+				bb_PlayNote( 659, 80, 80 )
+			}
+			else
+			{
+				Ready = 0
+				bb_MoveArm(A, 200)
+				sound 5
+				wait 100
+			} 
+			stop tasks
+		} restart on fail
+	} restart on event
+}

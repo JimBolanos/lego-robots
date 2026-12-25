@@ -1,0 +1,26 @@
+Candy Sorter
+
+== Challenge ==
+The Challenge is to create a Robot to dispense candy and then sort it according to color.
+Use candy or another spherical object that can fit in the dispenser.
+You can make sorting bins out of LEGO pieces or use cups.
+
+== Design ==
+KEY FEATURES:
+1. Light Sensor can detect light value of the candy
+2. Treads drop off the candy
+3. Rotating base allows the candy to be dropped off in the appropriate place
+
+== Program ==
+First you will need to find out what light values it sees for different colors.  Display the values on the RCX LCD.
+Once you have the values you can use them in your program to sort the objects.
+
+== Check list ==
+Does your Robot:
+·Dispense candy?
+·Sort between colors?
+·Unload the candy off the conveyer belt?
+
+== Take-offs ==
+Turn your Robot from a candy sorter to a candy dispenser.
+Use the Light Sensor to read a card (just like it did in the Security Vault) and have it dispense candy only if you put the correct code through.

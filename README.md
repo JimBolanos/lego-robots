@@ -2,81 +2,75 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="19%" alt="Robot Inventor: 26 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="19%" alt="EV3: 23 robots"></a>
+<a href="#rcx"><img src="assets/card-rcx.png" width="19%" alt="RCX: 6 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="19%" alt="NXT: 4 robots"></a>
-<a href="#rcx"><img src="assets/card-rcx.png" width="19%" alt="RCX: coming soon"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="19%" alt="EV3: 23 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="19%" alt="SPIKE Prime: 37 lessons"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="19%" alt="Robot Inventor: 26 robots"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
 
 | Brick | Go to |
 |---|---|
-| **Robot Inventor** | [Set robots (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
-| **EV3** | [Home set (31313)](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set (45544)](#ev3-education-set) |
+| **RCX** | [RIS 2.0 set (3804)](#rcx-20-set-3804) · [RIS 1.0 set (9719)](#rcx) |
 | **NXT** | [NXT 2.0 set (8547)](#nxt-20-set-8547) · [NXT 1.0 set (8527)](#nxt-10-set-8527) |
-| **RCX** | [RIS 1.0 set (9719)](#rcx) |
+| **EV3** | [Home set (31313)](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set (45544)](#ev3-education-set) |
 | **SPIKE Prime** | [Units (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
+| **Robot Inventor** | [Set robots (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
-
-## Robot Inventor
-
-<a href="Lego%20Robot%20Inventor"><img src="assets/strip-inventor.png" width="100%" alt="Robot Inventor"></a>
 
 > 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
 
-> 🧱 **New: [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) of all the programs, ready to test.** They do not need the LEGO app. They have not been tried on real robots yet, so please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
+## RCX 2.0 set (3804)
 
-### Robot Inventor: set robots
-
-The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)**
+Roverbot, Acrobot and Inventorbot of the Robotics Invention System 2.0, plus the Pro challenges, with PDF building instructions, programs and videos. **[See every model →](Lego%20RCX%202.0)**
 
 <table><tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><img src="Lego%20Robot%20Inventor/imagenes/CA001D.jpg" height="95" alt="Charlie"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>14 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><img src="Lego%20Robot%20Inventor/imagenes/TA001.jpg" height="95" alt="Tricky"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>10 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><img src="Lego%20Robot%20Inventor/imagenes/GA001B.jpg" height="95" alt="Gelo"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>7 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><img src="Lego%20Robot%20Inventor/imagenes/Blast.jpg" height="95" alt="Blast"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>11 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Roverbot"><img src="Lego%20RCX%202.0/Roverbot/Roverbot.png" height="120" alt="Roverbot"></a><br><a href="Lego%20RCX%202.0/Roverbot"><b>Roverbot</b></a><br><sub>3 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Acrobot"><img src="Lego%20RCX%202.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%202.0/Acrobot"><b>Acrobot</b></a><br><sub>3 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Inventorbot"><img src="Lego%20RCX%202.0/Inventorbot/Inventorbot.png" height="120" alt="Inventorbot"></a><br><a href="Lego%20RCX%202.0/Inventorbot"><b>Inventorbot</b></a><br><sub>3 challenges</sub></td>
 </tr></table>
 
-### Robot Inventor: community models
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-21 fan models from the Robot Inventor app. **[See the full guide →](Lego%20Robot%20Inventor/README.md#-community-models)**
+## RCX
 
-<table>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Lightplane"><img src="Lego%20Robot%20Inventor/imagenes/15-FA10.png" height="95" alt="Lightplane"></a><br><a href="Lego%20Robot%20Inventor/Community/Lightplane"><b>Lightplane</b></a><br><sub>by Ahmad Sahar</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Course%20Bot"><img src="Lego%20Robot%20Inventor/imagenes/15-FA13.png" height="95" alt="Course Bot"></a><br><a href="Lego%20Robot%20Inventor/Community/Course%20Bot"><b>Course Bot</b></a><br><sub>by Eric Steenstra</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Lilly"><img src="Lego%20Robot%20Inventor/imagenes/15-FA14.png" height="95" alt="Lilly"></a><br><a href="Lego%20Robot%20Inventor/Community/Lilly"><b>Lilly</b></a><br><sub>by Andressa Corrente Martins</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Swipe%20It"><img src="Lego%20Robot%20Inventor/imagenes/15-FA16.png" height="95" alt="Swipe It"></a><br><a href="Lego%20Robot%20Inventor/Community/Swipe%20It"><b>Swipe It</b></a><br><sub>by Martyn Boogaarts</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Neptunian"><img src="Lego%20Robot%20Inventor/imagenes/15-FA17.png" height="95" alt="Neptunian"></a><br><a href="Lego%20Robot%20Inventor/Community/Neptunian"><b>Neptunian</b></a><br><sub>by Ivan Filippov</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA11A.png" height="95" alt="Dance Class I"></a><br><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20I"><b>Dance Class I</b></a><br><sub>by Anika Brandsma</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA11B.png" height="95" alt="Dance Class II"></a><br><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20II"><b>Dance Class II</b></a><br><sub>by Anika Brandsma</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA12A.png" height="95" alt="Balancing Bot I"></a><br><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20I"><b>Balancing Bot I</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA12B.png" height="95" alt="Balancing Bot II"></a><br><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20II"><b>Balancing Bot II</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA15A.png" height="95" alt="Color Catcher I"></a><br><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20I"><b>Color Catcher I</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA15B.png" height="95" alt="Color Catcher II"></a><br><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20II"><b>Color Catcher II</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA18A.png" height="95" alt="Shuttle Simulator I"></a><br><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20I"><b>Shuttle Simulator I</b></a><br><sub>by Nard Strijbosch</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA18B.png" height="95" alt="Shuttle Simulator II"></a><br><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20II"><b>Shuttle Simulator II</b></a><br><sub>by Nard Strijbosch</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Exploration%20Rover"><img src="Lego%20Robot%20Inventor/imagenes/FA004.jpg" height="95" alt="Exploration Rover"></a><br><a href="Lego%20Robot%20Inventor/Community/Exploration%20Rover"><b>Exploration Rover</b></a><br><sub>by Laurens Valk</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Sea%20Turtle"><img src="Lego%20Robot%20Inventor/imagenes/FA007.jpg" height="95" alt="Sea Turtle"></a><br><a href="Lego%20Robot%20Inventor/Community/Sea%20Turtle"><b>Sea Turtle</b></a><br><sub>by Anika Brandsma</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Melody%20Maker"><img src="Lego%20Robot%20Inventor/imagenes/FA009.jpg" height="95" alt="Melody Maker"></a><br><a href="Lego%20Robot%20Inventor/Community/Melody%20Maker"><b>Melody Maker</b></a><br><sub>by Arvind &amp; Sanjay Seshan</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Pet%20Gelo"><img src="Lego%20Robot%20Inventor/imagenes/FA002.jpg" height="95" alt="Pet Gelo"></a><br><a href="Lego%20Robot%20Inventor/Community/Pet%20Gelo"><b>Pet Gelo</b></a><br><sub>by Anika Brandsma</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Tricky%20Flippin%27"><img src="Lego%20Robot%20Inventor/imagenes/FA005.jpg" height="95" alt="Tricky Flippin'"></a><br><a href="Lego%20Robot%20Inventor/Community/Tricky%20Flippin%27"><b>Tricky Flippin'</b></a><br><sub>by Anton Vanhoucke</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Salamoot"><img src="Lego%20Robot%20Inventor/imagenes/FA006.jpg" height="95" alt="Salamoot"></a><br><a href="Lego%20Robot%20Inventor/Community/Salamoot"><b>Salamoot</b></a><br><sub>by Marc-André Bazergui</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Print%20and%20Scan"><img src="Lego%20Robot%20Inventor/imagenes/FA003.jpg" height="95" alt="Print and Scan"></a><br><a href="Lego%20Robot%20Inventor/Community/Print%20and%20Scan"><b>Print and Scan</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Wreckin%27%20Bot"><img src="Lego%20Robot%20Inventor/imagenes/FA008.jpg" height="95" alt="Wreckin' Bot"></a><br><a href="Lego%20Robot%20Inventor/Community/Wreckin%27%20Bot"><b>Wreckin' Bot</b></a><br><sub>by Anton Vanhoucke</sub></td>
-</tr>
-</table>
+The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with PDF building instructions for six models and videos. **[See every model →](Lego%20RCX%201.0)**
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+## NXT
+
+<a href="Lego%20NXT%202.0"><img src="assets/strip-nxt.png" width="100%" alt="NXT"></a>
+
+### NXT 2.0 set (8547)
+
+The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Shooterbot"><img src="Lego%20NXT%202.0/Shooterbot/Shooterbot.png" height="95" alt="Shooterbot"></a><br><a href="Lego%20NXT%202.0/Shooterbot"><b>Shooterbot</b></a><br><sub>42 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Color%20Sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/Color%20Sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/Robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
+</tr></table>
+
+### NXT 1.0 set (8527)
+
+The four robots of set 8527, with PDF building instructions and guides. **[See every stage →](Lego%20NXT%201.0)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/TriBot"><img src="Lego%20NXT%201.0/TriBot/TriBot.png" height="95" alt="TriBot"></a><br><a href="Lego%20NXT%201.0/TriBot"><b>TriBot</b></a><br><sub>48 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/RoboArm%20T-56"><img src="Lego%20NXT%201.0/RoboArm%20T-56/RoboArm%20T-56.png" height="95" alt="RoboArm T-56"></a><br><a href="Lego%20NXT%201.0/RoboArm%20T-56"><b>RoboArm T-56</b></a><br><sub>79 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Spike"><img src="Lego%20NXT%201.0/Spike/Spike.png" height="95" alt="Spike"></a><br><a href="Lego%20NXT%201.0/Spike"><b>Spike</b></a><br><sub>73 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Alpha%20Rex"><img src="Lego%20NXT%201.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%201.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>96 building steps</sub></td>
+</tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
@@ -138,46 +132,6 @@ The four models of the Education core set (45544), with building videos and EV3 
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-## NXT
-
-<a href="Lego%20NXT%202.0"><img src="assets/strip-nxt.png" width="100%" alt="NXT"></a>
-
-### NXT 2.0 set (8547)
-
-The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
-
-<table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Shooterbot"><img src="Lego%20NXT%202.0/Shooterbot/Shooterbot.png" height="95" alt="Shooterbot"></a><br><a href="Lego%20NXT%202.0/Shooterbot"><b>Shooterbot</b></a><br><sub>42 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Color%20Sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/Color%20Sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/Robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
-</tr></table>
-
-### NXT 1.0 set (8527)
-
-The four robots of set 8527, with PDF building instructions and guides. **[See every stage →](Lego%20NXT%201.0)**
-
-<table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/TriBot"><img src="Lego%20NXT%201.0/TriBot/TriBot.png" height="95" alt="TriBot"></a><br><a href="Lego%20NXT%201.0/TriBot"><b>TriBot</b></a><br><sub>48 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/RoboArm%20T-56"><img src="Lego%20NXT%201.0/RoboArm%20T-56/RoboArm%20T-56.png" height="95" alt="RoboArm T-56"></a><br><a href="Lego%20NXT%201.0/RoboArm%20T-56"><b>RoboArm T-56</b></a><br><sub>79 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Spike"><img src="Lego%20NXT%201.0/Spike/Spike.png" height="95" alt="Spike"></a><br><a href="Lego%20NXT%201.0/Spike"><b>Spike</b></a><br><sub>73 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Alpha%20Rex"><img src="Lego%20NXT%201.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%201.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>96 building steps</sub></td>
-</tr></table>
-
-<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
-
-## RCX
-
-The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with PDF building instructions for six models and videos. **[See every model →](Lego%20RCX%201.0)**
-
-<table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
-</tr></table>
-
-<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
-
 ## SPIKE Prime
 
 <a href="Lego%20SPIKE%20Prime"><img src="assets/strip-spike.png" width="100%" alt="SPIKE Prime"></a>
@@ -194,6 +148,64 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><img src="Lego%20SPIKE%20Prime/04%20-%20Competition%20Ready/Competition%20Ready.png" height="130" alt="Competition Ready"></a><br><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><b>Competition Ready</b></a><br><sub>8 lessons</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><img src="Lego%20SPIKE%20Prime/05%20-%20Training%20Trackers/Training%20Trackers.png" height="130" alt="Training Trackers"></a><br><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><b>Training Trackers</b></a><br><sub>6 lessons</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><img src="Lego%20SPIKE%20Prime/06%20-%20Supplementary%20Lessons/Supplementary%20Lessons.png" height="130" alt="Supplementary Lessons"></a><br><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><b>Supplementary Lessons</b></a><br><sub>5 lessons</sub></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+## Robot Inventor
+
+<a href="Lego%20Robot%20Inventor"><img src="assets/strip-inventor.png" width="100%" alt="Robot Inventor"></a>
+
+> 🧱 **New: [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) of all the programs, ready to test.** They do not need the LEGO app. They have not been tried on real robots yet, so please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
+
+### Robot Inventor: set robots
+
+The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)**
+
+<table><tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><img src="Lego%20Robot%20Inventor/imagenes/CA001D.jpg" height="95" alt="Charlie"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>14 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><img src="Lego%20Robot%20Inventor/imagenes/TA001.jpg" height="95" alt="Tricky"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>10 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><img src="Lego%20Robot%20Inventor/imagenes/GA001B.jpg" height="95" alt="Gelo"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>7 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><img src="Lego%20Robot%20Inventor/imagenes/Blast.jpg" height="95" alt="Blast"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>11 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
+</tr></table>
+
+### Robot Inventor: community models
+
+21 fan models from the Robot Inventor app. **[See the full guide →](Lego%20Robot%20Inventor/README.md#-community-models)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Lightplane"><img src="Lego%20Robot%20Inventor/imagenes/15-FA10.png" height="95" alt="Lightplane"></a><br><a href="Lego%20Robot%20Inventor/Community/Lightplane"><b>Lightplane</b></a><br><sub>by Ahmad Sahar</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Course%20Bot"><img src="Lego%20Robot%20Inventor/imagenes/15-FA13.png" height="95" alt="Course Bot"></a><br><a href="Lego%20Robot%20Inventor/Community/Course%20Bot"><b>Course Bot</b></a><br><sub>by Eric Steenstra</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Lilly"><img src="Lego%20Robot%20Inventor/imagenes/15-FA14.png" height="95" alt="Lilly"></a><br><a href="Lego%20Robot%20Inventor/Community/Lilly"><b>Lilly</b></a><br><sub>by Andressa Corrente Martins</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Swipe%20It"><img src="Lego%20Robot%20Inventor/imagenes/15-FA16.png" height="95" alt="Swipe It"></a><br><a href="Lego%20Robot%20Inventor/Community/Swipe%20It"><b>Swipe It</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Neptunian"><img src="Lego%20Robot%20Inventor/imagenes/15-FA17.png" height="95" alt="Neptunian"></a><br><a href="Lego%20Robot%20Inventor/Community/Neptunian"><b>Neptunian</b></a><br><sub>by Ivan Filippov</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA11A.png" height="95" alt="Dance Class I"></a><br><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20I"><b>Dance Class I</b></a><br><sub>by Anika Brandsma</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA11B.png" height="95" alt="Dance Class II"></a><br><a href="Lego%20Robot%20Inventor/Community/Dance%20Class%20II"><b>Dance Class II</b></a><br><sub>by Anika Brandsma</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA12A.png" height="95" alt="Balancing Bot I"></a><br><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20I"><b>Balancing Bot I</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA12B.png" height="95" alt="Balancing Bot II"></a><br><a href="Lego%20Robot%20Inventor/Community/Balancing%20Bot%20II"><b>Balancing Bot II</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA15A.png" height="95" alt="Color Catcher I"></a><br><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20I"><b>Color Catcher I</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA15B.png" height="95" alt="Color Catcher II"></a><br><a href="Lego%20Robot%20Inventor/Community/Color%20Catcher%20II"><b>Color Catcher II</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20I"><img src="Lego%20Robot%20Inventor/imagenes/15-FA18A.png" height="95" alt="Shuttle Simulator I"></a><br><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20I"><b>Shuttle Simulator I</b></a><br><sub>by Nard Strijbosch</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20II"><img src="Lego%20Robot%20Inventor/imagenes/15-FA18B.png" height="95" alt="Shuttle Simulator II"></a><br><a href="Lego%20Robot%20Inventor/Community/Shuttle%20Simulator%20II"><b>Shuttle Simulator II</b></a><br><sub>by Nard Strijbosch</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Exploration%20Rover"><img src="Lego%20Robot%20Inventor/imagenes/FA004.jpg" height="95" alt="Exploration Rover"></a><br><a href="Lego%20Robot%20Inventor/Community/Exploration%20Rover"><b>Exploration Rover</b></a><br><sub>by Laurens Valk</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Sea%20Turtle"><img src="Lego%20Robot%20Inventor/imagenes/FA007.jpg" height="95" alt="Sea Turtle"></a><br><a href="Lego%20Robot%20Inventor/Community/Sea%20Turtle"><b>Sea Turtle</b></a><br><sub>by Anika Brandsma</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Melody%20Maker"><img src="Lego%20Robot%20Inventor/imagenes/FA009.jpg" height="95" alt="Melody Maker"></a><br><a href="Lego%20Robot%20Inventor/Community/Melody%20Maker"><b>Melody Maker</b></a><br><sub>by Arvind &amp; Sanjay Seshan</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Pet%20Gelo"><img src="Lego%20Robot%20Inventor/imagenes/FA002.jpg" height="95" alt="Pet Gelo"></a><br><a href="Lego%20Robot%20Inventor/Community/Pet%20Gelo"><b>Pet Gelo</b></a><br><sub>by Anika Brandsma</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Tricky%20Flippin%27"><img src="Lego%20Robot%20Inventor/imagenes/FA005.jpg" height="95" alt="Tricky Flippin'"></a><br><a href="Lego%20Robot%20Inventor/Community/Tricky%20Flippin%27"><b>Tricky Flippin'</b></a><br><sub>by Anton Vanhoucke</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Salamoot"><img src="Lego%20Robot%20Inventor/imagenes/FA006.jpg" height="95" alt="Salamoot"></a><br><a href="Lego%20Robot%20Inventor/Community/Salamoot"><b>Salamoot</b></a><br><sub>by Marc-André Bazergui</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Print%20and%20Scan"><img src="Lego%20Robot%20Inventor/imagenes/FA003.jpg" height="95" alt="Print and Scan"></a><br><a href="Lego%20Robot%20Inventor/Community/Print%20and%20Scan"><b>Print and Scan</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Community/Wreckin%27%20Bot"><img src="Lego%20Robot%20Inventor/imagenes/FA008.jpg" height="95" alt="Wreckin' Bot"></a><br><a href="Lego%20Robot%20Inventor/Community/Wreckin%27%20Bot"><b>Wreckin' Bot</b></a><br><sub>by Anton Vanhoucke</sub></td>
 </tr>
 </table>
 
@@ -218,6 +230,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 1.0/`, `Lego RCX 1.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

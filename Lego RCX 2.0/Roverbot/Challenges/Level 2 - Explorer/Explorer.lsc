@@ -1,0 +1,49 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	sensor touch3 on 3
+	touch3 is switch as boolean
+	event tPress_touch3EventPress when touch3.pressed
+	
+	
+	main {
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		start TouchWatcher1
+		rcx_Priority( 8)
+		trigger tPress_touch1EventPress
+		trigger tPress_touch3EventPress
+		try {
+			bb_ZigZag(A, C, 80, 25 )
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tPress_touch1EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			sound 2
+			bb_Backward(A, C, 100)
+			bb_TurnRight(A, C, 50)
+		} restart on fail
+	} restart on event
+	watcher TouchWatcher1 monitor tPress_touch3EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			sound 2
+			bb_Backward(A, C, 100)
+			bb_TurnLeft(A, C, 50)
+		} restart on fail
+	} restart on event
+}

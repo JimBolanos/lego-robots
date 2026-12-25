@@ -1,0 +1,35 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor light2 on 2
+	light2 is light as percent
+	event lDark_light2EventLow when light2.low
+	
+	
+	main {
+		ext InterfaceType "kFreestyle"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			power [ A C  ] 8
+			direction [ A C  ] [ ]
+			on [ A C  ] 
+		} retry on fail
+		try {
+			forever {
+				if light2 < lDark_light2EventLow.low {
+					off [ A C  ] 
+				}
+				else
+				{
+					on [ A C  ] 
+				} 
+			}
+		} retry on fail
+	}
+	
+	
+}

@@ -1,0 +1,25 @@
+Security Vault
+
+== Challenge ==
+The Challenge is to create a Robot to safeguard your valuables.
+Create a security card that will be read by the Light Sensor.
+When the Robot sees the correct code the door will open and the tray will come out.
+There is also a secret compartment behind that you can program with a separate security code.
+
+== Design ==
+KEY FEATURES:
+1. A compartment to put your valuables in
+2. The door opens and closes
+3. The card reader has a Light Sensor
+
+== Program ==
+First you will need to make a security card.  You can have the program display the code it reads on the LCD display.  Then you can have the program check for that code.
+
+== Check list ==
+Does your Robot:
+·Correctly read your security card?
+·Open and close the door?
+·Move the tray in and out?
+
+== Take-offs ==
+Make your Robot react to blinks of light instead of a security card by having the Light Sensor point outward.

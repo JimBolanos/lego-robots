@@ -1,0 +1,23 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	
+	main {
+		ext LogBook ""
+		
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			repeat 5 {
+				tone 1 for 100
+				wait 100
+			}
+		} retry on fail
+	}
+	
+	
+}

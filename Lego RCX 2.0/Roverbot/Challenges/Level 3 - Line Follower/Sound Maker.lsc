@@ -1,0 +1,26 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	counter myLight = 0
+	sensor light2 on 2
+	light2 is light as percent
+	
+	main {
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			forever {
+				myLight = (light2*10)
+				rcx_Multiply( myLight,200)
+				tone (myLight/10) for 50
+				bb_Forward(A, C, 50)
+			}
+		} retry on fail
+	}
+	
+	
+}

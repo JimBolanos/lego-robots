@@ -1,0 +1,65 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var HandSqueezes = 0
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tRelease_touch1EventRelease when touch1.released
+	
+	sensor light2 on 2
+	light2 is light as percent
+	event lBrite_light2EventHigh when light2.high
+	
+	
+	main {
+		ext InterfaceType "kInventorBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		trigger lBrite_light2EventHigh
+		start TouchWatcher0
+		rcx_Priority( 8)
+		trigger tRelease_touch1EventRelease
+		try {
+			display HandSqueezes:1
+		} retry on fail
+		wait until lBrite_light2EventHigh
+		try {
+			sound 4
+			counter1 += 10
+		} retry on fail
+		wait 300
+		try {
+			counter1 = 0
+		} retry on fail
+		try {
+			if HandSqueezes = 10{
+			}
+			else
+			{
+				bb_RotateLeft(C, 100)
+				bb_MoveArm(A, 200)
+				bb_RotateRight(C, 100)
+			} 
+		} retry on fail
+		try {
+			stop tasks
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tRelease_touch1EventRelease
+	{ 
+		rcx_Priority( 3 )
+		try {
+			if counter1 = 10{
+				HandSqueezes = 10
+			}
+			else
+			{
+			} 
+		} restart on fail
+	} restart on event
+}

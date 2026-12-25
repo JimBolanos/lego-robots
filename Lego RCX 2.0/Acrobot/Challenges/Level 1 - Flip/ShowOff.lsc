@@ -1,0 +1,22 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	
+	main {
+		ext InterfaceType "kAcroBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			forever {
+				bb_Forward(A, C, ( Random 5 to 15 ) * 10)
+				bb_Backward(A, C, ( Random 5 to 15 ) * 10)
+				bb_RandomMove(A, C, 100 )
+			}
+		} retry on fail
+	}
+	
+	
+}

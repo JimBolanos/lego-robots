@@ -1,0 +1,28 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var MyTone = 0
+	
+	main {
+		ext LogBook ""
+		
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			MyTone = 270
+		} retry on fail
+		try {
+			repeat 5 {
+				rcx_Multiply( MyTone,20)
+				tone (MyTone/10) for 100
+				wait 100
+			}
+		} retry on fail
+	}
+	
+	
+}

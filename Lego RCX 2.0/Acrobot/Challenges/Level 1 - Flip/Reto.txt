@@ -1,0 +1,24 @@
+Acrobot level 1: Flip
+
+== Challenge ==
+Welcome to Acrobot Challenges.
+The Challenge is to make your Robot flip back and forth forever.
+
+== Design ==
+Create your own Acrobot or look in the Acrobot Section of the Constructopedia to build an Acrobot Driving Base.
+Your Acrobot needs:
+-2 motors
+-1 big wheel set (4 wheels)
+
+== Program ==
+Make your Acrobot:
+1) Move Forward for one second
+2) Move Backward for one second
+3) Repeat Forever
+You will need green RCX Code blocks and an orange Repeat block.
+
+== Check list ==
+Does your Acrobot:
+·Move forward?
+·Move backward?
+·Flip?

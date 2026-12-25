@@ -1,0 +1,49 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	sensor light2 on 2
+	light2 is light as percent
+	event lBrite_light2EventHigh when light2.high
+	
+	
+	main {
+		ext InterfaceType "kAcroBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		start LightWatcher1
+		rcx_Priority( 8)
+		trigger tPress_touch1EventPress
+		trigger lBrite_light2EventHigh
+		try {
+			forever {
+				bb_Forward(A, C, 100)
+			}
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tPress_touch1EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			bb_Backward(A, C, 100)
+			bb_SpinRight(A, C, 100)
+		} restart on fail
+	} restart on event
+	watcher LightWatcher1 monitor lBrite_light2EventHigh
+	{
+		rcx_Priority( 4 )
+		try {
+			bb_Backward(A, C, 100)
+			bb_SpinRight(A, C, 100)
+		} restart on fail
+	} restart on event
+}

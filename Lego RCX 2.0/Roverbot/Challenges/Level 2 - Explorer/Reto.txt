@@ -1,0 +1,26 @@
+Roverbot level 2: Explorer
+
+== Challenge ==
+The Challenge is to make your Roverbot avoid obstacles.  Start by having your Robot zig-zag forward.  When your Roverbot's left or right bumper hits an obstacle, make your Roverbot beep, move backward, turn away from the obstacle, and then zig-zag forward again.
+
+== Design ==
+Create your own Roverbot or look in the Roverbot Section of the Constructopedia to build a Roverbot Driving Base.
+Your Roverbot needs:
+-2 motors
+-wheel attachments
+-1 double bumper
+
+== Program ==
+Make your Roverbot:
+1) Zig-zag forwards
+2) When it hits an obstacle Beep and go Backward for 1 second
+3) Turn Right when the left bumper is pressed
+4) Turn Left when the right bumper is pressed
+5) Zig-zag forward again
+You will need green RCX Code blocks and two blue Touch Sensor Watchers.
+
+== Check list ==
+Does your Roverbot:
+·Beep and go Backward when it hits an obstacle? 
+·Turn Right when the left bumper is pressed or left when the right bumper is pressed? 
+·Zig-zag forward again?

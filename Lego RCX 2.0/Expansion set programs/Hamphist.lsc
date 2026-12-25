@@ -1,0 +1,39 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    sensor s1 on 1
+    s1 is switch as boolean
+    sensor s2 on 2
+    s2 is light as percent
+    event e1 when s2 is 0..41
+    event e2 when s2 is 0..0
+    
+    macro MCHAMMER {
+        if s1 is closed {
+            off [C]
+            on [A] for 500
+            reverse [C]
+            on [C] for 250
+            reverse [C]
+        }
+    }
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        start w1
+        power [C] 8
+        power [A] 4
+        direction [A] []
+        direction [C] []
+        forever {
+            MCHAMMER
+        }
+    }
+    watcher w1 monitor e1 {
+    on [C]
+} restart on event
+}

@@ -1,0 +1,28 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	main {
+		ext LogBook ""
+		
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		trigger tPress_touch1EventPress
+		try {
+			repeat 4 {
+				bb_Forward(A, C, 100)
+				wait until tPress_touch1EventPress
+				bb_TurnRight(A, C, 200)
+			}
+		} retry on fail
+	}
+	
+	
+}

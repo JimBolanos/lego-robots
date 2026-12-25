@@ -1,0 +1,29 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	
+	main {
+		ext LogBook ""
+		
+		ext InterfaceType "kRoverBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			bb_Forward(A, C, 100)
+		} retry on fail
+		try {
+			bb_SpinLeft(A, C, 200)
+		} retry on fail
+		try {
+			bb_ZigZag(A, C, 4, 25 )
+		} retry on fail
+		try {
+			bb_SpinRight(A, C, 200)
+		} retry on fail
+	}
+	
+	
+}

@@ -1,0 +1,27 @@
+Deliverybot
+
+== Challenge ==
+The Challenge is to create a Robot to  pick up an object, drive to a new location and drop it off.
+Put the object you want to pick up on the special stand.
+The left bumper has a Touch Sensor in it so it can backup and turn when it runs into something.
+
+== Design ==
+KEY FEATURES:
+1. Place object you want to deliver on the platform
+2. The bumper has a Touch Sensor in it so the Deliverybot knows if it has run into something
+3. The Light Sensor can tell when the delivery platform is ready to be picked up
+4. The treads pick up and drop off the delivery platform
+5. This Touch Sensor knows when the delivery platform is securely in place
+
+== Program ==
+Start out simple by placing the object to pick up directly in front of the Robot and having it deliver to somewhere close by.
+
+== Check list ==
+Does your Robot:
+·Pick up objects?
+·Drive forward, backward and turn?
+·Drop off objects?
+
+== Take-offs ==
+Make your Robot follow a path from your bedroom to the kitchen.
+You will have to time out how long your Robot can go forward before it needs to turn and how much time it needs to turn before moving forward again.

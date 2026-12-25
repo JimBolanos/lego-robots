@@ -1,0 +1,23 @@
+Roverbot level 3: Line Follower
+
+== Challenge ==
+The Challenge is to make your Roverbot follow the black line on your Test Pad.
+
+== Design ==
+Create your own Roverbot or look in the Roverbot Section of the Constructopedia to build a Roverbot Driving Base.
+Your Roverbot needs:
+-2 motors
+-wheel attachments
+-Light Sensor pointing down
+
+== Program ==
+Make your Roverbot: 
+1) Turn  Right when it sees white (bright) 
+2) Turn Left when it sees a black line (dark)
+You will need green RCX Code blocks, an orange Repeat block and a purple Yes or No block.
+
+== Check list ==
+Does your Roverbot:
+·See the difference between black and white?
+·Move from side to side?
+·Follow the black line around the test pad?

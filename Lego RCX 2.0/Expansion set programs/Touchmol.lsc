@@ -1,0 +1,49 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    sensor s1 on 1
+    s1 is switch as boolean
+    sensor s3 on 3
+    s3 is switch as boolean
+    
+    macro MCTOUCHRGT {
+        if s3 is closed {
+            on [A C]
+        } else {
+            off [A C]
+            sound 3
+            on [B] for (random 1 to 10) * 10
+            reverse [A]
+            on [A C] for 70
+            reverse [A]
+        }
+    }
+    
+    macro MCTOUCHLFT {
+        if s1 is closed {
+            on [A C]
+        } else {
+            off [A C]
+            sound 2
+            on [B] for (random 1 to 10) * 10
+            reverse [C]
+            on [A C] for 70
+            reverse [C]
+        }
+    }
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        direction [A] [C]
+        power [A B C] 8
+        on [A C]
+        forever {
+            MCTOUCHLFT
+            MCTOUCHRGT
+        }
+    }
+}

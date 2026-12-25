@@ -1,0 +1,42 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	
+	main {
+		ext InterfaceType "kInventorBot"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			bb_RotateLeft(C, 100)
+		} retry on fail
+		try {
+			bb_MoveArm(A, 400)
+		} retry on fail
+		try {
+			bb_PlayNote( 659, 20, 20 )
+		} retry on fail
+		try {
+			bb_PlayNote( 831, 20, 20 )
+		} retry on fail
+		try {
+			bb_PlayNote( 988, 20, 20 )
+		} retry on fail
+		try {
+			bb_PlayNote( 831, 20, 20 )
+		} retry on fail
+		try {
+			bb_PlayNote( 659, 20, 20 )
+		} retry on fail
+		try {
+			bb_PlayNote( 659, 80, 80 )
+		} retry on fail
+		try {
+			bb_RotateRight(C, 100)
+		} retry on fail
+	}
+	
+	
+}

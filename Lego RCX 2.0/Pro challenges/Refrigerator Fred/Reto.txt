@@ -1,0 +1,23 @@
+Refrigerator Fred
+
+== Challenge ==
+The Challenge is to create a Robot that will react to bright light by lowering its sunglasses and dim light by raising them.
+Try Fred out in the refrigerator and have him keep track of how many times the door has been opened.
+
+== Design ==
+KEY FEATURES:
+1. The Light Sensor can tell how bright it is
+2. Arm can move sunglasses up and down
+3. Sturdy feet to balance on
+
+== Program ==
+You will need to use blue Light Sensor blocks and Green RCX Code blocks.
+
+== Check list ==
+Does your Robot:
+·Raise its sunglasses in dim light?
+·Lower its sunglasses in bright light?
+
+== Take-offs ==
+Make your Robot guard the refrigerator by sounding an alarm when the light goes on.
+You can disable the alarm by pressing on its arm.

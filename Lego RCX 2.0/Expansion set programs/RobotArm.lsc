@@ -1,0 +1,36 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    sensor s1 on 1
+    s1 is switch as boolean
+    event e1 when s1.pressed
+    event e2 when s1.released
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        start w1
+        wait 50
+        power [A C] 5
+        direction [] [A]
+        on [A] for 400
+        direction [C] []
+        on [C]
+    }
+    watcher w1 monitor e1 {
+    reverse [C]
+    on [C] for 600
+    off [C]
+    direction [A] []
+    on [A] for 400
+    direction [C] []
+    on [C] for 330
+    off [C]
+    reverse [C]
+    on [C] for 330
+    sound 3
+} restart on event
+}

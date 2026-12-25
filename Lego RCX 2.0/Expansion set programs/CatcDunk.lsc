@@ -1,0 +1,28 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    sensor s1 on 1
+    s1 is light as percent
+    event e1 when s1 is 0..35
+    event e2 when s1 is 36..100
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        start w1
+        direction [B] []
+        direction [C] []
+        power [A B C] 8
+    }
+    watcher w1 monitor e2 {
+    on [C] for 100
+    wait 100
+    on [B] for 60
+    reverse [B C]
+    on [B C] for 100
+    reverse [B C]
+} restart on event
+}

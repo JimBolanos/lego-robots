@@ -1,0 +1,31 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	
+	main {
+		ext InterfaceType "kFreestyle"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		try {
+			power [ A C  ] 8
+			on [ A C  ] 
+		} retry on fail
+		try {
+			repeat 5 {
+				reverse [ A C  ] 
+				wait ( Random 1 to 30 ) * 10
+				reverse [ A  ] 
+				wait ( Random 1 to 30 ) * 10
+				reverse [ A  ] 
+			}
+		} retry on fail
+		try {
+			off [ A B C  ] 
+		} retry on fail
+	}
+	
+	
+}

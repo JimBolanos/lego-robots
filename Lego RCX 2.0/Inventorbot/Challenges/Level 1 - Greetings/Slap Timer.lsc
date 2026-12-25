@@ -1,0 +1,46 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	counter myTone = 0
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tRelease_touch1EventRelease when touch1.released
+	
+	event tPress_touch1EventPress when touch1.pressed
+	
+	main {
+		ext InterfaceType "kFreestyle"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		start TouchWatcher0
+		trigger tPress_touch1EventPress
+		rcx_Priority( 8)
+		trigger tRelease_touch1EventRelease
+	}
+	
+	
+	watcher TouchWatcher0 monitor tRelease_touch1EventRelease
+	{ 
+		rcx_Priority( 3 )
+		try {
+			clear Timer1
+			wait until tPress_touch1EventPress
+			if timer1 < 10 {
+				sound 3
+				bb_RotateLeft(C, 100)
+				bb_MoveArm(A, 200)
+				bb_RotateRight(C, 100)
+			}
+			else
+			{
+				sound 4
+				bb_RotateRight(C, 100)
+				bb_MoveArm(A, 200)
+				bb_RotateLeft(C, 100)
+			} 
+		} restart on fail
+	} restart on event
+}

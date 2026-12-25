@@ -1,0 +1,28 @@
+Inventorbot level 2: Thrower
+
+== Challenge ==
+The Challenge is to make your Inventorbot beep, turn and throw an object when you squeeze its hand.
+
+== Design ==
+Create your own Inventorbot or look in the Inventorbot Section of the Constructopedia to build the Inventorbot.
+Your Inventorbot needs: 
+-2 motors
+-1 squeeze arm attachment
+-1 thrower arm attachment
+-1 head
+
+== Program ==
+Make your Inventorbot: 
+1)Wait Until the hand is squeezed
+2) Beep
+3) Rotate Left for 1 second
+4) Move Arm for 2 seconds
+5) Rotate Right for 1 second
+You will need green RCX blocks and a blue Touch Sensor Watcher.
+
+== Check list ==
+Does your Inventorbot:
+·Wait until its hand is squeezed?
+·Beep?
+·Turn to the left?
+·Throw an object?

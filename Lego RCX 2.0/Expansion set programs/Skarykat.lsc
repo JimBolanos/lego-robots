@@ -1,0 +1,91 @@
+program test {
+    #include <RCX2.h>
+    #include <RCX2MLT.h>
+    #include <RCX2Sounds.h>
+    #include <RCX2Def.h>
+    
+    sensor s1 on 1
+    s1 is light as percent
+    sensor s2 on 2
+    s2 is switch as boolean
+    sensor s3 on 3
+    s3 is switch as boolean
+    event e1 when s1 is 0..35
+    event e2 when s1 is 36..60
+    event e3 when s1 is 0..0
+    event e4 when s1 is 70..100
+    event e5 when s2.pressed
+    event e6 when s2.released
+    event e7 when s3.pressed
+    event e8 when s3.released
+    
+    macro MCGO {
+        counter1 = 0
+        direction [A] [C]
+        power [A C] 3
+        on [A C]
+    }
+    
+    macro MCSOUNDCTL {
+        if counter1 = 0 {
+            sound 1
+            wait 100
+        }
+    }
+    
+    macro MCTURN {
+        counter1 += 10
+        direction [C] [A]
+        power [A C] 8
+        reverse [A C]
+        on [A C]
+        wait 20
+        reverse [C]
+        wait 150
+        reverse [A]
+    }
+    
+    macro MCRUN {
+        counter1 += 10
+        direction [A] [C]
+        power [A C] 8
+        on [A C]
+    }
+    
+    main {
+        rcx_ClearTimers
+        bbs_GlobalReset([A B C])
+        start w1
+        start w2
+        start w3
+        start w4
+        start w5
+        direction [A] [C]
+        MCGO
+        forever {
+            MCSOUNDCTL
+        }
+    }
+    watcher w1 monitor e1 {
+    wait 50
+    counter1 += 10
+    off [A C]
+} restart on event
+watcher w2 monitor e2 {
+MCGO
+} restart on event
+watcher w3 monitor e4 {
+sound 4
+MCTURN
+MCRUN
+} restart on event
+watcher w4 monitor e5 {
+sound 5
+MCTURN
+MCRUN
+} restart on event
+watcher w5 monitor e7 {
+sound 6
+MCRUN
+} restart on event
+}

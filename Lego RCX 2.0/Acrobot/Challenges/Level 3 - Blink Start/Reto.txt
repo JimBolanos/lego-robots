@@ -1,0 +1,28 @@
+Acrobot level 3: Blink Start
+
+== Challenge ==
+The Challenge is to make your Acrobot wait for a blink of light before it starts moving.  When your Acrobot's bumper hits an obstacle, make your Acrobot beep, move backward, turn, and then move forward again.
+
+== Design ==
+Create your own Acrobot or look in the Acrobot Section of the Constructopedia to build an Acrobot Driving Base.
+Your Acrobot needs:
+-2 motors
+-1 big wheel set (2 wheels)
+-1 pivot wheel
+-1 single bumper
+-1 Light Sensor
+
+== Program ==
+Make your Acrobot:
+1) Wait Until it sees a blink of light
+2) Move Forward
+3) When it hits an obstacle Beep and go Backward for 1 second
+4) Spin Right for 1 second
+5) Move Forward again
+You will need green RCX Code blocks, an orange Repeat block, a blue Touch Sensor Watcher and a red Wait Until block.
+
+== Check list ==
+Does your Acrobot:
+·Wait until it sees a blink of light?
+·Move forward?
+·Avoid obstacles?
