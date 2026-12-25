@@ -31,6 +31,8 @@ The five robots of set 51515, with videos, building instructions and programs. *
 
 > 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
 
+> 🧱 **New: [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) of all the programs, ready to test.** They do not need the LEGO app. They have not been tried on real robots yet, so please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
+
 ## 🌍 Community models
 
 21 fan models from the Robot Inventor app, with videos, building instructions and programs. **[See the full guide →](Lego%20Robot%20Inventor/README.md#-community-models)**
@@ -73,7 +75,7 @@ The five robots of set 51515, with videos, building instructions and programs. *
 
 | Language | Hardware | Projects |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **NQC** | RCX, Scout | No projects yet |
 | **NXC** | NXT | No projects yet |
