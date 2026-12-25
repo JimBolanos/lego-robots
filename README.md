@@ -335,7 +335,7 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 [MIT](LICENSE) for my own code.
 
-Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres).
+Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.
 
 The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 

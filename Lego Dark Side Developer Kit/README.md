@@ -48,3 +48,5 @@ Click a photo to open the book it is in.
 **Credit:** these instructions were made by **Arturo Moncada-Torres** (@amoncadatorres) with BrickLink Studio. [Original file](https://arturomoncadatorres.com/pdfs/lego/9754_aat.pdf).
 
 <sub>LEGO®, MINDSTORMS® and Star Wars™ belong to their owners, who do not sponsor or endorse this repository.</sub>
+
+<sub>Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.</sub>

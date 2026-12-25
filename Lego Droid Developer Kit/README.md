@@ -112,3 +112,5 @@ The MicroScout has its programs built in (1 to 7, and P), so there are no progra
 ## Credits
 
 LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which owns these animations and videos. Star Wars is a trademark of Lucasfilm Ltd. This project is not affiliated with or endorsed by either company.
+
+<sub>Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.</sub>
