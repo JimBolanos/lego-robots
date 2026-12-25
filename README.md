@@ -2,17 +2,19 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="19%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="19%" alt="NXT: 8 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="19%" alt="EV3: 23 robots"></a>
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="19%" alt="Robot Inventor: 26 robots"></a>
-<a href="#spike-prime"><img src="assets/card-spike.png" width="19%" alt="SPIKE Prime: 37 lessons"></a>
+<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="16%" alt="Droid Developer Kit"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="16%" alt="RCX: 12 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="16%" alt="NXT: 8 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="16%" alt="EV3: 23 robots"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="16%" alt="Robot Inventor: 26 robots"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="16%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
 
 | Brick | Go to |
 |---|---|
+| **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit) |
 | **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
@@ -21,6 +23,23 @@
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 > 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
+
+<a name="droid-developer-kit"></a>
+
+## LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)
+
+R2-D2 and the MicroScout droids, with building videos, PDF steps and program videos. **[See every model →](Lego%20Droid%20Developer%20Kit)**
+
+<a href="Lego%20Droid%20Developer%20Kit"><img src="assets/strip-droid.png" width="70%" alt="MicroScout"></a>
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><img src="Lego%20Droid%20Developer%20Kit/R2-D2/R2-D2%20-%20sequence%20A.png" height="120" alt="R2-D2"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><b>R2-D2</b></a><br><sub>4 building videos</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><img src="Lego%20Droid%20Developer%20Kit/MicroScout%20Droid/Body.png" height="120" alt="MicroScout Droid"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><b>MicroScout Droid</b></a><br><sub>5 building videos</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-frames"><img src="Lego%20Droid%20Developer%20Kit/Frames/Frame%20V.png" height="120" alt="Frames"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-frames"><b>Frames</b></a><br><sub>3 building videos</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-modules"><img src="Lego%20Droid%20Developer%20Kit/Modules/Module%207.png" height="120" alt="Modules"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-modules"><b>Modules</b></a><br><sub>7 building videos</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
 <a name="rcx-20-set-3804"></a>
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#2f6fd6"/><stop offset="0.55" stop-color="#4b2f78"/><stop offset="1" stop-color="#2b1430"/></linearGradient></defs>
+<rect width="480" height="560" rx="44" fill="url(#f)"/>
+<text x="40" y="66" fill="#fff" opacity="0.8" font-size="23" font-weight="700" letter-spacing="2">SET 9748</text>
+<text x="40" y="122" fill="#fff" font-size="46" font-weight="700" letter-spacing="1">MicroScout</text>
+<!-- ladrillo -->
+<path d="M170 172H310V210H330V262L312 290L330 390V420H346V468H134V420H150V390L168 290L150 262V210H170Z" fill="#eef0f2"/>
+<path d="M186 172H294Q306 300 284 380H196Q174 300 186 172Z" fill="#fbfcfd"/>
+<g fill="#d4d8dd"><circle cx="160" cy="226" r="7"/><circle cx="160" cy="250" r="7"/><circle cx="320" cy="226" r="7"/><circle cx="320" cy="250" r="7"/><circle cx="148" cy="434" r="8"/><circle cx="148" cy="456" r="8"/><circle cx="332" cy="434" r="8"/><circle cx="332" cy="456" r="8"/></g>
+<path d="M214 172H266V268Q266 292 240 292Q214 292 214 268Z" fill="#2aa7c9"/>
+<circle cx="240" cy="185" r="7" fill="#d9f4fb"/>
+<rect x="222" y="202" width="36" height="66" rx="3" fill="#9fdbe8"/>
+<path d="M244 212V258" stroke="#1d4f66" stroke-width="6"/>
+<g fill="#222" font-size="12" font-weight="700" text-anchor="middle"><text x="214" y="316">ON-OFF</text><text x="268" y="316">SELECT</text><text x="240" y="349">RUN</text></g>
+<g fill="#1f67c7"><circle cx="214" cy="333" r="10"/><circle cx="268" cy="333" r="10"/><circle cx="240" cy="367" r="10"/></g>
+<g fill="#fff" stroke="#c6cbd1" stroke-width="3"><circle cx="189" cy="404" r="11"/><circle cx="223" cy="404" r="11"/><circle cx="257" cy="404" r="11"/><circle cx="291" cy="404" r="11"/><circle cx="189" cy="430" r="11"/><circle cx="223" cy="430" r="11"/><circle cx="257" cy="430" r="11"/><circle cx="291" cy="430" r="11"/><circle cx="189" cy="456" r="11"/><circle cx="223" cy="456" r="11"/><circle cx="257" cy="456" r="11"/><circle cx="291" cy="456" r="11"/></g>
+<text x="40" y="524" fill="#fff" font-size="28">Droid Developer Kit</text>
+</svg>
