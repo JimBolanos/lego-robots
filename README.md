@@ -15,7 +15,7 @@
 |---|---|
 | **Robot Inventor** | [Set robots](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **EV3** | [Home set](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set](#ev3-education-set) |
-| **NXT** | [NXT 2.0 set](#nxt) |
+| **NXT** | [NXT 2.0 set](#nxt) · [NXT 1.0 set](Lego%20NXT%201.0/README.md) |
 | **RCX** | Coming soon |
 | **SPIKE Prime** | [Units](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
