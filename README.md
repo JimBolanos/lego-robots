@@ -24,6 +24,12 @@
 
 > 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
 
+<a name="app"></a>
+
+## 📱 App for Mac, Windows and Linux
+
+Browse this archive as an app, with a built-in video player: [**Mac**](apps/Mac/README.md) · [**Windows**](apps/Windows/README.md) · [**Linux**](apps/Linux/README.md) · [How to browse · Cómo se navega](apps/README.md)
+
 <a name="droid-developer-kit"></a>
 
 ## LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)
