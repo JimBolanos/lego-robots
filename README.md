@@ -19,7 +19,7 @@ My LEGO Mindstorms robots and the code that runs them. **Click a photo to open t
 
 ## 🤖 Robot Inventor set
 
-The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)** (in Spanish)
+The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)**
 
 <table><tr>
 <td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><img src="Lego%20Robot%20Inventor/imagenes/CA001D.jpg" height="95" alt="Charlie"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>14 activities</sub></td>
@@ -31,7 +31,7 @@ The five robots of set 51515, with videos, building instructions and programs. *
 
 ## 🌍 Community models
 
-21 fan models from the Robot Inventor app. **[See the photo gallery →](Lego%20Robot%20Inventor/README.md#-modelos-de-la-comunidad)**
+21 fan models from the Robot Inventor app. **[See the photo gallery →](Lego%20Robot%20Inventor/README.md#-community-models)**
 
 <details>
 <summary><b>Show all 21 models</b></summary>
@@ -54,6 +54,6 @@ The five robots of set 51515, with videos, building instructions and programs. *
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/` folder is not covered by this license. See its [credits](Lego%20Robot%20Inventor/README.md#-créditos).
+The `Lego Robot Inventor/` folder is not covered by this license. See its [credits](Lego%20Robot%20Inventor/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

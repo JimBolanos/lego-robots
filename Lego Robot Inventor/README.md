@@ -1,31 +1,31 @@
 # 🤖 Lego Robot Inventor
 
-Los robots del set **LEGO® MINDSTORMS® Robot Inventor (51515)** y los modelos de la comunidad, con sus videos, instrucciones de armado y programas.
+The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the community models, with their videos, building instructions and programs.
 
-**5 robots del set · 50 actividades · 21 modelos de la comunidad**
+**5 set robots · 50 activities · 21 community models**
 
-[Robots del set](#-robots-del-set) · [Modelos de la comunidad](#-modelos-de-la-comunidad) · [Cómo usarlo](#-cómo-usarlo) · [Créditos](#-créditos)
+[Set robots](#-set-robots) · [Community models](#-community-models) · [How to use](#-how-to-use) · [Credits](#-credits)
 
-## 🦾 Robots del set
+## 🦾 Set robots
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="Robots%20del%20set/Charlie"><img src="imagenes/CA001D.jpg" width="240" alt="Charlie"></a><br><a href="Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>El robot humanoide que baila, saluda y toca la batería</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/Tricky"><img src="imagenes/TA001.jpg" width="240" alt="Tricky"></a><br><a href="Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>El deportista: baloncesto, fútbol y bolos</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/Gelo"><img src="imagenes/GA001B.jpg" width="240" alt="Gelo"></a><br><a href="Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>El robot de cuatro patas que camina y esquiva obstáculos</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/Charlie"><img src="imagenes/CA001D.jpg" width="240" alt="Charlie"></a><br><a href="Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>The humanoid robot that dances, waves and plays the drums</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/Tricky"><img src="imagenes/TA001.jpg" width="240" alt="Tricky"></a><br><a href="Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>The athlete: basketball, soccer and bowling</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/Gelo"><img src="imagenes/GA001B.jpg" width="240" alt="Gelo"></a><br><a href="Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>The four-legged robot that walks and avoids obstacles</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Robots%20del%20set/Blast"><img src="imagenes/BA004.jpg" width="240" alt="Blast"></a><br><a href="Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>El robot de acción que dispara, golpea y vigila</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/M.V.P"><img src="imagenes/MA001A.jpg" width="240" alt="M.V.P."></a><br><a href="Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>El vehículo modular: buggy, grúa, torreta y más</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/Blast"><img src="imagenes/BA004.jpg" width="240" alt="Blast"></a><br><a href="Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>The action robot that shoots, punches and stands guard</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/M.V.P"><img src="imagenes/MA001A.jpg" width="240" alt="M.V.P."></a><br><a href="Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>The modular vehicle: buggy, crane, turret and more</sub></td>
 </tr>
 </table>
 
-Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto de bloques · 🐍 proyecto de Python
+Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks project · 🐍 Python project
 
 <details>
-<summary><b>Charlie</b> · 14 actividades</summary>
+<summary><b>Charlie</b> · 14 activities</summary>
 
-| # | Actividad | Armado | Bloques | Python |
+| # | Activity | Building | Blocks | Python |
 |:-:|---|:-:|:-:|:-:|
 | 1 | [Hello world](Robots%20del%20set/Charlie/01%20-%20Hello%20world) | [🎬](Robots%20del%20set/Charlie/01%20-%20Hello%20world/Hello%20world%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Charlie/01%20-%20Hello%20world/Hello%20world.lms) | — |
 | 2 | [Here I go!](Robots%20del%20set/Charlie/02%20-%20Here%20I%20go%21) | [🎬](Robots%20del%20set/Charlie/02%20-%20Here%20I%20go%21/Here%20I%20go%21%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Charlie/02%20-%20Here%20I%20go%21/Here%20I%20go%21.lms) | — |
@@ -44,9 +44,9 @@ Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto 
 
 </details>
 <details>
-<summary><b>Tricky</b> · 10 actividades</summary>
+<summary><b>Tricky</b> · 10 activities</summary>
 
-| # | Actividad | Armado | Bloques | Python |
+| # | Activity | Building | Blocks | Python |
 |:-:|---|:-:|:-:|:-:|
 | 1 | [Introducing Tricky!](Robots%20del%20set/Tricky/01%20-%20Introducing%20Tricky%21) | [🎬](Robots%20del%20set/Tricky/01%20-%20Introducing%20Tricky%21/Introducing%20Tricky%21%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Tricky/01%20-%20Introducing%20Tricky%21/Introducing%20Tricky%21.lms) | — |
 | 2 | [Basketball hero](Robots%20del%20set/Tricky/02%20-%20Basketball%20hero) | [🎬](Robots%20del%20set/Tricky/02%20-%20Basketball%20hero/Basketball%20hero%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Tricky/02%20-%20Basketball%20hero/Basketball%20hero.lms) | — |
@@ -61,9 +61,9 @@ Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto 
 
 </details>
 <details>
-<summary><b>Gelo</b> · 7 actividades</summary>
+<summary><b>Gelo</b> · 7 activities</summary>
 
-| # | Actividad | Armado | Bloques | Python |
+| # | Activity | Building | Blocks | Python |
 |:-:|---|:-:|:-:|:-:|
 | 1 | [Advanced prototype](Robots%20del%20set/Gelo/01%20-%20Advanced%20prototype) | [🎬](Robots%20del%20set/Gelo/01%20-%20Advanced%20prototype/Advanced%20prototype%20-%20Instrucciones%20de%20armado.webm) | — | — |
 | 2 | [Mission ready](Robots%20del%20set/Gelo/02%20-%20Mission%20ready) | [🎬](Robots%20del%20set/Gelo/02%20-%20Mission%20ready/Mission%20ready%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Gelo/02%20-%20Mission%20ready/Mission%20ready.lms) | [🐍](Robots%20del%20set/Gelo/02%20-%20Mission%20ready/Mission%20ready%20-%20Python.lms) |
@@ -75,9 +75,9 @@ Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto 
 
 </details>
 <details>
-<summary><b>Blast</b> · 11 actividades</summary>
+<summary><b>Blast</b> · 11 activities</summary>
 
-| # | Actividad | Armado | Bloques | Python |
+| # | Activity | Building | Blocks | Python |
 |:-:|---|:-:|:-:|:-:|
 | 1 | [Activate display](Robots%20del%20set/Blast/01%20-%20Activate%20display) | [🎬](Robots%20del%20set/Blast/01%20-%20Activate%20display/Activate%20display%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Blast/01%20-%20Activate%20display/Activate%20display.lms) | — |
 | 2 | [Bring Blast to life](Robots%20del%20set/Blast/02%20-%20Bring%20Blast%20to%20life) | [🎬](Robots%20del%20set/Blast/02%20-%20Bring%20Blast%20to%20life/Bring%20Blast%20to%20life%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Blast/02%20-%20Bring%20Blast%20to%20life/Bring%20Blast%20to%20life.lms) | — |
@@ -93,9 +93,9 @@ Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto 
 
 </details>
 <details>
-<summary><b>M.V.P.</b> · 8 actividades</summary>
+<summary><b>M.V.P.</b> · 8 activities</summary>
 
-| # | Actividad | Armado | Bloques | Python |
+| # | Activity | Building | Blocks | Python |
 |:-:|---|:-:|:-:|:-:|
 | 1 | [The MVP Buggy](Robots%20del%20set/M.V.P/01%20-%20The%20MVP%20Buggy) | [🎬](Robots%20del%20set/M.V.P/01%20-%20The%20MVP%20Buggy/The%20MVP%20Buggy%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/M.V.P/01%20-%20The%20MVP%20Buggy/The%20MVP%20Buggy.lms) | [🐍](Robots%20del%20set/M.V.P/01%20-%20The%20MVP%20Buggy/The%20MVP%20Buggy%20-%20Python.lms) |
 | 2 | [Remote Control - Intro](Robots%20del%20set/M.V.P/02%20-%20Remote%20Control%20-%20Intro) | — | [🧩](Robots%20del%20set/M.V.P/02%20-%20Remote%20Control%20-%20Intro/Remote%20Control%20-%20Intro.lms) | — |
@@ -108,77 +108,79 @@ Abre cada robot para ver sus actividades. 🎬 video de armado · 🧩 proyecto 
 
 </details>
 
-## 🌍 Modelos de la comunidad
+## 🌍 Community models
 
-Creados por aficionados e incluidos en la sección *Community* de la aplicación. Algunos necesitan más de un set 51515.
+Created by fans and included in the *Community* section of the app. Some need more than one 51515 set.
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="Community/Lightplane"><img src="imagenes/15-FA10.png" width="240" alt="Lightplane"></a><br><a href="Community/Lightplane"><b>Lightplane</b></a><br><sub>por Ahmad Sahar</sub></td>
-<td align="center" width="33%"><a href="Community/Course%20Bot"><img src="imagenes/15-FA13.png" width="240" alt="Course Bot"></a><br><a href="Community/Course%20Bot"><b>Course Bot</b></a><br><sub>por Eric Steenstra</sub></td>
-<td align="center" width="33%"><a href="Community/Lilly"><img src="imagenes/15-FA14.png" width="240" alt="Lilly"></a><br><a href="Community/Lilly"><b>Lilly</b></a><br><sub>por Andressa Corrente Martins</sub></td>
+<td align="center" width="33%"><a href="Community/Lightplane"><img src="imagenes/15-FA10.png" width="240" alt="Lightplane"></a><br><a href="Community/Lightplane"><b>Lightplane</b></a><br><sub>by Ahmad Sahar</sub></td>
+<td align="center" width="33%"><a href="Community/Course%20Bot"><img src="imagenes/15-FA13.png" width="240" alt="Course Bot"></a><br><a href="Community/Course%20Bot"><b>Course Bot</b></a><br><sub>by Eric Steenstra</sub></td>
+<td align="center" width="33%"><a href="Community/Lilly"><img src="imagenes/15-FA14.png" width="240" alt="Lilly"></a><br><a href="Community/Lilly"><b>Lilly</b></a><br><sub>by Andressa Corrente Martins</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Swipe%20It"><img src="imagenes/15-FA16.png" width="240" alt="Swipe It"></a><br><a href="Community/Swipe%20It"><b>Swipe It</b></a><br><sub>por Martyn Boogaarts</sub></td>
-<td align="center" width="33%"><a href="Community/Neptunian"><img src="imagenes/15-FA17.png" width="240" alt="Neptunian"></a><br><a href="Community/Neptunian"><b>Neptunian</b></a><br><sub>por Ivan Filippov</sub></td>
-<td align="center" width="33%"><a href="Community/Dance%20Class%20I"><img src="imagenes/15-FA11A.png" width="240" alt="Dance Class I"></a><br><a href="Community/Dance%20Class%20I"><b>Dance Class I</b></a><br><sub>por Anika Brandsma</sub></td>
+<td align="center" width="33%"><a href="Community/Swipe%20It"><img src="imagenes/15-FA16.png" width="240" alt="Swipe It"></a><br><a href="Community/Swipe%20It"><b>Swipe It</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" width="33%"><a href="Community/Neptunian"><img src="imagenes/15-FA17.png" width="240" alt="Neptunian"></a><br><a href="Community/Neptunian"><b>Neptunian</b></a><br><sub>by Ivan Filippov</sub></td>
+<td align="center" width="33%"><a href="Community/Dance%20Class%20I"><img src="imagenes/15-FA11A.png" width="240" alt="Dance Class I"></a><br><a href="Community/Dance%20Class%20I"><b>Dance Class I</b></a><br><sub>by Anika Brandsma</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Dance%20Class%20II"><img src="imagenes/15-FA11B.png" width="240" alt="Dance Class II"></a><br><a href="Community/Dance%20Class%20II"><b>Dance Class II</b></a><br><sub>por Anika Brandsma</sub></td>
-<td align="center" width="33%"><a href="Community/Balancing%20Bot%20I"><img src="imagenes/15-FA12A.png" width="240" alt="Balancing Bot I"></a><br><a href="Community/Balancing%20Bot%20I"><b>Balancing Bot I</b></a><br><sub>por Dimitri Dekyvere y Laurens Valk</sub></td>
-<td align="center" width="33%"><a href="Community/Balancing%20Bot%20II"><img src="imagenes/15-FA12B.png" width="240" alt="Balancing Bot II"></a><br><a href="Community/Balancing%20Bot%20II"><b>Balancing Bot II</b></a><br><sub>por Dimitri Dekyvere y Laurens Valk</sub></td>
+<td align="center" width="33%"><a href="Community/Dance%20Class%20II"><img src="imagenes/15-FA11B.png" width="240" alt="Dance Class II"></a><br><a href="Community/Dance%20Class%20II"><b>Dance Class II</b></a><br><sub>by Anika Brandsma</sub></td>
+<td align="center" width="33%"><a href="Community/Balancing%20Bot%20I"><img src="imagenes/15-FA12A.png" width="240" alt="Balancing Bot I"></a><br><a href="Community/Balancing%20Bot%20I"><b>Balancing Bot I</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
+<td align="center" width="33%"><a href="Community/Balancing%20Bot%20II"><img src="imagenes/15-FA12B.png" width="240" alt="Balancing Bot II"></a><br><a href="Community/Balancing%20Bot%20II"><b>Balancing Bot II</b></a><br><sub>by Dimitri Dekyvere &amp; Laurens Valk</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Color%20Catcher%20I"><img src="imagenes/15-FA15A.png" width="240" alt="Color Catcher I"></a><br><a href="Community/Color%20Catcher%20I"><b>Color Catcher I</b></a><br><sub>por Sanjay y Arvind Seshan</sub></td>
-<td align="center" width="33%"><a href="Community/Color%20Catcher%20II"><img src="imagenes/15-FA15B.png" width="240" alt="Color Catcher II"></a><br><a href="Community/Color%20Catcher%20II"><b>Color Catcher II</b></a><br><sub>por Sanjay y Arvind Seshan</sub></td>
-<td align="center" width="33%"><a href="Community/Shuttle%20Simulator%20I"><img src="imagenes/15-FA18A.png" width="240" alt="Shuttle Simulator I"></a><br><a href="Community/Shuttle%20Simulator%20I"><b>Shuttle Simulator I</b></a><br><sub>por Nard Strijbosch</sub></td>
+<td align="center" width="33%"><a href="Community/Color%20Catcher%20I"><img src="imagenes/15-FA15A.png" width="240" alt="Color Catcher I"></a><br><a href="Community/Color%20Catcher%20I"><b>Color Catcher I</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+<td align="center" width="33%"><a href="Community/Color%20Catcher%20II"><img src="imagenes/15-FA15B.png" width="240" alt="Color Catcher II"></a><br><a href="Community/Color%20Catcher%20II"><b>Color Catcher II</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+<td align="center" width="33%"><a href="Community/Shuttle%20Simulator%20I"><img src="imagenes/15-FA18A.png" width="240" alt="Shuttle Simulator I"></a><br><a href="Community/Shuttle%20Simulator%20I"><b>Shuttle Simulator I</b></a><br><sub>by Nard Strijbosch</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Shuttle%20Simulator%20II"><img src="imagenes/15-FA18B.png" width="240" alt="Shuttle Simulator II"></a><br><a href="Community/Shuttle%20Simulator%20II"><b>Shuttle Simulator II</b></a><br><sub>por Nard Strijbosch</sub></td>
-<td align="center" width="33%"><a href="Community/Exploration%20Rover"><img src="imagenes/FA004.jpg" width="240" alt="Exploration Rover"></a><br><a href="Community/Exploration%20Rover"><b>Exploration Rover</b></a><br><sub>por Laurens Valk</sub></td>
-<td align="center" width="33%"><a href="Community/Sea%20Turtle"><img src="imagenes/FA007.jpg" width="240" alt="Sea Turtle"></a><br><a href="Community/Sea%20Turtle"><b>Sea Turtle</b></a><br><sub>por Anika Brandsma</sub></td>
+<td align="center" width="33%"><a href="Community/Shuttle%20Simulator%20II"><img src="imagenes/15-FA18B.png" width="240" alt="Shuttle Simulator II"></a><br><a href="Community/Shuttle%20Simulator%20II"><b>Shuttle Simulator II</b></a><br><sub>by Nard Strijbosch</sub></td>
+<td align="center" width="33%"><a href="Community/Exploration%20Rover"><img src="imagenes/FA004.jpg" width="240" alt="Exploration Rover"></a><br><a href="Community/Exploration%20Rover"><b>Exploration Rover</b></a><br><sub>by Laurens Valk</sub></td>
+<td align="center" width="33%"><a href="Community/Sea%20Turtle"><img src="imagenes/FA007.jpg" width="240" alt="Sea Turtle"></a><br><a href="Community/Sea%20Turtle"><b>Sea Turtle</b></a><br><sub>by Anika Brandsma</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Melody%20Maker"><img src="imagenes/FA009.jpg" width="240" alt="Melody Maker"></a><br><a href="Community/Melody%20Maker"><b>Melody Maker</b></a><br><sub>por Arvind y Sanjay Seshan</sub></td>
-<td align="center" width="33%"><a href="Community/Pet%20Gelo"><img src="imagenes/FA002.jpg" width="240" alt="Pet Gelo"></a><br><a href="Community/Pet%20Gelo"><b>Pet Gelo</b></a><br><sub>por Anika Brandsma</sub></td>
-<td align="center" width="33%"><a href="Community/Tricky%20Flippin%27"><img src="imagenes/FA005.jpg" width="240" alt="Tricky Flippin'"></a><br><a href="Community/Tricky%20Flippin%27"><b>Tricky Flippin'</b></a><br><sub>por Anton Vanhoucke</sub></td>
+<td align="center" width="33%"><a href="Community/Melody%20Maker"><img src="imagenes/FA009.jpg" width="240" alt="Melody Maker"></a><br><a href="Community/Melody%20Maker"><b>Melody Maker</b></a><br><sub>by Arvind &amp; Sanjay Seshan</sub></td>
+<td align="center" width="33%"><a href="Community/Pet%20Gelo"><img src="imagenes/FA002.jpg" width="240" alt="Pet Gelo"></a><br><a href="Community/Pet%20Gelo"><b>Pet Gelo</b></a><br><sub>by Anika Brandsma</sub></td>
+<td align="center" width="33%"><a href="Community/Tricky%20Flippin%27"><img src="imagenes/FA005.jpg" width="240" alt="Tricky Flippin'"></a><br><a href="Community/Tricky%20Flippin%27"><b>Tricky Flippin'</b></a><br><sub>by Anton Vanhoucke</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Community/Salamoot"><img src="imagenes/FA006.jpg" width="240" alt="Salamoot"></a><br><a href="Community/Salamoot"><b>Salamoot</b></a><br><sub>por Marc-André Bazergui</sub></td>
-<td align="center" width="33%"><a href="Community/Print%20and%20Scan"><img src="imagenes/FA003.jpg" width="240" alt="Print and Scan"></a><br><a href="Community/Print%20and%20Scan"><b>Print and Scan</b></a><br><sub>por Sanjay y Arvind Seshan</sub></td>
-<td align="center" width="33%"><a href="Community/Wreckin%27%20Bot"><img src="imagenes/FA008.jpg" width="240" alt="Wreckin' Bot"></a><br><a href="Community/Wreckin%27%20Bot"><b>Wreckin' Bot</b></a><br><sub>por Anton Vanhoucke</sub></td>
+<td align="center" width="33%"><a href="Community/Salamoot"><img src="imagenes/FA006.jpg" width="240" alt="Salamoot"></a><br><a href="Community/Salamoot"><b>Salamoot</b></a><br><sub>by Marc-André Bazergui</sub></td>
+<td align="center" width="33%"><a href="Community/Print%20and%20Scan"><img src="imagenes/FA003.jpg" width="240" alt="Print and Scan"></a><br><a href="Community/Print%20and%20Scan"><b>Print and Scan</b></a><br><sub>by Sanjay &amp; Arvind Seshan</sub></td>
+<td align="center" width="33%"><a href="Community/Wreckin%27%20Bot"><img src="imagenes/FA008.jpg" width="240" alt="Wreckin' Bot"></a><br><a href="Community/Wreckin%27%20Bot"><b>Wreckin' Bot</b></a><br><sub>by Anton Vanhoucke</sub></td>
 </tr>
 </table>
 
-## 🚀 Cómo usarlo
+## 🚀 How to use
 
-1. Entra en la carpeta del modelo y descarga los archivos.
-2. Mira el video **Instrucciones de armado** y pausa en cada paso.
-3. Abre el archivo **`.lms`** con la aplicación LEGO MINDSTORMS Robot Inventor.
-4. Comprueba que los motores y sensores estén en los puertos que usa el programa.
-5. Conecta el hub y presiona **Play**.
+1. Open the folder of the model and download its files.
+2. Watch the **building instructions** video and pause at each step.
+3. Open the **`.lms`** file with the LEGO MINDSTORMS Robot Inventor app.
+4. Check that the motors and sensors are connected to the ports used in the program.
+5. Connect the hub and press **Play**.
 
-### Qué hay en cada carpeta
+### What is in each folder
 
-| Archivo | Para qué sirve |
+The file names are in Spanish.
+
+| File | What it is |
 |---|---|
-| `Presentacion.webm` | Video corto de la actividad (solo robots del set) |
-| `Demostracion.webm` | El robot funcionando |
-| `Instrucciones de armado.webm` | Cómo construirlo |
-| `.lms` | Proyecto para abrir en la aplicación |
-| `Codigo original.xml` / `.py` | Copia del programa original |
-| `Codigo original - datos.json` | Programa original con comentarios, animaciones y sonidos |
+| `Presentacion.webm` | Short intro video of the activity (set robots only) |
+| `Demostracion.webm` | The robot in action |
+| `Instrucciones de armado.webm` | Building instructions |
+| `.lms` | Project to open in the app |
+| `Codigo original.xml` / `.py` | Copy of the original program |
+| `Codigo original - datos.json` | Original program with its comments, animations and sound names |
 
 > [!NOTE]
-> Los `.lms` se generaron a partir del código original de la aplicación. No todos se han probado con un robot. Las actividades sin video de armado no traen uno en la aplicación.
+> The `.lms` files were generated from the original code in the app. Not all of them have been tested on a robot. Activities without a building video do not have one in the app.
 
 > [!TIP]
-> Los videos `.webm` se abren con Chrome, Edge o VLC. En VLC, la tecla `E` avanza cuadro por cuadro.
+> The `.webm` videos open with Chrome, Edge or VLC. In VLC, press `E` to move forward frame by frame.
 
-## 🙌 Créditos
+## 🙌 Credits
 
-- Los robots del set, los videos, las imágenes y los programas provienen de la aplicación LEGO MINDSTORMS Robot Inventor y pertenecen a The LEGO Group.
-- Cada modelo de la comunidad es obra del autor indicado junto a su nombre.
-- La licencia MIT de este repositorio **no** cubre el contenido de esta carpeta.
+- The set robots, videos, images and programs come from the LEGO MINDSTORMS Robot Inventor app and belong to The LEGO Group.
+- Each community model is the work of the author named under it.
+- The MIT license of this repository does **not** cover the contents of this folder.
 
-LEGO® y MINDSTORMS® son marcas de The LEGO Group, que no patrocina ni respalda este repositorio.
+LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.
