@@ -1,0 +1,33 @@
+<p align="right"><a href="README.md">English</a> · <b>Español</b></p>
+
+# App Robot Encyclopedia
+
+Todo este archivo como una app, con su propio reproductor de video.
+
+| Sistema | Descarga | Guía |
+|---|---|---|
+| **Mac** | [**⬇ RobotEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/RobotEncyclopedia-Mac.zip) | [Cómo instalar](Mac/README.es.md) |
+| **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [Cómo instalar](Windows/README.es.md) |
+| **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [Cómo instalar](Linux/README.es.md) |
+
+## Cómo se navega
+
+La app necesita internet: lee el contenido de este repositorio, así que lo que se suba aparece solo.
+
+1. **Elige tu brick** en la primera pantalla: MicroScout, RCX, NXT, EV3, Robot Inventor o SPIKE Prime.
+2. **Elige un set**, y luego una carpeta o un robot. Primero salen los robots y después las carpetas sueltas (videos, programas, extras).
+3. Dentro de un robot hay **Videos, Instrucciones, Programas e Imágenes**. Haz clic en una tarjeta para abrirla.
+
+| Botón | Qué hace |
+|---|---|
+| **Inicio** / **←** | Vuelve a la primera pantalla / un paso atrás. La ruta azul sobre las tarjetas también sirve |
+| **Buscar** | Encuentra robots, videos y programas por nombre |
+| **EN / ES** | Cambia el idioma |
+| **Usar carpeta local** | Lee tu propia copia del repositorio en lugar de internet |
+| **BrickCode Studio** | Abre la página de descarga del editor |
+| **Sobre mí** | El autor y sus enlaces |
+| **Descargar este set** | Guarda un set completo. Solo en Chrome o Edge, así que no en la app de Mac |
+
+**Reproductor:** video anterior y siguiente, saltos de 5 segundos, reproducir y pausar, velocidad 0,5×, 1× o 1,5×, y pantalla completa. Teclas: espacio, ← →, Esc para cerrar.
+
+**Programas:** los `.nqc` y `.nxc` se copian o descargan y se abren en BrickCode Studio. Los `.py` de Pybricks van a [code.pybricks.com](https://code.pybricks.com). Los marcados *En pruebas* no se han ejecutado en un robot.

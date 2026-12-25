@@ -1,12 +1,14 @@
+<p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
+
 # Robot Encyclopedia app
 
-This whole archive as an app, with its own video player. English below, [español más abajo](#cómo-se-navega).
+This whole archive as an app, with its own video player.
 
 | System | Download | Guide |
 |---|---|---|
-| **Mac** | [**⬇ RobotEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/RobotEncyclopedia-Mac.zip) | [Install · Instalar](Mac/README.md) |
-| **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [Install · Instalar](Windows/README.md) |
-| **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [Install · Instalar](Linux/README.md) |
+| **Mac** | [**⬇ RobotEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/RobotEncyclopedia-Mac.zip) | [How to install](Mac/README.md) |
+| **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [How to install](Windows/README.md) |
+| **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [How to install](Linux/README.md) |
 
 ## How to browse
 
@@ -29,25 +31,3 @@ The app needs an internet connection: it reads its content from this repository,
 **Video player:** previous and next video, jump 5 seconds, play and pause, speed 0.5×, 1× or 1.5×, and full screen. Keys: space, ← →, Esc to close.
 
 **Programs:** `.nqc` and `.nxc` files can be copied or downloaded and then opened in BrickCode Studio. Pybricks `.py` files go to [code.pybricks.com](https://code.pybricks.com). Programs marked *In testing* have not been run on a robot.
-
-## Cómo se navega
-
-La app necesita internet: lee el contenido de este repositorio, así que lo que se suba aparece solo.
-
-1. **Elige tu brick** en la primera pantalla: MicroScout, RCX, NXT, EV3, Robot Inventor o SPIKE Prime.
-2. **Elige un set**, y luego una carpeta o un robot. Primero salen los robots y después las carpetas sueltas (videos, programas, extras).
-3. Dentro de un robot hay **Videos, Instrucciones, Programas e Imágenes**. Haz clic en una tarjeta para abrirla.
-
-| Botón | Qué hace |
-|---|---|
-| **Inicio** / **←** | Vuelve a la primera pantalla / un paso atrás. La ruta azul sobre las tarjetas también sirve |
-| **Buscar** | Encuentra robots, videos y programas por nombre |
-| **EN / ES** | Cambia el idioma |
-| **Usar carpeta local** | Lee tu propia copia del repositorio en lugar de internet |
-| **BrickCode Studio** | Abre la página de descarga del editor |
-| **Sobre mí** | El autor y sus enlaces |
-| **Descargar este set** | Guarda un set completo. Solo en Chrome o Edge, así que no en la app de Mac |
-
-**Reproductor:** video anterior y siguiente, saltos de 5 segundos, reproducir y pausar, velocidad 0,5×, 1× o 1,5×, y pantalla completa. Teclas: espacio, ← →, Esc para cerrar.
-
-**Programas:** los `.nqc` y `.nxc` se copian o descargan y se abren en BrickCode Studio. Los `.py` de Pybricks van a [code.pybricks.com](https://code.pybricks.com). Los marcados *En pruebas* no se han ejecutado en un robot.

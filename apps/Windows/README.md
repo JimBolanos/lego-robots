@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
+
 # Robot Encyclopedia for Windows
 
 [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip)
@@ -12,14 +14,4 @@ Needs Windows 10 or 11 with Microsoft Edge or Google Chrome. **In testing:** thi
 
 To remove it, delete both shortcuts and the folder `%LOCALAPPDATA%\RobotEncyclopedia`.
 
-## Instalación
-
-Necesita Windows 10 u 11 con Microsoft Edge o Google Chrome. **En pruebas:** este instalador todavía no se ha probado en una PC con Windows.
-
-1. Descarga el zip, haz clic derecho y elige **Extraer todo**.
-2. Abre la carpeta extraída y haz doble clic en **install.bat**. Si Windows avisa sobre el archivo, elige **Más información → Ejecutar de todas formas**.
-3. Abre **Robot Encyclopedia** desde el Escritorio o el menú Inicio.
-
-Para quitarla, borra los dos accesos directos y la carpeta `%LOCALAPPDATA%\RobotEncyclopedia`.
-
-[How to browse · Cómo se navega](../README.md)
+[How to browse](../README.md)
