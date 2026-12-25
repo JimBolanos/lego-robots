@@ -13,11 +13,11 @@
 
 | Brick | Go to |
 |---|---|
-| **Robot Inventor** | [Set robots](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
-| **EV3** | [Home set](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set](#ev3-education-set) |
-| **NXT** | [NXT 2.0 set](#nxt) · [NXT 1.0 set](Lego%20NXT%201.0/README.md) |
+| **Robot Inventor** | [Set robots (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **EV3** | [Home set (31313)](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set (45544)](#ev3-education-set) |
+| **NXT** | [NXT 2.0 set (8547)](#nxt-20-set-8547) · [NXT 1.0 set (8527)](#nxt-10-set-8527) |
 | **RCX** | Coming soon |
-| **SPIKE Prime** | [Units](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
+| **SPIKE Prime** | [Units (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 ## Robot Inventor
@@ -142,6 +142,8 @@ The four models of the Education core set (45544), with building videos and EV3 
 
 <a href="Lego%20NXT%202.0"><img src="assets/strip-nxt.png" width="100%" alt="NXT"></a>
 
+### NXT 2.0 set (8547)
+
 The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
 
 <table><tr>
@@ -149,6 +151,17 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Color%20Sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/Color%20Sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/Robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
+</tr></table>
+
+### NXT 1.0 set (8527)
+
+The four robots of set 8527, with PDF building instructions and guides. **[See every stage →](Lego%20NXT%201.0)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/TriBot"><img src="Lego%20NXT%201.0/TriBot/TriBot.png" height="95" alt="TriBot"></a><br><a href="Lego%20NXT%201.0/TriBot"><b>TriBot</b></a><br><sub>48 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/RoboArm%20T-56"><img src="Lego%20NXT%201.0/RoboArm%20T-56/RoboArm%20T-56.png" height="95" alt="RoboArm T-56"></a><br><a href="Lego%20NXT%201.0/RoboArm%20T-56"><b>RoboArm T-56</b></a><br><sub>79 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Spike"><img src="Lego%20NXT%201.0/Spike/Spike.png" height="95" alt="Spike"></a><br><a href="Lego%20NXT%201.0/Spike"><b>Spike</b></a><br><sub>73 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Alpha%20Rex"><img src="Lego%20NXT%201.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%201.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>96 building steps</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -161,7 +174,7 @@ Coming soon.
 
 <a href="Lego%20SPIKE%20Prime"><img src="assets/strip-spike.png" width="100%" alt="SPIKE Prime"></a>
 
-The 37 lessons of the LEGO Education SPIKE Prime set, with building videos, programs, guides and videos. Click a unit to see its models. **[See every lesson →](Lego%20SPIKE%20Prime)**
+The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building videos, programs, guides and videos. Click a unit to see its models. **[See every lesson →](Lego%20SPIKE%20Prime)**
 
 <table>
 <tr>
@@ -197,6 +210,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

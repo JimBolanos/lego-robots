@@ -2,7 +2,7 @@
 
 # 🤖 Lego NXT 1.0
 
-The four robots of the **LEGO® MINDSTORMS® NXT 1.0** app (software 1.1): building instructions and guides.
+The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1): building instructions and guides.
 
 **4 robots · 18 stages · 296 building steps**
 
