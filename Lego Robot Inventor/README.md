@@ -18,7 +18,7 @@ The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the com
 <td align="center" width="33%"><a href="Robots%20del%20set/Gelo"><img src="imagenes/GA001B.jpg" width="240" alt="Gelo"></a><br><a href="Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>The four-legged robot that walks and avoids obstacles</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Robots%20del%20set/Blast"><img src="imagenes/BA004.jpg" width="240" alt="Blast"></a><br><a href="Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>The action robot that shoots, punches and stands guard</sub></td>
+<td align="center" width="33%"><a href="Robots%20del%20set/Blast"><img src="imagenes/Blast.jpg" width="240" alt="Blast"></a><br><a href="Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>The action robot that shoots, punches and stands guard</sub></td>
 <td align="center" width="33%"><a href="Robots%20del%20set/M.V.P"><img src="imagenes/MA001A.jpg" width="240" alt="M.V.P."></a><br><a href="Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>The modular vehicle: buggy, crane, turret and more</sub></td>
 </tr>
 </table>
