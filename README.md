@@ -15,7 +15,7 @@
 | Brick | Go to |
 |---|---|
 | **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit) |
-| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx) |
+| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
@@ -82,6 +82,20 @@ The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with
 <td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/README.md#bot-robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/README.md#bot-pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/README.md#bot-acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+<a name="rcx-expansion-sets"></a>
+
+### RCX Plus kits (expansion sets)
+
+Add-on kits for the Robotics Invention System: Exploration Mars, RoboSports and Extreme Creatures, with their manuals, programs and videos.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20Exploration%20Mars/README.md"><img src="Lego%20RCX%20Exploration%20Mars/Portada.png" height="160" alt="Exploration Mars"></a><br><a href="Lego%20RCX%20Exploration%20Mars/README.md"><b>Exploration Mars</b></a><br><sub>9736 · Mission videos and programs</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20RoboSports/README.md"><img src="Lego%20RCX%20RoboSports/Portada.png" height="160" alt="RoboSports"></a><br><a href="Lego%20RCX%20RoboSports/README.md"><b>RoboSports</b></a><br><sub>9730 · 12 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><img src="Lego%20RCX%20Extreme%20Creatures/Portada.png" height="160" alt="Extreme Creatures"></a><br><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><b>Extreme Creatures</b></a><br><sub>9732 · 12 challenges</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>

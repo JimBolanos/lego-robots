@@ -4,6 +4,8 @@
 
 **LEGO® MINDSTORMS® Droid Developer Kit (9748)**, 1999: the building animations and MicroScout demo videos of the CD-ROM.
 
+**[📕 Manual (PDF)](Manual.pdf)**
+
 > 🎬 The videos are `.webm` files: click one, **Download raw file**, and open it with [VLC](https://www.videolan.org/vlc/), Chrome, Edge or Firefox.
 
 <table><tr>
