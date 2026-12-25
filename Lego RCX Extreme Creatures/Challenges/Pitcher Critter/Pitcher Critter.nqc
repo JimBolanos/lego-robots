@@ -1,0 +1,27 @@
+// Pitcher Critter - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: throwing arm on B, light sensor on 2 looking forward.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define EYE     SENSOR_2
+#define CHANGE  5
+
+int clear;
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  clear = EYE;
+  repeat (2)
+  {
+    until (EYE > clear + CHANGE || EYE < clear - CHANGE);   // sees prey
+    OnFwd(OUT_B);           // throw
+    Wait(40);
+    OnRev(OUT_B);
+    Wait(40);
+    Off(OUT_B);
+    Wait(300);              // reload
+  }
+}

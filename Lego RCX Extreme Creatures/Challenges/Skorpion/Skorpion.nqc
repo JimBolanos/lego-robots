@@ -1,0 +1,40 @@
+// Skorpion - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: claws on A, tail on C, head touch sensor on 1, back touch sensor on 3.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define TOUCH   SENSOR_1
+#define TOUCH2  SENSOR_3
+
+task claws()
+{
+  while (true)
+  {
+    until (TOUCH == 1);
+    repeat (3)
+    {
+      OnFwd(OUT_A);
+      Wait(25);
+      OnRev(OUT_A);
+      Wait(25);
+    }
+    Off(OUT_A);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  start claws;              // both actions can happen at once
+  while (true)
+  {
+    until (TOUCH2 == 1);
+    OnFwd(OUT_C);           // flick the tail
+    Wait(30);
+    OnRev(OUT_C);
+    Wait(30);
+    Off(OUT_C);
+  }
+}

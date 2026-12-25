@@ -1,0 +1,39 @@
+// Trapapuck - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, trap on B (it also flips the sensor down), light sensor on 2.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define EYE     SENSOR_2
+#define CHANGE  5
+
+int reading;
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  reading = EYE;
+  OnFwd(OUT_A);             // turn until the puck shows up
+  OnRev(OUT_C);
+  until (EYE > reading + CHANGE || EYE < reading - CHANGE);
+  OnFwd(DRIVE);
+  Wait(80);
+  Off(DRIVE);
+  OnFwd(OUT_B);             // close the trap, sensor goes down
+  Wait(60);
+  Off(OUT_B);
+  Wait(100);
+  reading = EYE;            // the floor
+  OnFwd(DRIVE);
+  until (EYE < reading - CHANGE);       // goal zone
+  Wait(80);
+  Off(DRIVE);
+  OnRev(OUT_B);             // open and leave the puck
+  Wait(60);
+  Off(OUT_B);
+  OnRev(DRIVE);
+  Wait(150);
+  Off(DRIVE);
+}

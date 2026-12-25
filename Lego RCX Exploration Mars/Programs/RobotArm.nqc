@@ -1,0 +1,26 @@
+// RobotArm - Exploration Mars (9736)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: arm rotation on A, arm lift on B, gripper on C, touch sensor on 1.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define TOUCH   SENSOR_1
+
+// Press the touch sensor to move one sample from one side to the other.
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  while (true)
+  {
+    until (TOUCH == 1);
+    OnFwd(OUT_B);  Wait(80);  Off(OUT_B);     // down
+    OnFwd(OUT_C);  Wait(50);  Off(OUT_C);     // grab
+    OnRev(OUT_B);  Wait(80);  Off(OUT_B);     // up
+    OnFwd(OUT_A);  Wait(150); Off(OUT_A);     // rotate
+    OnFwd(OUT_B);  Wait(80);  Off(OUT_B);     // down
+    OnRev(OUT_C);  Wait(50);  Off(OUT_C);     // release
+    OnRev(OUT_B);  Wait(80);  Off(OUT_B);     // up
+    OnRev(OUT_A);  Wait(150); Off(OUT_A);     // back
+    until (TOUCH == 0);
+  }
+}

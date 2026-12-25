@@ -1,0 +1,38 @@
+// Tipodunk - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, shooter on B, touch sensor bumper on 1, light sensor on 2 facing down.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  6
+
+int floorLight;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  floorLight = EYE;         // start away from the goal line
+  OnFwd(DRIVE);
+  while (EYE > floorLight - CHANGE)     // until the dark goal line
+  {
+    if (TOUCH == 1)
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);         // turn away
+      Wait(50);
+      OnFwd(DRIVE);
+    }
+  }
+  Off(DRIVE);
+  OnFwd(OUT_B);             // shoot
+  Wait(60);
+  OnRev(OUT_B);
+  Wait(60);
+  Off(OUT_B);
+}

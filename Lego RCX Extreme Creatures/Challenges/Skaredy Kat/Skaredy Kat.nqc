@@ -1,0 +1,30 @@
+// Skaredy Kat - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, touch sensor on 1, light sensor on 2.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define DARK    35
+#define BRIGHT  55
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  while (true)
+  {
+    OnFwd(OUT_A);           // look for darkness
+    OnRev(OUT_C);
+    until (EYE < DARK);
+    Off(DRIVE);             // keep still in the dark
+    until (TOUCH == 1 || EYE > BRIGHT);
+    PlaySound(SOUND_FAST_UP);
+    OnRev(DRIVE);
+    Wait(150);
+    Off(DRIVE);
+    Wait(100);
+  }
+}

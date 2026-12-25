@@ -1,0 +1,26 @@
+// Gutgrabber - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, intake on B, touch sensor bumper on 1.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  OnFwd(OUT_B);             // the intake keeps running
+  while (true)
+  {
+    OnFwd(DRIVE);
+    if (TOUCH == 1)
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);         // new direction
+      OnRev(OUT_C);
+      Wait(30 + Random(80));
+    }
+  }
+}

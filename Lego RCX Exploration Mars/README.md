@@ -8,8 +8,10 @@ Expansion set for the RCX: the mission videos and example programs of the CD-ROM
 
 ## Programs
 
-- [💾 Steer1.prg](Programs/Steer1.prg)
-- [💾 RobotArm.prg](Programs/RobotArm.prg)
+The `.nqc` files are new programs written for this repository, not conversions of the `.prg` files. **They are in testing**: check the wiring in each file; times and light thresholds can be adjusted.
+
+- [💾 Steer1.prg](Programs/Steer1.prg) &nbsp;•&nbsp; [📄 Steer1.nqc](Programs/Steer1.nqc)
+- [💾 RobotArm.prg](Programs/RobotArm.prg) &nbsp;•&nbsp; [📄 RobotArm.nqc](Programs/RobotArm.nqc)
 
 ## Missions
 

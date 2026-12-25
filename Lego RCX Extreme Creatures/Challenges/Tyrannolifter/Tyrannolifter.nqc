@@ -1,0 +1,29 @@
+// Tyrannolifter - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C (hop), grabber on B, touch sensor on 1.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define HOP6    100     // time for about 6 inches
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  OnFwd(DRIVE);
+  until (TOUCH == 1);
+  Off(DRIVE);
+  OnFwd(OUT_B);             // grab
+  Wait(60);
+  Off(OUT_B);
+  OnFwd(DRIVE);
+  Wait(HOP6);
+  Off(DRIVE);
+  OnRev(OUT_B);             // release
+  Wait(60);
+  Off(OUT_B);
+  OnRev(DRIVE);
+  Wait(HOP6);
+  Off(DRIVE);
+}

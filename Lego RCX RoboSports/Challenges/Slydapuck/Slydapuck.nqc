@@ -1,0 +1,39 @@
+// Slydapuck - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, puck holder on B, touch sensor bumper on 1, light sensor on 2 facing down.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  6
+
+int floorLight;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  floorLight = EYE;
+  OnFwd(DRIVE);
+  while (EYE > floorLight - CHANGE)     // until the goal zone
+  {
+    if (TOUCH == 1)
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);
+      Wait(40 + Random(60));
+      OnFwd(DRIVE);
+    }
+  }
+  Off(DRIVE);
+  OnFwd(OUT_B);             // release the puck
+  Wait(50);
+  Off(OUT_B);
+  OnRev(DRIVE);
+  Wait(100);
+  Off(DRIVE);
+}

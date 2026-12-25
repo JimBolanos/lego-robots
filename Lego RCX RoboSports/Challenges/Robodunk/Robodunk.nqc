@@ -1,0 +1,32 @@
+// Robodunk - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C (A and C together), catapult on B, two hand-held touch sensors on long wires on 1 and 3.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define TOUCH2  SENSOR_3
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  while (true)
+  {
+    if (TOUCH == 1)         // switch 1: drive while pressed
+      OnFwd(DRIVE);
+    else
+      Off(DRIVE);
+
+    if (TOUCH2 == 1)        // switch 2: lob the ball
+    {
+      Off(DRIVE);
+      OnFwd(OUT_B);
+      Wait(50);
+      OnRev(OUT_B);         // bring the catapult back
+      Wait(50);
+      Off(OUT_B);
+    }
+  }
+}

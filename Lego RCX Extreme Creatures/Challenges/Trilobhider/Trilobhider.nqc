@@ -1,0 +1,34 @@
+// Trilobhider - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, scoop on B, light sensor on 2 on its back.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define EYE     SENSOR_2
+#define CHANGE  6
+
+int open;
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  open = EYE;               // back uncovered
+  while (true)
+  {
+    OnFwd(OUT_B);           // scoop
+    while (EYE > open - CHANGE)         // move until it is covered
+    {
+      OnFwd(DRIVE);
+      Wait(50 + Random(100));
+      OnFwd(OUT_A);
+      OnRev(OUT_C);
+      Wait(20 + Random(80));
+    }
+    Off(OUT_A + OUT_B + OUT_C);
+    PlaySound(SOUND_DOWN);
+    until (EYE >= open - 2);            // the trash was removed
+    Wait(100);
+  }
+}

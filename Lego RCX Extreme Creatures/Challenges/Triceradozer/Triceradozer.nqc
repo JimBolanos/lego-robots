@@ -1,0 +1,40 @@
+// Triceradozer - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, touch sensor on 1, light sensor on 2 facing down.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  7
+
+int floorLight;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  floorLight = EYE;
+  while (true)
+  {
+    OnFwd(DRIVE);
+    if (TOUCH == 1)         // object: turn and push it
+    {
+      OnFwd(OUT_A);
+      OnRev(OUT_C);
+      Wait(30);
+      OnFwd(DRIVE);
+      Wait(150);
+    }
+    if (EYE > floorLight + CHANGE || EYE < floorLight - CHANGE)   // edge
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);
+      OnRev(OUT_C);
+      Wait(70);
+    }
+  }
+}

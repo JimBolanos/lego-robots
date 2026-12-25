@@ -1,0 +1,29 @@
+// Catch'ndunk - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, shooter on B, light sensor on 2 looking into the basket.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define EYE     SENSOR_2
+#define CHANGE  4
+#define TRAVEL  100     // distance to the shooting spot
+
+int empty;
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  empty = EYE;              // light with no ball
+  until (EYE > empty + CHANGE || EYE < empty - CHANGE);
+  PlaySound(SOUND_DOUBLE_BEEP);
+  OnFwd(DRIVE);
+  Wait(TRAVEL);
+  Off(DRIVE);
+  OnFwd(OUT_B);             // shoot
+  Wait(60);
+  OnRev(OUT_B);
+  Wait(60);
+  Off(OUT_B);
+}

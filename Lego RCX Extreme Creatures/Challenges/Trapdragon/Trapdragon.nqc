@@ -1,0 +1,16 @@
+// Trapdragon - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: mouth on B, touch sensor inside the mouth on 1.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define TOUCH   SENSOR_1
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  until (TOUCH == 1);       // the prey is in
+  OnFwd(OUT_B);             // close the mouth
+  Wait(80);
+  Off(OUT_B);
+}

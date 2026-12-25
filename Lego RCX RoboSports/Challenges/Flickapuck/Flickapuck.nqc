@@ -1,0 +1,33 @@
+// Flickapuck - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C (A and C together), flicker on B, two hand-held touch sensors on long wires on 1 and 3, light sensor on 2 facing down.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define TOUCH2  SENSOR_3
+#define EYE     SENSOR_2
+#define CHANGE  6
+
+int floorLight;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Wait(100);
+  floorLight = EYE;
+  until (TOUCH == 1);       // switch 1: start
+  OnFwd(DRIVE);
+  until (EYE < floorLight - CHANGE);    // edge of the goal zone
+  Off(DRIVE);
+  PlaySound(SOUND_DOUBLE_BEEP);
+  until (TOUCH2 == 1);      // switch 2: flick
+  OnFwd(OUT_B);
+  Wait(40);
+  OnRev(OUT_B);
+  Wait(40);
+  Off(OUT_B);
+}

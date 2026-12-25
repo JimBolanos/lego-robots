@@ -1,0 +1,39 @@
+// Hammerphist - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, hammer on B, touch sensor on 1, light sensor on 2 looking forward.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  5
+
+int clear;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  clear = EYE;
+  until (EYE > clear + CHANGE || EYE < clear - CHANGE);
+  ClearTimer(0);
+  OnFwd(DRIVE);             // race to it
+  until (TOUCH == 1);
+  int ticks = Timer(0);     // how long the trip took
+  Off(DRIVE);
+  ClearTimer(1);
+  while (Timer(1) < 50)     // hammer for 5 seconds
+  {
+    OnFwd(OUT_B);
+    Wait(20);
+    OnRev(OUT_B);
+    Wait(20);
+  }
+  Off(OUT_B);
+  ClearTimer(0);
+  OnRev(DRIVE);             // back to the start
+  until (Timer(0) >= ticks);
+  Off(DRIVE);
+}

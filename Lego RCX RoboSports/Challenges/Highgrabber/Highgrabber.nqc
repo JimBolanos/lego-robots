@@ -1,0 +1,52 @@
+// Highgrabber - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, grabber on B, high touch sensor on 1, low touch sensor on 3, light sensor on 2.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define TOUCH2  SENSOR_3
+#define EYE     SENSOR_2
+#define DANGER  40      // darker than this is dangerous
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  OnFwd(DRIVE);
+  while (true)
+  {
+    if (TOUCH2 == 1)        // low wall
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);
+      Wait(60);
+      OnFwd(DRIVE);
+    }
+    if (TOUCH == 1)         // high tower
+    {
+      Off(DRIVE);
+      Wait(50);
+      if (EYE < DANGER)
+      {
+        PlaySound(SOUND_LOW_BEEP);
+        OnRev(DRIVE);
+        Wait(80);
+        OnFwd(OUT_A);
+        Wait(80);
+        OnFwd(DRIVE);
+      }
+      else
+      {
+        OnFwd(OUT_B);       // take the ball
+        Wait(70);
+        Off(OUT_B);
+        PlaySound(SOUND_DOUBLE_BEEP);
+        StopAllTasks();
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+// Collectadunk - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, shooter on B, touch sensor bumper on 1, light sensor on 2 at the ball intake.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  5
+
+int empty;
+int shots;
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  empty = EYE;
+  shots = 0;
+  OnFwd(DRIVE);
+  while (shots < 3)
+  {
+    if (TOUCH == 1)
+    {
+      OnRev(DRIVE);
+      Wait(80);
+      OnFwd(OUT_A);
+      Wait(40 + Random(60));
+      OnFwd(DRIVE);
+    }
+    if (EYE > empty + CHANGE || EYE < empty - CHANGE)   // got a ball
+    {
+      Off(DRIVE);
+      OnFwd(OUT_B);
+      Wait(60);
+      OnRev(OUT_B);
+      Wait(60);
+      Off(OUT_B);
+      shots += 1;
+      OnFwd(DRIVE);
+    }
+  }
+  Off(DRIVE);
+}

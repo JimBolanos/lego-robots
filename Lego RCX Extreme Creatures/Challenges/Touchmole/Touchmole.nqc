@@ -1,0 +1,35 @@
+// Touchmole - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, left bumper on 1, right bumper on 3.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define TOUCH2  SENSOR_3
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  while (true)
+  {
+    OnFwd(DRIVE);
+    if (TOUCH2 == 1)        // bumped on the right: turn left
+    {
+      OnRev(DRIVE);
+      Wait(60);
+      OnRev(OUT_A);
+      OnFwd(OUT_C);
+      Wait(50);
+    }
+    if (TOUCH == 1)         // bumped on the left: turn right
+    {
+      OnRev(DRIVE);
+      Wait(60);
+      OnFwd(OUT_A);
+      OnRev(OUT_C);
+      Wait(50);
+    }
+  }
+}

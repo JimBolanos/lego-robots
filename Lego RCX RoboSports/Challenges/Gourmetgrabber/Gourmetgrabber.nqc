@@ -1,0 +1,43 @@
+// Gourmetgrabber - RoboSports (9730)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, mouth on B, light sensor on 2 at the mouth.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define EYE     SENSOR_2
+#define WANTED  50      // reading of the chosen ball
+#define MARGIN  4
+#define CHANGE  5
+
+int empty;
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  empty = EYE;
+  while (true)
+  {
+    OnFwd(DRIVE);
+    until (EYE > empty + CHANGE || EYE < empty - CHANGE);
+    Off(DRIVE);
+    Wait(50);
+    if (EYE >= WANTED - MARGIN && EYE <= WANTED + MARGIN)
+    {
+      PlaySound(SOUND_UP);
+      OnFwd(OUT_B);         // swallow and store
+    }
+    else
+    {
+      PlaySound(SOUND_DOWN);
+      OnRev(OUT_B);         // spit it out
+    }
+    Wait(100);
+    Off(OUT_B);
+    OnRev(DRIVE);
+    Wait(60);
+    OnFwd(OUT_A);
+    Wait(60);
+  }
+}

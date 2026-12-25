@@ -1,0 +1,46 @@
+// Glyptotank - Extreme Creatures (9732)
+// New NQC program written for this repository from the goals of the
+// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
+// Wiring: drive motors on A and C, hand-held touch sensor on 1, light sensor on 2 facing down.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+
+#define DRIVE   OUT_A + OUT_C
+#define TOUCH   SENSOR_1
+#define EYE     SENSOR_2
+#define CHANGE  7
+
+int floorLight;
+
+task warn()
+{
+  while (true)
+  {
+    until (EYE < floorLight - CHANGE);  // black line
+    PlaySound(SOUND_LOW_BEEP);
+    Wait(100);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Wait(100);
+  floorLight = EYE;
+  until (TOUCH == 1);       // start from the sensor held 3 feet away
+  start warn;
+  OnFwd(DRIVE);
+  Wait(150);
+  OnRev(DRIVE);
+  Wait(150);
+  repeat (3)                // side to side
+  {
+    OnFwd(OUT_A);
+    OnRev(OUT_C);
+    Wait(50);
+    OnRev(OUT_A);
+    OnFwd(OUT_C);
+    Wait(50);
+  }
+  Off(DRIVE);
+}
