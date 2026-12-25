@@ -8,6 +8,8 @@ The `.lsc` programs are LEGO Script, plain text that you can read here on GitHub
 
 Each program also has an **NQC** translation. **The NQC versions are in testing**: they can be adjusted and have not been tried on a robot.
 
+> 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
+
 <table><tr>
 <td align="center" valign="top" width="33%"><a href="Roverbot"><img src="Roverbot/Roverbot.png" height="120" alt="Roverbot"></a><br><a href="Roverbot"><b>Roverbot</b></a><br><sub>3 challenges</sub></td>
 <td align="center" valign="top" width="33%"><a href="Acrobot"><img src="Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Acrobot"><b>Acrobot</b></a><br><sub>3 challenges</sub></td>

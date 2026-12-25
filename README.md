@@ -2,8 +2,8 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#rcx"><img src="assets/card-rcx.png" width="19%" alt="RCX: 6 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="19%" alt="NXT: 4 robots"></a>
+<a href="#rcx"><img src="assets/card-rcx.png" width="19%" alt="RCX: 12 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="19%" alt="NXT: 8 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="19%" alt="EV3: 23 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="19%" alt="SPIKE Prime: 37 lessons"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="19%" alt="Robot Inventor: 26 robots"></a>
@@ -13,14 +13,14 @@
 
 | Brick | Go to |
 |---|---|
-| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx) |
+| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
-> 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
+> 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
 
 <a name="rcx-20-set-3804"></a>
 
@@ -33,6 +33,25 @@ Roverbot, Acrobot and Inventorbot of the Robotics Invention System 2.0, plus the
 <td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Acrobot"><img src="Lego%20RCX%202.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%202.0/Acrobot"><b>Acrobot</b></a><br><sub>3 challenges</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Inventorbot"><img src="Lego%20RCX%202.0/Inventorbot/Inventorbot.png" height="120" alt="Inventorbot"></a><br><a href="Lego%20RCX%202.0/Inventorbot"><b>Inventorbot</b></a><br><sub>3 challenges</sub></td>
 </tr></table>
+
+<a name="rcx-pro-challenges"></a>
+
+### Pro challenges
+
+Six advanced robots, each with its programs in LEGO Script and NQC. **[See the challenges and videos →](Lego%20RCX%202.0/README.md#pro-challenges)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault"><img src="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault/Foto.png" height="120" alt="Security Vault"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault"><b>Security Vault</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred"><img src="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred/Foto.png" height="120" alt="Refrigerator Fred"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred"><b>Refrigerator Fred</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Artbot"><img src="Lego%20RCX%202.0/Pro%20challenges/Artbot/Foto.png" height="120" alt="Artbot"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Artbot"><b>Artbot</b></a><br><sub>Pro challenge</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Deliverybot"><img src="Lego%20RCX%202.0/Pro%20challenges/Deliverybot/Foto.png" height="120" alt="Deliverybot"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Deliverybot"><b>Deliverybot</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter"><img src="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter/Foto.png" height="120" alt="Candy Sorter"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter"><b>Candy Sorter</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm"><img src="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm/Foto.png" height="120" alt="Robotic Arm"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm"><b>Robotic Arm</b></a><br><sub>Pro challenge</sub></td>
+</tr>
+</table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
@@ -150,7 +169,7 @@ The four models of the Education core set (45544), with building videos and EV3 
 
 <a href="Lego%20SPIKE%20Prime"><img src="assets/strip-spike.png" width="100%" alt="SPIKE Prime"></a>
 
-The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building videos, programs, guides and videos. Click a unit to see its models. **[See every lesson →](Lego%20SPIKE%20Prime)**
+The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building videos, programs and guides. Click a unit to see its models. **[See every lesson →](Lego%20SPIKE%20Prime)**
 
 <table>
 <tr>
