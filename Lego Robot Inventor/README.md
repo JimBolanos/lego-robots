@@ -6,6 +6,9 @@ The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the com
 
 [Set robots](#-set-robots) · [Community models](#-community-models) · [How to use](#-how-to-use) · [Credits](#-credits)
 
+> [!IMPORTANT]
+> **🎬 The videos are in WebM format (`.webm`).** Download them and open them in a web browser (Chrome, Edge or Firefox) or in a video player such as [VLC](https://www.videolan.org/vlc/). In VLC, press `E` to move forward frame by frame, which helps when following the building instructions.
+
 ## 🦾 Set robots
 
 <table>
@@ -173,9 +176,6 @@ The file names are in Spanish.
 
 > [!NOTE]
 > The `.lms` files were generated from the original code in the app. Not all of them have been tested on a robot. Activities without a building video do not have one in the app.
-
-> [!TIP]
-> The `.webm` videos open with Chrome, Edge or VLC. In VLC, press `E` to move forward frame by frame.
 
 ## 🙌 Credits
 

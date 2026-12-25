@@ -29,6 +29,8 @@ The five robots of set 51515, with videos, building instructions and programs. *
 <td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
 </tr></table>
 
+> 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
+
 ## 🌍 Community models
 
 21 fan models from the Robot Inventor app. **[See the photo gallery →](Lego%20Robot%20Inventor/README.md#-community-models)**
