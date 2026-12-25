@@ -1,0 +1,7 @@
+Acrobumper (Acrobot 2)
+
+The Challenge is to make a robot with a touch sensor that flips over onto its back when its touch sensor is activated and keeps going.
+
+1. Move forward.
+2. Flip on its back when touched and keep going.
+3. Continue until you stop program.

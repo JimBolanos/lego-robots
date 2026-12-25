@@ -1,0 +1,3 @@
+Light Tracker (Pathfinder 2)
+
+The Challenge is to make a robot that SEES a light and moves toward it.

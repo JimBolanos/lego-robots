@@ -1,0 +1,3 @@
+Outback Tracker (Pathfinder 1)
+
+The Challenge is to make a robot with touch sensor control that can complete an obstacle course.

@@ -1,0 +1,7 @@
+Acroflip (Acrobot 1)
+
+The challenge is to make a robot that can move fast flip onto its back and keep going.
+
+1. Move forward fast about 12".
+2. Flip on its back and keep going.
+3. Return to start position.

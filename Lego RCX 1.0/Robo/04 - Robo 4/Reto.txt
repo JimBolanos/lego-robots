@@ -1,0 +1,7 @@
+Robioptic (Robo 4)
+
+The Challenge is to make a robot that moves forward and beeps when it SEES your hand signal or a light from 12" away.
+
+1. SEE your hand or a light move from 12" away.
+2. Beep when it SEES hand move.
+3. Move toward hand or light.

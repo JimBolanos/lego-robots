@@ -1,0 +1,5 @@
+Robobeeper (Robo 3)
+
+1. Move forward and beep.
+2. Bump something, turn and pivot backward, and beep differently.
+3. Repeat at least 3 times.

@@ -1,0 +1,3 @@
+Trail Tracker (Pathfinder 3)
+
+The Challenge is to make a robot that can follow a line and stop when you tell it to.

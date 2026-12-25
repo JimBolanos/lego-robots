@@ -1,0 +1,5 @@
+Triacrobot (Acrobot 4)
+
+The Challenge is to make a robot that reacts to a sensor by performing at least three tricks, such as beeping, flipping and spinning.
+
+1. Perform any three tricks when its sensor is activated.

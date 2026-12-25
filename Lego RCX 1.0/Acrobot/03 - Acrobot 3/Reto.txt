@@ -1,0 +1,7 @@
+Acroscanner (Acrobot 3)
+
+The Challenge is to make a robot with a light sensor that flips when it SEES a certain color, keeps moving for a few seconds, then flips over to its front again.
+
+1. Recognize a color and beep!
+2. Flip on its back, and go when sees color.
+3. Flip onto its front again.

@@ -168,12 +168,12 @@ The four robots of set 8527, with PDF building instructions and guides. **[See e
 
 ## RCX
 
-The six models of the Robotics Invention System 1.0 (9719), with PDF building instructions and videos. **[See every model →](Lego%20RCX%201.0)**
+The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with PDF building instructions for six models and videos. **[See every model →](Lego%20RCX%201.0)**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>2 models</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>2 models</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>2 models</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>

@@ -1,0 +1,8 @@
+Track Talker (Pathfinder 4)
+
+The Challenge is to make a robot that follows a trail and beeps when it sees a certain color.
+
+1. Follow a trail with a light sensor.
+2. Move in any direction.
+3. BEEP! when it SEES chosen color.
+4. Not BEEP! at all other colors.

@@ -1,0 +1,7 @@
+Moborobo (Robo 1)
+
+The Challenge is to make a robot that can move forward and backward and beep.
+
+1. Move forward 12" in straight line.
+2. Move back to start position.
+3. Repeat routine 3 times in a row.

@@ -1,0 +1,7 @@
+Robobumper (Robo 2)
+
+The Challenge is to make a robot that can move forward, backward and beep when it bumps into something with its touch sensor.
+
+1. Move forward and bump something.
+2. Move backward for at least 1 second after bump.
+3. Recover and move forward again.
