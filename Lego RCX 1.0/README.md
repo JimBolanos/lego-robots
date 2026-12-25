@@ -5,14 +5,16 @@
 **LEGO® MINDSTORMS® Robotics Invention System 1.0 (9719)**, 1998: the six models of the Constructopedia and the videos of the CD-ROM.
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Robo"><img src="Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Pathfinder"><img src="Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Acrobot"><img src="Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-robo"><img src="Robo/Robo.png" height="120" alt="Robo"></a><br><a href="#bot-robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-pathfinder"><img src="Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="#bot-pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-acrobot"><img src="Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="#bot-acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
 </tr></table>
 
 **[📚 Complete Constructopedia](Constructopedia.pdf)**
 
 **[📕 Complete manual: Constructopedia and user guide](RCX%201.0%20-%20Complete%20manual.pdf)**
+
+<a name="bot-robo"></a>
 
 ### Robo
 
@@ -23,6 +25,8 @@
 | 1 | [Robo 1](Robo/01%20-%20Robo%201) | [📘](Robo/01%20-%20Robo%201/Instrucciones%20de%20armado.pdf) |
 | 2 | [Robo 2](Robo/02%20-%20Robo%202) | [📘](Robo/02%20-%20Robo%202/Instrucciones%20de%20armado.pdf) |
 
+<a name="bot-pathfinder"></a>
+
 ### Pathfinder
 
 **[📘 All the building instructions in one PDF](Pathfinder/Pathfinder%20-%20Instrucciones%20completas.pdf)**
@@ -31,6 +35,8 @@
 |:-:|---|:-:|
 | 1 | [Pathfinder 1](Pathfinder/01%20-%20Pathfinder%201) | [📘](Pathfinder/01%20-%20Pathfinder%201/Instrucciones%20de%20armado.pdf) |
 | 2 | [Pathfinder 2](Pathfinder/02%20-%20Pathfinder%202) | [📘](Pathfinder/02%20-%20Pathfinder%202/Instrucciones%20de%20armado.pdf) |
+
+<a name="bot-acrobot"></a>
 
 ### Acrobot
 

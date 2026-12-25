@@ -29,9 +29,9 @@
 Roverbot, Acrobot and Inventorbot of the Robotics Invention System 2.0, plus the Pro challenges, with PDF building instructions, programs and videos. **[See every model →](Lego%20RCX%202.0)**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Roverbot"><img src="Lego%20RCX%202.0/Roverbot/Roverbot.png" height="120" alt="Roverbot"></a><br><a href="Lego%20RCX%202.0/Roverbot"><b>Roverbot</b></a><br><sub>3 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Acrobot"><img src="Lego%20RCX%202.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%202.0/Acrobot"><b>Acrobot</b></a><br><sub>3 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Inventorbot"><img src="Lego%20RCX%202.0/Inventorbot/Inventorbot.png" height="120" alt="Inventorbot"></a><br><a href="Lego%20RCX%202.0/Inventorbot"><b>Inventorbot</b></a><br><sub>3 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-roverbot"><img src="Lego%20RCX%202.0/Roverbot/Roverbot.png" height="120" alt="Roverbot"></a><br><a href="Lego%20RCX%202.0/README.md#bot-roverbot"><b>Roverbot</b></a><br><sub>3 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-acrobot"><img src="Lego%20RCX%202.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%202.0/README.md#bot-acrobot"><b>Acrobot</b></a><br><sub>3 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-inventorbot"><img src="Lego%20RCX%202.0/Inventorbot/Inventorbot.png" height="120" alt="Inventorbot"></a><br><a href="Lego%20RCX%202.0/README.md#bot-inventorbot"><b>Inventorbot</b></a><br><sub>3 challenges</sub></td>
 </tr></table>
 
 <a name="rcx-pro-challenges"></a>
@@ -42,14 +42,14 @@ Six advanced robots, each with its programs in LEGO Script and NQC. **[See the c
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault"><img src="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault/Foto.png" height="120" alt="Security Vault"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault"><b>Security Vault</b></a><br><sub>Pro challenge</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred"><img src="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred/Foto.png" height="120" alt="Refrigerator Fred"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred"><b>Refrigerator Fred</b></a><br><sub>Pro challenge</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Artbot"><img src="Lego%20RCX%202.0/Pro%20challenges/Artbot/Foto.png" height="120" alt="Artbot"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Artbot"><b>Artbot</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-security-vault"><img src="Lego%20RCX%202.0/Pro%20challenges/Security%20Vault/Foto.png" height="120" alt="Security Vault"></a><br><a href="Lego%20RCX%202.0/README.md#bot-security-vault"><b>Security Vault</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-refrigerator-fred"><img src="Lego%20RCX%202.0/Pro%20challenges/Refrigerator%20Fred/Foto.png" height="120" alt="Refrigerator Fred"></a><br><a href="Lego%20RCX%202.0/README.md#bot-refrigerator-fred"><b>Refrigerator Fred</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-artbot"><img src="Lego%20RCX%202.0/Pro%20challenges/Artbot/Foto.png" height="120" alt="Artbot"></a><br><a href="Lego%20RCX%202.0/README.md#bot-artbot"><b>Artbot</b></a><br><sub>Pro challenge</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Deliverybot"><img src="Lego%20RCX%202.0/Pro%20challenges/Deliverybot/Foto.png" height="120" alt="Deliverybot"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Deliverybot"><b>Deliverybot</b></a><br><sub>Pro challenge</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter"><img src="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter/Foto.png" height="120" alt="Candy Sorter"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter"><b>Candy Sorter</b></a><br><sub>Pro challenge</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm"><img src="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm/Foto.png" height="120" alt="Robotic Arm"></a><br><a href="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm"><b>Robotic Arm</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-deliverybot"><img src="Lego%20RCX%202.0/Pro%20challenges/Deliverybot/Foto.png" height="120" alt="Deliverybot"></a><br><a href="Lego%20RCX%202.0/README.md#bot-deliverybot"><b>Deliverybot</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-candy-sorter"><img src="Lego%20RCX%202.0/Pro%20challenges/Candy%20Sorter/Foto.png" height="120" alt="Candy Sorter"></a><br><a href="Lego%20RCX%202.0/README.md#bot-candy-sorter"><b>Candy Sorter</b></a><br><sub>Pro challenge</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%202.0/README.md#bot-robotic-arm"><img src="Lego%20RCX%202.0/Pro%20challenges/Robotic%20Arm/Foto.png" height="120" alt="Robotic Arm"></a><br><a href="Lego%20RCX%202.0/README.md#bot-robotic-arm"><b>Robotic Arm</b></a><br><sub>Pro challenge</sub></td>
 </tr>
 </table>
 
@@ -62,9 +62,9 @@ Six advanced robots, each with its programs in LEGO Script and NQC. **[See the c
 The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with PDF building instructions for six models and videos. **[See every model →](Lego%20RCX%201.0)**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/Robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/Pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/Acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/Acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-robo"><img src="Lego%20RCX%201.0/Robo/Robo.png" height="120" alt="Robo"></a><br><a href="Lego%20RCX%201.0/README.md#bot-robo"><b>Robo</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-pathfinder"><img src="Lego%20RCX%201.0/Pathfinder/Pathfinder.png" height="120" alt="Pathfinder"></a><br><a href="Lego%20RCX%201.0/README.md#bot-pathfinder"><b>Pathfinder</b></a><br><sub>4 challenges</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20RCX%201.0/README.md#bot-acrobot"><img src="Lego%20RCX%201.0/Acrobot/Acrobot.png" height="120" alt="Acrobot"></a><br><a href="Lego%20RCX%201.0/README.md#bot-acrobot"><b>Acrobot</b></a><br><sub>4 challenges</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -80,10 +80,10 @@ The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with
 The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Shooterbot"><img src="Lego%20NXT%202.0/Shooterbot/Shooterbot.png" height="95" alt="Shooterbot"></a><br><a href="Lego%20NXT%202.0/Shooterbot"><b>Shooterbot</b></a><br><sub>42 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Color%20Sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/Color%20Sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/Robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-shooterbot"><img src="Lego%20NXT%202.0/Shooterbot/Shooterbot.png" height="95" alt="Shooterbot"></a><br><a href="Lego%20NXT%202.0/README.md#bot-shooterbot"><b>Shooterbot</b></a><br><sub>42 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-color-sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/README.md#bot-color-sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/README.md#bot-robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-alpha-rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/README.md#bot-alpha-rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
 </tr></table>
 
 <a name="nxt-10-set-8527"></a>
@@ -93,10 +93,10 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 The four robots of set 8527, with PDF building instructions and guides. **[See every stage →](Lego%20NXT%201.0)**
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/TriBot"><img src="Lego%20NXT%201.0/TriBot/TriBot.png" height="95" alt="TriBot"></a><br><a href="Lego%20NXT%201.0/TriBot"><b>TriBot</b></a><br><sub>48 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/RoboArm%20T-56"><img src="Lego%20NXT%201.0/RoboArm%20T-56/RoboArm%20T-56.png" height="95" alt="RoboArm T-56"></a><br><a href="Lego%20NXT%201.0/RoboArm%20T-56"><b>RoboArm T-56</b></a><br><sub>79 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Spike"><img src="Lego%20NXT%201.0/Spike/Spike.png" height="95" alt="Spike"></a><br><a href="Lego%20NXT%201.0/Spike"><b>Spike</b></a><br><sub>73 building steps</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/Alpha%20Rex"><img src="Lego%20NXT%201.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%201.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>96 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/README.md#bot-tribot"><img src="Lego%20NXT%201.0/TriBot/TriBot.png" height="95" alt="TriBot"></a><br><a href="Lego%20NXT%201.0/README.md#bot-tribot"><b>TriBot</b></a><br><sub>48 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/README.md#bot-roboarm-t-56"><img src="Lego%20NXT%201.0/RoboArm%20T-56/RoboArm%20T-56.png" height="95" alt="RoboArm T-56"></a><br><a href="Lego%20NXT%201.0/README.md#bot-roboarm-t-56"><b>RoboArm T-56</b></a><br><sub>79 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/README.md#bot-spike"><img src="Lego%20NXT%201.0/Spike/Spike.png" height="95" alt="Spike"></a><br><a href="Lego%20NXT%201.0/README.md#bot-spike"><b>Spike</b></a><br><sub>73 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%201.0/README.md#bot-alpha-rex"><img src="Lego%20NXT%201.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%201.0/README.md#bot-alpha-rex"><b>Alpha Rex</b></a><br><sub>96 building steps</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -113,11 +113,11 @@ The five robots of set 31313, with PDF building instructions, EV3-G programs, gu
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R/TRACK3R.png" height="85" alt="TRACK3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R"><b>TRACK3R</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R/SPIK3R.png" height="85" alt="SPIK3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R"><b>SPIK3R</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM"><img src="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM/EV3RSTORM.png" height="85" alt="EV3RSTORM"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM"><b>EV3RSTORM</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR"><img src="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR/R3PTAR.png" height="85" alt="R3PTAR"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR"><b>R3PTAR</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R/GRIPP3R.png" height="85" alt="GRIPP3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R"><b>GRIPP3R</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-track3r"><img src="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R/TRACK3R.png" height="85" alt="TRACK3R"></a><br><a href="Lego%20EV3%20Home/README.md#bot-track3r"><b>TRACK3R</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-spik3r"><img src="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R/SPIK3R.png" height="85" alt="SPIK3R"></a><br><a href="Lego%20EV3%20Home/README.md#bot-spik3r"><b>SPIK3R</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-ev3rstorm"><img src="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM/EV3RSTORM.png" height="85" alt="EV3RSTORM"></a><br><a href="Lego%20EV3%20Home/README.md#bot-ev3rstorm"><b>EV3RSTORM</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-r3ptar"><img src="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR/R3PTAR.png" height="85" alt="R3PTAR"></a><br><a href="Lego%20EV3%20Home/README.md#bot-r3ptar"><b>R3PTAR</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-gripp3r"><img src="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R/GRIPP3R.png" height="85" alt="GRIPP3R"></a><br><a href="Lego%20EV3%20Home/README.md#bot-gripp3r"><b>GRIPP3R</b></a></td>
 </tr>
 </table>
 
@@ -127,24 +127,24 @@ The bonus models of the EV3 Home app: 12 *More Robots* by fans and 2 *Robot Remi
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/BANNER%20PRINT3R"><img src="Lego%20EV3%20Home/imagenes/BANNER%20PRINT3R.jpg" height="70" alt="BANNER PRINT3R"></a><br><a href="Lego%20EV3%20Home/More%20Robots/BANNER%20PRINT3R"><b>BANNER PRINT3R</b></a><br><sub>by Ralph Hempel</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/BOBB3E"><img src="Lego%20EV3%20Home/imagenes/BOBB3E.jpg" height="70" alt="BOBB3E"></a><br><a href="Lego%20EV3%20Home/More%20Robots/BOBB3E"><b>BOBB3E</b></a><br><sub>by Kenneth R. Madsen</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/DINOR3X"><img src="Lego%20EV3%20Home/imagenes/DINOR3X.jpg" height="70" alt="DINOR3X"></a><br><a href="Lego%20EV3%20Home/More%20Robots/DINOR3X"><b>DINOR3X</b></a><br><sub>by Lasse S. Lauesen</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EL3CTRIC%20GUITAR"><img src="Lego%20EV3%20Home/imagenes/EL3CTRIC%20GUITAR.jpg" height="70" alt="EL3CTRIC GUITAR"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EL3CTRIC%20GUITAR"><b>EL3CTRIC GUITAR</b></a><br><sub>by Daniele Benedettelli</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3D4"><img src="Lego%20EV3%20Home/imagenes/EV3D4.jpg" height="70" alt="EV3D4"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3D4"><b>EV3D4</b></a><br><sub>by Vassilis Chryssanthakopoulos</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-banner-print3r"><img src="Lego%20EV3%20Home/imagenes/BANNER%20PRINT3R.jpg" height="70" alt="BANNER PRINT3R"></a><br><a href="Lego%20EV3%20Home/README.md#bot-banner-print3r"><b>BANNER PRINT3R</b></a><br><sub>by Ralph Hempel</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-bobb3e"><img src="Lego%20EV3%20Home/imagenes/BOBB3E.jpg" height="70" alt="BOBB3E"></a><br><a href="Lego%20EV3%20Home/README.md#bot-bobb3e"><b>BOBB3E</b></a><br><sub>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-dinor3x"><img src="Lego%20EV3%20Home/imagenes/DINOR3X.jpg" height="70" alt="DINOR3X"></a><br><a href="Lego%20EV3%20Home/README.md#bot-dinor3x"><b>DINOR3X</b></a><br><sub>by Lasse S. Lauesen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-el3ctric-guitar"><img src="Lego%20EV3%20Home/imagenes/EL3CTRIC%20GUITAR.jpg" height="70" alt="EL3CTRIC GUITAR"></a><br><a href="Lego%20EV3%20Home/README.md#bot-el3ctric-guitar"><b>EL3CTRIC GUITAR</b></a><br><sub>by Daniele Benedettelli</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-ev3d4"><img src="Lego%20EV3%20Home/imagenes/EV3D4.jpg" height="70" alt="EV3D4"></a><br><a href="Lego%20EV3%20Home/README.md#bot-ev3d4"><b>EV3D4</b></a><br><sub>by Vassilis Chryssanthakopoulos</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3GAME"><img src="Lego%20EV3%20Home/imagenes/EV3GAME.jpg" height="70" alt="EV3GAME"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3GAME"><b>EV3GAME</b></a><br><sub>by Ricardo Oliveira</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3MEG"><img src="Lego%20EV3%20Home/imagenes/EV3MEG.jpg" height="70" alt="EV3MEG"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3MEG"><b>EV3MEG</b></a><br><sub>by Martyn Boogaarts</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/KRAZ3"><img src="Lego%20EV3%20Home/imagenes/KRAZ3.jpg" height="70" alt="KRAZ3"></a><br><a href="Lego%20EV3%20Home/More%20Robots/KRAZ3"><b>KRAZ3</b></a><br><sub>by Marc-André Bazergui</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/MR-B3AM"><img src="Lego%20EV3%20Home/imagenes/MR-B3AM.jpg" height="70" alt="MR-B3AM"></a><br><a href="Lego%20EV3%20Home/More%20Robots/MR-B3AM"><b>MR-B3AM</b></a><br><sub>by Kenneth R. Madsen</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/RAC3%20TRUCK"><img src="Lego%20EV3%20Home/imagenes/RAC3%20TRUCK.jpg" height="70" alt="RAC3 TRUCK"></a><br><a href="Lego%20EV3%20Home/More%20Robots/RAC3%20TRUCK"><b>RAC3 TRUCK</b></a><br><sub>by Laurens Valk</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-ev3game"><img src="Lego%20EV3%20Home/imagenes/EV3GAME.jpg" height="70" alt="EV3GAME"></a><br><a href="Lego%20EV3%20Home/README.md#bot-ev3game"><b>EV3GAME</b></a><br><sub>by Ricardo Oliveira</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-ev3meg"><img src="Lego%20EV3%20Home/imagenes/EV3MEG.jpg" height="70" alt="EV3MEG"></a><br><a href="Lego%20EV3%20Home/README.md#bot-ev3meg"><b>EV3MEG</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-kraz3"><img src="Lego%20EV3%20Home/imagenes/KRAZ3.jpg" height="70" alt="KRAZ3"></a><br><a href="Lego%20EV3%20Home/README.md#bot-kraz3"><b>KRAZ3</b></a><br><sub>by Marc-André Bazergui</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-mr-b3am"><img src="Lego%20EV3%20Home/imagenes/MR-B3AM.jpg" height="70" alt="MR-B3AM"></a><br><a href="Lego%20EV3%20Home/README.md#bot-mr-b3am"><b>MR-B3AM</b></a><br><sub>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-rac3-truck"><img src="Lego%20EV3%20Home/imagenes/RAC3%20TRUCK.jpg" height="70" alt="RAC3 TRUCK"></a><br><a href="Lego%20EV3%20Home/README.md#bot-rac3-truck"><b>RAC3 TRUCK</b></a><br><sub>by Laurens Valk</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/ROBODOZ3R"><img src="Lego%20EV3%20Home/imagenes/ROBODOZ3R.jpg" height="70" alt="ROBODOZ3R"></a><br><a href="Lego%20EV3%20Home/More%20Robots/ROBODOZ3R"><b>ROBODOZ3R</b></a><br><sub>by Mark Crosbie</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/WACK3M"><img src="Lego%20EV3%20Home/imagenes/WACK3M.jpg" height="70" alt="WACK3M"></a><br><a href="Lego%20EV3%20Home/More%20Robots/WACK3M"><b>WACK3M</b></a><br><sub>by Martyn Boogaarts</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK"><img src="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.png" height="70" alt="CUCKOO CLOCK"></a><br><a href="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK"><b>CUCKOO CLOCK</b></a><br><sub>+ LEGO Technic 42052</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT"><img src="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT/DOODLEBOT.png" height="70" alt="DOODLEBOT"></a><br><a href="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT"><b>DOODLEBOT</b></a><br><sub>+ LEGO Technic 42069</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-robodoz3r"><img src="Lego%20EV3%20Home/imagenes/ROBODOZ3R.jpg" height="70" alt="ROBODOZ3R"></a><br><a href="Lego%20EV3%20Home/README.md#bot-robodoz3r"><b>ROBODOZ3R</b></a><br><sub>by Mark Crosbie</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-wack3m"><img src="Lego%20EV3%20Home/imagenes/WACK3M.jpg" height="70" alt="WACK3M"></a><br><a href="Lego%20EV3%20Home/README.md#bot-wack3m"><b>WACK3M</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-cuckoo-clock"><img src="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.png" height="70" alt="CUCKOO CLOCK"></a><br><a href="Lego%20EV3%20Home/README.md#bot-cuckoo-clock"><b>CUCKOO CLOCK</b></a><br><sub>+ LEGO Technic 42052</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/README.md#bot-doodlebot"><img src="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT/DOODLEBOT.png" height="70" alt="DOODLEBOT"></a><br><a href="Lego%20EV3%20Home/README.md#bot-doodlebot"><b>DOODLEBOT</b></a><br><sub>+ LEGO Technic 42069</sub></td>
 </tr>
 </table>
 
@@ -155,10 +155,10 @@ The bonus models of the EV3 Home app: 12 *More Robots* by fans and 2 *Robot Remi
 The four models of the Education core set (45544), with building videos and EV3 Classroom programs. **[See the files and first lessons →](Lego%20EV3%20Education)**
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.png" height="95" alt="Gyro Boy"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy"><b>Gyro Boy</b></a><br><sub>Balances on two wheels and reacts to colors and objects</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter"><b>Color Sorter</b></a><br><sub>Scans colored objects and puts each one in its place</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Puppy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Puppy/Puppy.png" height="95" alt="Puppy"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Puppy"><b>Puppy</b></a><br><sub>A pet you can feed and play with</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" height="95" alt="Robot Arm H25"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-gyro-boy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.png" height="95" alt="Gyro Boy"></a><br><a href="Lego%20EV3%20Education/README.md#bot-gyro-boy"><b>Gyro Boy</b></a><br><sub>Balances on two wheels and reacts to colors and objects</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-color-sorter"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20EV3%20Education/README.md#bot-color-sorter"><b>Color Sorter</b></a><br><sub>Scans colored objects and puts each one in its place</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-puppy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Puppy/Puppy.png" height="95" alt="Puppy"></a><br><a href="Lego%20EV3%20Education/README.md#bot-puppy"><b>Puppy</b></a><br><sub>A pet you can feed and play with</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" height="95" alt="Robot Arm H25"></a><br><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -176,11 +176,11 @@ The four models of the Education core set (45544), with building videos and EV3 
 The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)**
 
 <table><tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><img src="Lego%20Robot%20Inventor/imagenes/CA001D.jpg" height="95" alt="Charlie"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>14 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><img src="Lego%20Robot%20Inventor/imagenes/TA001.jpg" height="95" alt="Tricky"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>10 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><img src="Lego%20Robot%20Inventor/imagenes/GA001B.jpg" height="95" alt="Gelo"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>7 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><img src="Lego%20Robot%20Inventor/imagenes/Blast.jpg" height="95" alt="Blast"></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>11 activities</sub></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/README.md#bot-charlie"><img src="Lego%20Robot%20Inventor/imagenes/CA001D.jpg" height="95" alt="Charlie"></a><br><a href="Lego%20Robot%20Inventor/README.md#bot-charlie"><b>Charlie</b></a><br><sub>14 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/README.md#bot-tricky"><img src="Lego%20Robot%20Inventor/imagenes/TA001.jpg" height="95" alt="Tricky"></a><br><a href="Lego%20Robot%20Inventor/README.md#bot-tricky"><b>Tricky</b></a><br><sub>10 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/README.md#bot-gelo"><img src="Lego%20Robot%20Inventor/imagenes/GA001B.jpg" height="95" alt="Gelo"></a><br><a href="Lego%20Robot%20Inventor/README.md#bot-gelo"><b>Gelo</b></a><br><sub>7 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/README.md#bot-blast"><img src="Lego%20Robot%20Inventor/imagenes/Blast.jpg" height="95" alt="Blast"></a><br><a href="Lego%20Robot%20Inventor/README.md#bot-blast"><b>Blast</b></a><br><sub>11 activities</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/README.md#bot-m-v-p"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/README.md#bot-m-v-p"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
 </tr></table>
 
 ### Robot Inventor: community models

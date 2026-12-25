@@ -22,19 +22,21 @@ The robots of the **LEGO® MINDSTORMS® EV3 (31313)** set, plus the *More Robots
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="Robots%20del%20set/TRACK3R"><img src="Robots%20del%20set/TRACK3R/TRACK3R.png" width="240" alt="TRACK3R"></a><br><a href="Robots%20del%20set/TRACK3R"><b>TRACK3R</b></a><br><sub>The tracked vehicle with four interchangeable tools</sub></td>
-<td align="center" valign="top" width="33%"><a href="Robots%20del%20set/SPIK3R"><img src="Robots%20del%20set/SPIK3R/SPIK3R.png" width="240" alt="SPIK3R"></a><br><a href="Robots%20del%20set/SPIK3R"><b>SPIK3R</b></a><br><sub>The scorpion that crawls and strikes with its tail</sub></td>
-<td align="center" valign="top" width="33%"><a href="Robots%20del%20set/EV3RSTORM"><img src="Robots%20del%20set/EV3RSTORM/EV3RSTORM.png" width="240" alt="EV3RSTORM"></a><br><a href="Robots%20del%20set/EV3RSTORM"><b>EV3RSTORM</b></a><br><sub>The humanoid that drives, spins its blades and shoots</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-track3r"><img src="Robots%20del%20set/TRACK3R/TRACK3R.png" width="240" alt="TRACK3R"></a><br><a href="#bot-track3r"><b>TRACK3R</b></a><br><sub>The tracked vehicle with four interchangeable tools</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-spik3r"><img src="Robots%20del%20set/SPIK3R/SPIK3R.png" width="240" alt="SPIK3R"></a><br><a href="#bot-spik3r"><b>SPIK3R</b></a><br><sub>The scorpion that crawls and strikes with its tail</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-ev3rstorm"><img src="Robots%20del%20set/EV3RSTORM/EV3RSTORM.png" width="240" alt="EV3RSTORM"></a><br><a href="#bot-ev3rstorm"><b>EV3RSTORM</b></a><br><sub>The humanoid that drives, spins its blades and shoots</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="Robots%20del%20set/R3PTAR"><img src="Robots%20del%20set/R3PTAR/R3PTAR.png" width="240" alt="R3PTAR"></a><br><a href="Robots%20del%20set/R3PTAR"><b>R3PTAR</b></a><br><sub>The cobra that slithers and strikes</sub></td>
-<td align="center" valign="top" width="33%"><a href="Robots%20del%20set/GRIPP3R"><img src="Robots%20del%20set/GRIPP3R/GRIPP3R.png" width="240" alt="GRIPP3R"></a><br><a href="Robots%20del%20set/GRIPP3R"><b>GRIPP3R</b></a><br><sub>The strong robot that grabs and lifts heavy things</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-r3ptar"><img src="Robots%20del%20set/R3PTAR/R3PTAR.png" width="240" alt="R3PTAR"></a><br><a href="#bot-r3ptar"><b>R3PTAR</b></a><br><sub>The cobra that slithers and strikes</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-gripp3r"><img src="Robots%20del%20set/GRIPP3R/GRIPP3R.png" width="240" alt="GRIPP3R"></a><br><a href="#bot-gripp3r"><b>GRIPP3R</b></a><br><sub>The strong robot that grabs and lifts heavy things</sub></td>
 </tr>
 </table>
 
 Open a robot to see its missions. 📘 building instructions · 🧩 EV3 program · 📝 guide · 🎬 video
 
-<details>
+<a name="bot-track3r"></a>
+
+<details open>
 <summary><b>TRACK3R</b> · 5 missions</summary>
 
 [📘 All the building instructions in one PDF](Robots%20del%20set/TRACK3R/TRACK3R%20-%20Instrucciones%20completas.pdf) · [🎬 Intro video](Robots%20del%20set/TRACK3R/Presentacion.mp4)
@@ -48,7 +50,9 @@ Open a robot to see its missions. 📘 building instructions · 🧩 EV3 program
 | 5 | [Time Trial](Robots%20del%20set/TRACK3R/05%20-%20Time%20Trial) | [📘](Robots%20del%20set/TRACK3R/05%20-%20Time%20Trial/Instrucciones%20de%20armado.pdf) | [🧩](Robots%20del%20set/TRACK3R/05%20-%20Time%20Trial/TRACK3R%2005.ev3) | [📝](Robots%20del%20set/TRACK3R/05%20-%20Time%20Trial/Guia.pdf) | [🎬](Robots%20del%20set/TRACK3R/05%20-%20Time%20Trial/Video%20de%20la%20mision.mp4) |
 
 </details>
-<details>
+<a name="bot-spik3r"></a>
+
+<details open>
 <summary><b>SPIK3R</b> · 5 missions</summary>
 
 [📘 All the building instructions in one PDF](Robots%20del%20set/SPIK3R/SPIK3R%20-%20Instrucciones%20completas.pdf) · [🎬 Intro video](Robots%20del%20set/SPIK3R/Presentacion.mp4)
@@ -62,7 +66,9 @@ Open a robot to see its missions. 📘 building instructions · 🧩 EV3 program
 | 5 | [Catch That Bug](Robots%20del%20set/SPIK3R/05%20-%20Catch%20That%20Bug) | [📘](Robots%20del%20set/SPIK3R/05%20-%20Catch%20That%20Bug/Instrucciones%20de%20armado.pdf) | [🧩](Robots%20del%20set/SPIK3R/05%20-%20Catch%20That%20Bug/SPIK3R%2005.ev3) | [📝](Robots%20del%20set/SPIK3R/05%20-%20Catch%20That%20Bug/Guia.pdf) | [🎬](Robots%20del%20set/SPIK3R/05%20-%20Catch%20That%20Bug/Video%20de%20la%20mision.mp4) |
 
 </details>
-<details>
+<a name="bot-ev3rstorm"></a>
+
+<details open>
 <summary><b>EV3RSTORM</b> · 6 missions</summary>
 
 [📘 All the building instructions in one PDF](Robots%20del%20set/EV3RSTORM/EV3RSTORM%20-%20Instrucciones%20completas.pdf) · [🎬 Intro video](Robots%20del%20set/EV3RSTORM/Presentacion.mp4)
@@ -77,7 +83,9 @@ Open a robot to see its missions. 📘 building instructions · 🧩 EV3 program
 | 6 | [Search and Destroy](Robots%20del%20set/EV3RSTORM/06%20-%20Search%20and%20Destroy) | [📘](Robots%20del%20set/EV3RSTORM/06%20-%20Search%20and%20Destroy/Instrucciones%20de%20armado.pdf) | [🧩](Robots%20del%20set/EV3RSTORM/06%20-%20Search%20and%20Destroy/EV3RSTORM%2006.ev3) | [📝](Robots%20del%20set/EV3RSTORM/06%20-%20Search%20and%20Destroy/Guia.pdf) | [🎬](Robots%20del%20set/EV3RSTORM/06%20-%20Search%20and%20Destroy/Video%20de%20la%20mision.mp4) |
 
 </details>
-<details>
+<a name="bot-r3ptar"></a>
+
+<details open>
 <summary><b>R3PTAR</b> · 4 missions</summary>
 
 [📘 All the building instructions in one PDF](Robots%20del%20set/R3PTAR/R3PTAR%20-%20Instrucciones%20completas.pdf) · [🎬 Intro video](Robots%20del%20set/R3PTAR/Presentacion.mp4)
@@ -90,7 +98,9 @@ Open a robot to see its missions. 📘 building instructions · 🧩 EV3 program
 | 4 | [Take Control](Robots%20del%20set/R3PTAR/04%20-%20Take%20Control) | — | [🧩](Robots%20del%20set/R3PTAR/04%20-%20Take%20Control/R3PTAR%2004.ev3) | [📝](Robots%20del%20set/R3PTAR/04%20-%20Take%20Control/Guia.pdf) | [🎬](Robots%20del%20set/R3PTAR/04%20-%20Take%20Control/Video%20de%20la%20mision.mp4) |
 
 </details>
-<details>
+<a name="bot-gripp3r"></a>
+
+<details open>
 <summary><b>GRIPP3R</b> · 4 missions</summary>
 
 [📘 All the building instructions in one PDF](Robots%20del%20set/GRIPP3R/GRIPP3R%20-%20Instrucciones%20completas.pdf) · [🎬 Intro video](Robots%20del%20set/GRIPP3R/Presentacion.mp4)
@@ -110,44 +120,44 @@ Twelve bonus robots by MINDSTORMS fans, built with one 31313 set. The app downlo
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/BANNER%20PRINT3R"><img src="imagenes/BANNER%20PRINT3R.jpg" width="260" alt="BANNER PRINT3R"></a><br><a href="More%20Robots/BANNER%20PRINT3R"><b>BANNER PRINT3R</b></a><br><sub>Writes letters on a paper roll<br>by Ralph Hempel</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/BOBB3E"><img src="imagenes/BOBB3E.jpg" width="260" alt="BOBB3E"></a><br><a href="More%20Robots/BOBB3E"><b>BOBB3E</b></a><br><sub>A remote-controlled loader that lifts things<br>by Kenneth R. Madsen</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/DINOR3X"><img src="imagenes/DINOR3X.jpg" width="260" alt="DINOR3X"></a><br><a href="More%20Robots/DINOR3X"><b>DINOR3X</b></a><br><sub>A triceratops that walks on four legs<br>by Lasse S. Lauesen</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-banner-print3r"><img src="imagenes/BANNER%20PRINT3R.jpg" width="260" alt="BANNER PRINT3R"></a><br><a href="#bot-banner-print3r"><b>BANNER PRINT3R</b></a><br><sub>Writes letters on a paper roll<br>by Ralph Hempel</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-bobb3e"><img src="imagenes/BOBB3E.jpg" width="260" alt="BOBB3E"></a><br><a href="#bot-bobb3e"><b>BOBB3E</b></a><br><sub>A remote-controlled loader that lifts things<br>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-dinor3x"><img src="imagenes/DINOR3X.jpg" width="260" alt="DINOR3X"></a><br><a href="#bot-dinor3x"><b>DINOR3X</b></a><br><sub>A triceratops that walks on four legs<br>by Lasse S. Lauesen</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/EL3CTRIC%20GUITAR"><img src="imagenes/EL3CTRIC%20GUITAR.jpg" width="260" alt="EL3CTRIC GUITAR"></a><br><a href="More%20Robots/EL3CTRIC%20GUITAR"><b>EL3CTRIC GUITAR</b></a><br><sub>A guitar you can really play<br>by Daniele Benedettelli</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/EV3D4"><img src="imagenes/EV3D4.jpg" width="260" alt="EV3D4"></a><br><a href="More%20Robots/EV3D4"><b>EV3D4</b></a><br><sub>A companion robot with its own remote control<br>by Vassilis Chryssanthakopoulos</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/EV3GAME"><img src="imagenes/EV3GAME.jpg" width="260" alt="EV3GAME"></a><br><a href="More%20Robots/EV3GAME"><b>EV3GAME</b></a><br><sub>Shuffles three cups: guess where the ball is<br>by Ricardo Oliveira</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-el3ctric-guitar"><img src="imagenes/EL3CTRIC%20GUITAR.jpg" width="260" alt="EL3CTRIC GUITAR"></a><br><a href="#bot-el3ctric-guitar"><b>EL3CTRIC GUITAR</b></a><br><sub>A guitar you can really play<br>by Daniele Benedettelli</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-ev3d4"><img src="imagenes/EV3D4.jpg" width="260" alt="EV3D4"></a><br><a href="#bot-ev3d4"><b>EV3D4</b></a><br><sub>A companion robot with its own remote control<br>by Vassilis Chryssanthakopoulos</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-ev3game"><img src="imagenes/EV3GAME.jpg" width="260" alt="EV3GAME"></a><br><a href="#bot-ev3game"><b>EV3GAME</b></a><br><sub>Shuffles three cups: guess where the ball is<br>by Ricardo Oliveira</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/EV3MEG"><img src="imagenes/EV3MEG.jpg" width="260" alt="EV3MEG"></a><br><a href="More%20Robots/EV3MEG"><b>EV3MEG</b></a><br><sub>A helper robot that follows lines<br>by Martyn Boogaarts</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/KRAZ3"><img src="imagenes/KRAZ3.jpg" width="260" alt="KRAZ3"></a><br><a href="More%20Robots/KRAZ3"><b>KRAZ3</b></a><br><sub>A crazy companion that reacts to colors<br>by Marc-André Bazergui</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/MR-B3AM"><img src="imagenes/MR-B3AM.jpg" width="260" alt="MR-B3AM"></a><br><a href="More%20Robots/MR-B3AM"><b>MR-B3AM</b></a><br><sub>Measures Technic beams and tells their color<br>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-ev3meg"><img src="imagenes/EV3MEG.jpg" width="260" alt="EV3MEG"></a><br><a href="#bot-ev3meg"><b>EV3MEG</b></a><br><sub>A helper robot that follows lines<br>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-kraz3"><img src="imagenes/KRAZ3.jpg" width="260" alt="KRAZ3"></a><br><a href="#bot-kraz3"><b>KRAZ3</b></a><br><sub>A crazy companion that reacts to colors<br>by Marc-André Bazergui</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-mr-b3am"><img src="imagenes/MR-B3AM.jpg" width="260" alt="MR-B3AM"></a><br><a href="#bot-mr-b3am"><b>MR-B3AM</b></a><br><sub>Measures Technic beams and tells their color<br>by Kenneth R. Madsen</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/RAC3%20TRUCK"><img src="imagenes/RAC3%20TRUCK.jpg" width="260" alt="RAC3 TRUCK"></a><br><a href="More%20Robots/RAC3%20TRUCK"><b>RAC3 TRUCK</b></a><br><sub>A racing truck to drive or let loose<br>by Laurens Valk</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/ROBODOZ3R"><img src="imagenes/ROBODOZ3R.jpg" width="260" alt="ROBODOZ3R"></a><br><a href="More%20Robots/ROBODOZ3R"><b>ROBODOZ3R</b></a><br><sub>A bulldozer that pushes things around<br>by Mark Crosbie</sub></td>
-<td align="center" valign="top" width="33%"><a href="More%20Robots/WACK3M"><img src="imagenes/WACK3M.jpg" width="260" alt="WACK3M"></a><br><a href="More%20Robots/WACK3M"><b>WACK3M</b></a><br><sub>A reaction game with a hammer<br>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-rac3-truck"><img src="imagenes/RAC3%20TRUCK.jpg" width="260" alt="RAC3 TRUCK"></a><br><a href="#bot-rac3-truck"><b>RAC3 TRUCK</b></a><br><sub>A racing truck to drive or let loose<br>by Laurens Valk</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-robodoz3r"><img src="imagenes/ROBODOZ3R.jpg" width="260" alt="ROBODOZ3R"></a><br><a href="#bot-robodoz3r"><b>ROBODOZ3R</b></a><br><sub>A bulldozer that pushes things around<br>by Mark Crosbie</sub></td>
+<td align="center" valign="top" width="33%"><a href="#bot-wack3m"><img src="imagenes/WACK3M.jpg" width="260" alt="WACK3M"></a><br><a href="#bot-wack3m"><b>WACK3M</b></a><br><sub>A reaction game with a hammer<br>by Martyn Boogaarts</sub></td>
 </tr>
 </table>
 
-<details>
+<details open>
 <summary><b>Direct links to the files</b></summary>
 
 | Robot | Build | Program | Guide | Videos |
 |---|:-:|:-:|:-:|:-:|
-| [BANNER PRINT3R](More%20Robots/BANNER%20PRINT3R) | [📘](More%20Robots/BANNER%20PRINT3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BANNER%20PRINT3R/BANNER%20PRINT3R.ev3) | [📝](More%20Robots/BANNER%20PRINT3R/Guia.pdf) | — |
-| [BOBB3E](More%20Robots/BOBB3E) | [📘](More%20Robots/BOBB3E/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BOBB3E/BOBB3E.ev3) | [📝](More%20Robots/BOBB3E/Guia.pdf) | — |
-| [DINOR3X](More%20Robots/DINOR3X) | [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](More%20Robots/DINOR3X/DINOR3X.ev3) | [📝](More%20Robots/DINOR3X/Guia.pdf) | [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2001.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2002.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2003.mp4) |
-| [EL3CTRIC GUITAR](More%20Robots/EL3CTRIC%20GUITAR) | [📘](More%20Robots/EL3CTRIC%20GUITAR/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EL3CTRIC%20GUITAR/EL3CTRIC%20GUITAR.ev3) | [📝](More%20Robots/EL3CTRIC%20GUITAR/Guia.pdf) | — |
-| [EV3D4](More%20Robots/EV3D4) | [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20EV3D4.pdf) | [🧩](More%20Robots/EV3D4/EV3D4.ev3) | [📝](More%20Robots/EV3D4/Guia.pdf) | — |
-| [EV3GAME](More%20Robots/EV3GAME) | [📘](More%20Robots/EV3GAME/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3GAME/EV3GAME.ev3) | [📝](More%20Robots/EV3GAME/Guia.pdf) | [🎬](More%20Robots/EV3GAME/Video%20-%20Building_stop_motion_Martyn.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Demo_video_lessShuffling.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Gripper_mission_02.mp4) |
-| [EV3MEG](More%20Robots/EV3MEG) | [📘](More%20Robots/EV3MEG/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3MEG/EV3MEG.ev3) | [📝](More%20Robots/EV3MEG/Guia.pdf) | [🎬](More%20Robots/EV3MEG/Presentacion.wmv) [🎬](More%20Robots/EV3MEG/Video%20-%20EV3MEG-small.wmv) |
-| [KRAZ3](More%20Robots/KRAZ3) | [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20KRAZ3.pdf) | [🧩](More%20Robots/KRAZ3/KRAZ3.ev3) | [📝](More%20Robots/KRAZ3/Guia.pdf) | [🎬](More%20Robots/KRAZ3/Presentacion.mp4) |
-| [MR-B3AM](More%20Robots/MR-B3AM) | [📘](More%20Robots/MR-B3AM/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/MR-B3AM/MR-B3AM.ev3) | [📝](More%20Robots/MR-B3AM/Guia.pdf) | — |
-| [RAC3 TRUCK](More%20Robots/RAC3%20TRUCK) | [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%201.pdf) [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%202.pdf) | [🧩](More%20Robots/RAC3%20TRUCK/RAC3%20TRUCK.ev3) | [📝](More%20Robots/RAC3%20TRUCK/Guia.pdf) | — |
-| [ROBODOZ3R](More%20Robots/ROBODOZ3R) | [📘](More%20Robots/ROBODOZ3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/ROBODOZ3R/ROBODOZ3R.ev3) | [📝](More%20Robots/ROBODOZ3R/Guia.pdf) | — |
-| [WACK3M](More%20Robots/WACK3M) | [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%201%20Unidad%20izquierda.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%202%20Martillo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%203%20Todas%20las%20unidades.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%204%20Sensor%20infrarrojo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%205%20Boton%20de%20inicio.pdf) | [🧩](More%20Robots/WACK3M/WACK3M.ev3) | [📝](More%20Robots/WACK3M/Guia.pdf) | [🎬](More%20Robots/WACK3M/Presentacion.wmv) [🎬](More%20Robots/WACK3M/Video%20-%20WACK3M-001.wmv) |
+| <a name="bot-banner-print3r"></a>[BANNER PRINT3R](More%20Robots/BANNER%20PRINT3R) | [📘](More%20Robots/BANNER%20PRINT3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BANNER%20PRINT3R/BANNER%20PRINT3R.ev3) | [📝](More%20Robots/BANNER%20PRINT3R/Guia.pdf) | — |
+| <a name="bot-bobb3e"></a>[BOBB3E](More%20Robots/BOBB3E) | [📘](More%20Robots/BOBB3E/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BOBB3E/BOBB3E.ev3) | [📝](More%20Robots/BOBB3E/Guia.pdf) | — |
+| <a name="bot-dinor3x"></a>[DINOR3X](More%20Robots/DINOR3X) | [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](More%20Robots/DINOR3X/DINOR3X.ev3) | [📝](More%20Robots/DINOR3X/Guia.pdf) | [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2001.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2002.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2003.mp4) |
+| <a name="bot-el3ctric-guitar"></a>[EL3CTRIC GUITAR](More%20Robots/EL3CTRIC%20GUITAR) | [📘](More%20Robots/EL3CTRIC%20GUITAR/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EL3CTRIC%20GUITAR/EL3CTRIC%20GUITAR.ev3) | [📝](More%20Robots/EL3CTRIC%20GUITAR/Guia.pdf) | — |
+| <a name="bot-ev3d4"></a>[EV3D4](More%20Robots/EV3D4) | [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20EV3D4.pdf) | [🧩](More%20Robots/EV3D4/EV3D4.ev3) | [📝](More%20Robots/EV3D4/Guia.pdf) | — |
+| <a name="bot-ev3game"></a>[EV3GAME](More%20Robots/EV3GAME) | [📘](More%20Robots/EV3GAME/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3GAME/EV3GAME.ev3) | [📝](More%20Robots/EV3GAME/Guia.pdf) | [🎬](More%20Robots/EV3GAME/Video%20-%20Building_stop_motion_Martyn.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Demo_video_lessShuffling.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Gripper_mission_02.mp4) |
+| <a name="bot-ev3meg"></a>[EV3MEG](More%20Robots/EV3MEG) | [📘](More%20Robots/EV3MEG/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3MEG/EV3MEG.ev3) | [📝](More%20Robots/EV3MEG/Guia.pdf) | [🎬](More%20Robots/EV3MEG/Presentacion.wmv) [🎬](More%20Robots/EV3MEG/Video%20-%20EV3MEG-small.wmv) |
+| <a name="bot-kraz3"></a>[KRAZ3](More%20Robots/KRAZ3) | [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20KRAZ3.pdf) | [🧩](More%20Robots/KRAZ3/KRAZ3.ev3) | [📝](More%20Robots/KRAZ3/Guia.pdf) | [🎬](More%20Robots/KRAZ3/Presentacion.mp4) |
+| <a name="bot-mr-b3am"></a>[MR-B3AM](More%20Robots/MR-B3AM) | [📘](More%20Robots/MR-B3AM/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/MR-B3AM/MR-B3AM.ev3) | [📝](More%20Robots/MR-B3AM/Guia.pdf) | — |
+| <a name="bot-rac3-truck"></a>[RAC3 TRUCK](More%20Robots/RAC3%20TRUCK) | [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%201.pdf) [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%202.pdf) | [🧩](More%20Robots/RAC3%20TRUCK/RAC3%20TRUCK.ev3) | [📝](More%20Robots/RAC3%20TRUCK/Guia.pdf) | — |
+| <a name="bot-robodoz3r"></a>[ROBODOZ3R](More%20Robots/ROBODOZ3R) | [📘](More%20Robots/ROBODOZ3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/ROBODOZ3R/ROBODOZ3R.ev3) | [📝](More%20Robots/ROBODOZ3R/Guia.pdf) | — |
+| <a name="bot-wack3m"></a>[WACK3M](More%20Robots/WACK3M) | [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%201%20Unidad%20izquierda.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%202%20Martillo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%203%20Todas%20las%20unidades.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%204%20Sensor%20infrarrojo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%205%20Boton%20de%20inicio.pdf) | [🧩](More%20Robots/WACK3M/WACK3M.ev3) | [📝](More%20Robots/WACK3M/Guia.pdf) | [🎬](More%20Robots/WACK3M/Presentacion.wmv) [🎬](More%20Robots/WACK3M/Video%20-%20WACK3M-001.wmv) |
 
 </details>
 
@@ -157,15 +167,15 @@ These two models combine the EV3 set with a LEGO Technic set.
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="Robot%20Remix/CUCKOO%20CLOCK"><img src="Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.png" width="320" alt="CUCKOO CLOCK"></a><br><a href="Robot%20Remix/CUCKOO%20CLOCK"><b>CUCKOO CLOCK</b></a><br><sub>A working clock with a cuckoo and an alarm<br>+ LEGO Technic 42052</sub></td>
-<td align="center" valign="top" width="50%"><a href="Robot%20Remix/DOODLEBOT"><img src="Robot%20Remix/DOODLEBOT/DOODLEBOT.png" width="320" alt="DOODLEBOT"></a><br><a href="Robot%20Remix/DOODLEBOT"><b>DOODLEBOT</b></a><br><sub>Draws doodles and makes faces<br>+ LEGO Technic 42069</sub></td>
+<td align="center" valign="top" width="50%"><a href="#bot-cuckoo-clock"><img src="Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.png" width="320" alt="CUCKOO CLOCK"></a><br><a href="#bot-cuckoo-clock"><b>CUCKOO CLOCK</b></a><br><sub>A working clock with a cuckoo and an alarm<br>+ LEGO Technic 42052</sub></td>
+<td align="center" valign="top" width="50%"><a href="#bot-doodlebot"><img src="Robot%20Remix/DOODLEBOT/DOODLEBOT.png" width="320" alt="DOODLEBOT"></a><br><a href="#bot-doodlebot"><b>DOODLEBOT</b></a><br><sub>Draws doodles and makes faces<br>+ LEGO Technic 42069</sub></td>
 </tr>
 </table>
 
 | Robot | Build | Program | Guide | Videos |
 |---|:-:|:-:|:-:|:-:|
-| [CUCKOO CLOCK](Robot%20Remix/CUCKOO%20CLOCK) | [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%202.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%203.pdf) | [🧩](Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.ev3) | [📝](Robot%20Remix/CUCKOO%20CLOCK/Guia.pdf) | [🎬](Robot%20Remix/CUCKOO%20CLOCK/Presentacion.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%203.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%204.mp4) |
-| [DOODLEBOT](Robot%20Remix/DOODLEBOT) | [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](Robot%20Remix/DOODLEBOT/DOODLEBOT.ev3) | [📝](Robot%20Remix/DOODLEBOT/Guia.pdf) | [🎬](Robot%20Remix/DOODLEBOT/Presentacion.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%203.mp4) |
+| <a name="bot-cuckoo-clock"></a>[CUCKOO CLOCK](Robot%20Remix/CUCKOO%20CLOCK) | [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%202.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%203.pdf) | [🧩](Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.ev3) | [📝](Robot%20Remix/CUCKOO%20CLOCK/Guia.pdf) | [🎬](Robot%20Remix/CUCKOO%20CLOCK/Presentacion.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%203.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%204.mp4) |
+| <a name="bot-doodlebot"></a>[DOODLEBOT](Robot%20Remix/DOODLEBOT) | [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](Robot%20Remix/DOODLEBOT/DOODLEBOT.ev3) | [📝](Robot%20Remix/DOODLEBOT/Guia.pdf) | [🎬](Robot%20Remix/DOODLEBOT/Presentacion.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%203.mp4) |
 
 ## 🚀 How to use
 

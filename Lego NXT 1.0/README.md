@@ -7,11 +7,13 @@ The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1)
 **4 robots · 18 stages · 296 building steps**
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="TriBot"><img src="TriBot/TriBot.png" width="200" alt="TriBot"></a><br><a href="TriBot"><b>TriBot</b></a></td>
-<td align="center" valign="top" width="25%"><a href="RoboArm%20T-56"><img src="RoboArm%20T-56/RoboArm%20T-56.png" width="200" alt="RoboArm T-56"></a><br><a href="RoboArm%20T-56"><b>RoboArm T-56</b></a></td>
-<td align="center" valign="top" width="25%"><a href="Spike"><img src="Spike/Spike.png" width="200" alt="Spike"></a><br><a href="Spike"><b>Spike</b></a></td>
-<td align="center" valign="top" width="25%"><a href="Alpha%20Rex"><img src="Alpha%20Rex/Alpha%20Rex.png" width="200" alt="Alpha Rex"></a><br><a href="Alpha%20Rex"><b>Alpha Rex</b></a></td>
+<td align="center" valign="top" width="25%"><a href="#bot-tribot"><img src="TriBot/TriBot.png" width="200" alt="TriBot"></a><br><a href="#bot-tribot"><b>TriBot</b></a></td>
+<td align="center" valign="top" width="25%"><a href="#bot-roboarm-t-56"><img src="RoboArm%20T-56/RoboArm%20T-56.png" width="200" alt="RoboArm T-56"></a><br><a href="#bot-roboarm-t-56"><b>RoboArm T-56</b></a></td>
+<td align="center" valign="top" width="25%"><a href="#bot-spike"><img src="Spike/Spike.png" width="200" alt="Spike"></a><br><a href="#bot-spike"><b>Spike</b></a></td>
+<td align="center" valign="top" width="25%"><a href="#bot-alpha-rex"><img src="Alpha%20Rex/Alpha%20Rex.png" width="200" alt="Alpha Rex"></a><br><a href="#bot-alpha-rex"><b>Alpha Rex</b></a></td>
 </tr></table>
+
+<a name="bot-tribot"></a>
 
 ### TriBot
 
@@ -26,6 +28,8 @@ The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1)
 | 5 | [Light Sensor](TriBot/05%20-%20Light%20Sensor) | [📘](TriBot/05%20-%20Light%20Sensor/Instrucciones%20de%20armado.pdf) | [📝](TriBot/05%20-%20Light%20Sensor/Guia%20de%20programacion.pdf) | [✅](TriBot/05%20-%20Light%20Sensor/Guia%20de%20prueba.pdf) |
 | 6 | [Locate Object](TriBot/06%20-%20Locate%20Object) | [📘](TriBot/06%20-%20Locate%20Object/Instrucciones%20de%20armado.pdf) | [📝](TriBot/06%20-%20Locate%20Object/Guia%20de%20programacion.pdf) | [✅](TriBot/06%20-%20Locate%20Object/Guia%20de%20prueba.pdf) |
 
+<a name="bot-roboarm-t-56"></a>
+
 ### RoboArm T-56
 
 **[📘 All the building instructions in one PDF](RoboArm%20T-56/RoboArm%20T-56%20-%20Instrucciones%20completas.pdf)** (79 steps)
@@ -35,6 +39,8 @@ The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1)
 | 1 | [Basic arm](RoboArm%20T-56/01%20-%20Basic%20arm) | [📘](RoboArm%20T-56/01%20-%20Basic%20arm/Instrucciones%20de%20armado.pdf) | [📝](RoboArm%20T-56/01%20-%20Basic%20arm/Guia%20de%20programacion.pdf) | [✅](RoboArm%20T-56/01%20-%20Basic%20arm/Guia%20de%20prueba.pdf) |
 | 2 | [Hand](RoboArm%20T-56/02%20-%20Hand) | [📘](RoboArm%20T-56/02%20-%20Hand/Instrucciones%20de%20armado.pdf) | [📝](RoboArm%20T-56/02%20-%20Hand/Guia%20de%20programacion.pdf) | [✅](RoboArm%20T-56/02%20-%20Hand/Guia%20de%20prueba.pdf) |
 | 3 | [Recognize colors](RoboArm%20T-56/03%20-%20Recognize%20colors) | [📘](RoboArm%20T-56/03%20-%20Recognize%20colors/Instrucciones%20de%20armado.pdf) | [📝](RoboArm%20T-56/03%20-%20Recognize%20colors/Guia%20de%20programacion.pdf) | [✅](RoboArm%20T-56/03%20-%20Recognize%20colors/Guia%20de%20prueba.pdf) |
+
+<a name="bot-spike"></a>
 
 ### Spike
 
@@ -46,6 +52,8 @@ The four robots of the **LEGO® MINDSTORMS® NXT 1.0 (8527)** set (software 1.1)
 | 2 | [Tail](Spike/02%20-%20Tail) | [📘](Spike/02%20-%20Tail/Instrucciones%20de%20armado.pdf) | [📝](Spike/02%20-%20Tail/Guia%20de%20programacion.pdf) | [✅](Spike/02%20-%20Tail/Guia%20de%20prueba.pdf) |
 | 3 | [Sound Sensor](Spike/03%20-%20Sound%20Sensor) | [📘](Spike/03%20-%20Sound%20Sensor/Instrucciones%20de%20armado.pdf) | [📝](Spike/03%20-%20Sound%20Sensor/Guia%20de%20programacion.pdf) | [✅](Spike/03%20-%20Sound%20Sensor/Guia%20de%20prueba.pdf) |
 | 4 | [Reactions](Spike/04%20-%20Reactions) | [📘](Spike/04%20-%20Reactions/Instrucciones%20de%20armado.pdf) | [📝](Spike/04%20-%20Reactions/Guia%20de%20programacion.pdf) | [✅](Spike/04%20-%20Reactions/Guia%20de%20prueba.pdf) |
+
+<a name="bot-alpha-rex"></a>
 
 ### Alpha Rex
 

@@ -21,18 +21,18 @@ The four core set models of the **LEGO® MINDSTORMS® Education EV3 (45544)** se
 ## 🦾 Robots
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Core%20Set%20Models/Gyro%20Boy"><img src="Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.png" width="200" alt="Gyro Boy"></a><br><a href="Core%20Set%20Models/Gyro%20Boy"><b>Gyro Boy</b></a><br><sub>Balances on two wheels and reacts to colors and objects</sub></td>
-<td align="center" valign="top" width="25%"><a href="Core%20Set%20Models/Color%20Sorter"><img src="Core%20Set%20Models/Color%20Sorter/Color%20Sorter.png" width="200" alt="Color Sorter"></a><br><a href="Core%20Set%20Models/Color%20Sorter"><b>Color Sorter</b></a><br><sub>Scans colored objects and puts each one in its place</sub></td>
-<td align="center" valign="top" width="25%"><a href="Core%20Set%20Models/Puppy"><img src="Core%20Set%20Models/Puppy/Puppy.png" width="200" alt="Puppy"></a><br><a href="Core%20Set%20Models/Puppy"><b>Puppy</b></a><br><sub>A pet you can feed and play with</sub></td>
-<td align="center" valign="top" width="25%"><a href="Core%20Set%20Models/Robot%20Arm%20H25"><img src="Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" width="200" alt="Robot Arm H25"></a><br><a href="Core%20Set%20Models/Robot%20Arm%20H25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-gyro-boy"><img src="Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.png" width="200" alt="Gyro Boy"></a><br><a href="#bot-gyro-boy"><b>Gyro Boy</b></a><br><sub>Balances on two wheels and reacts to colors and objects</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-color-sorter"><img src="Core%20Set%20Models/Color%20Sorter/Color%20Sorter.png" width="200" alt="Color Sorter"></a><br><a href="#bot-color-sorter"><b>Color Sorter</b></a><br><sub>Scans colored objects and puts each one in its place</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-puppy"><img src="Core%20Set%20Models/Puppy/Puppy.png" width="200" alt="Puppy"></a><br><a href="#bot-puppy"><b>Puppy</b></a><br><sub>A pet you can feed and play with</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-robot-arm-h25"><img src="Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" width="200" alt="Robot Arm H25"></a><br><a href="#bot-robot-arm-h25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
 </tr></table>
 
 | Robot | Build | Program | Video |
 |---|:-:|:-:|:-:|
-| [Gyro Boy](Core%20Set%20Models/Gyro%20Boy) | [📘](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.lmsp) | [🎬](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy%20-%20Demostracion.webm) |
-| [Color Sorter](Core%20Set%20Models/Color%20Sorter) | [📘](Core%20Set%20Models/Color%20Sorter/Color%20Sorter%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Color%20Sorter/Color%20Sorter.lmsp) | [🎬](Core%20Set%20Models/Color%20Sorter/Color%20Sorter%20-%20Demostracion.webm) |
-| [Puppy](Core%20Set%20Models/Puppy) | [📘](Core%20Set%20Models/Puppy/Puppy%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Puppy/Puppy.lmsp) | [🎬](Core%20Set%20Models/Puppy/Puppy%20-%20Demostracion.webm) |
-| [Robot Arm H25](Core%20Set%20Models/Robot%20Arm%20H25) | [📘](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.lmsp) | [🎬](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25%20-%20Demostracion.webm) |
+| <a name="bot-gyro-boy"></a>[Gyro Boy](Core%20Set%20Models/Gyro%20Boy) | [📘](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.lmsp) | [🎬](Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy%20-%20Demostracion.webm) |
+| <a name="bot-color-sorter"></a>[Color Sorter](Core%20Set%20Models/Color%20Sorter) | [📘](Core%20Set%20Models/Color%20Sorter/Color%20Sorter%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Color%20Sorter/Color%20Sorter.lmsp) | [🎬](Core%20Set%20Models/Color%20Sorter/Color%20Sorter%20-%20Demostracion.webm) |
+| <a name="bot-puppy"></a>[Puppy](Core%20Set%20Models/Puppy) | [📘](Core%20Set%20Models/Puppy/Puppy%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Puppy/Puppy.lmsp) | [🎬](Core%20Set%20Models/Puppy/Puppy%20-%20Demostracion.webm) |
+| <a name="bot-robot-arm-h25"></a>[Robot Arm H25](Core%20Set%20Models/Robot%20Arm%20H25) | [📘](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25%20-%20Instrucciones%20de%20armado.webm) | [🧩](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.lmsp) | [🎬](Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25%20-%20Demostracion.webm) |
 
 ## 🎓 First lessons
 

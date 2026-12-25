@@ -25,19 +25,21 @@ The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the com
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="Robots%20del%20set/Charlie"><img src="imagenes/CA001D.jpg" width="240" alt="Charlie"></a><br><a href="Robots%20del%20set/Charlie"><b>Charlie</b></a><br><sub>The humanoid robot that dances, waves and plays the drums</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/Tricky"><img src="imagenes/TA001.jpg" width="240" alt="Tricky"></a><br><a href="Robots%20del%20set/Tricky"><b>Tricky</b></a><br><sub>The athlete: basketball, soccer and bowling</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/Gelo"><img src="imagenes/GA001B.jpg" width="240" alt="Gelo"></a><br><a href="Robots%20del%20set/Gelo"><b>Gelo</b></a><br><sub>The four-legged robot that walks and avoids obstacles</sub></td>
+<td align="center" width="33%"><a href="#bot-charlie"><img src="imagenes/CA001D.jpg" width="240" alt="Charlie"></a><br><a href="#bot-charlie"><b>Charlie</b></a><br><sub>The humanoid robot that dances, waves and plays the drums</sub></td>
+<td align="center" width="33%"><a href="#bot-tricky"><img src="imagenes/TA001.jpg" width="240" alt="Tricky"></a><br><a href="#bot-tricky"><b>Tricky</b></a><br><sub>The athlete: basketball, soccer and bowling</sub></td>
+<td align="center" width="33%"><a href="#bot-gelo"><img src="imagenes/GA001B.jpg" width="240" alt="Gelo"></a><br><a href="#bot-gelo"><b>Gelo</b></a><br><sub>The four-legged robot that walks and avoids obstacles</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="Robots%20del%20set/Blast"><img src="imagenes/Blast.jpg" width="240" alt="Blast"></a><br><a href="Robots%20del%20set/Blast"><b>Blast</b></a><br><sub>The action robot that shoots, punches and stands guard</sub></td>
-<td align="center" width="33%"><a href="Robots%20del%20set/M.V.P"><img src="imagenes/MA001A.jpg" width="240" alt="M.V.P."></a><br><a href="Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>The modular vehicle: buggy, crane, turret and more</sub></td>
+<td align="center" width="33%"><a href="#bot-blast"><img src="imagenes/Blast.jpg" width="240" alt="Blast"></a><br><a href="#bot-blast"><b>Blast</b></a><br><sub>The action robot that shoots, punches and stands guard</sub></td>
+<td align="center" width="33%"><a href="#bot-m-v-p"><img src="imagenes/MA001A.jpg" width="240" alt="M.V.P."></a><br><a href="#bot-m-v-p"><b>M.V.P.</b></a><br><sub>The modular vehicle: buggy, crane, turret and more</sub></td>
 </tr>
 </table>
 
 Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks project · 🐍 Python project · 🧱 Pybricks version (🐍 = from the Python project)
 
-<details>
+<a name="bot-charlie"></a>
+
+<details open>
 <summary><b>Charlie</b> · 14 activities</summary>
 
 | # | Activity | Building | Blocks | Python | Pybricks |
@@ -58,7 +60,9 @@ Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks proj
 | 14 | [Multiplayer mini-golf](Robots%20del%20set/Charlie/14%20-%20Multiplayer%20mini-golf) | [🎬](Robots%20del%20set/Charlie/14%20-%20Multiplayer%20mini-golf/Multiplayer%20mini-golf%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Charlie/14%20-%20Multiplayer%20mini-golf/Multiplayer%20mini-golf.lms) | — | [🧱](Robots%20del%20set/Charlie/14%20-%20Multiplayer%20mini-golf/Multiplayer%20mini-golf%20-%20Pybricks.py) |
 
 </details>
-<details>
+<a name="bot-tricky"></a>
+
+<details open>
 <summary><b>Tricky</b> · 10 activities</summary>
 
 | # | Activity | Building | Blocks | Python | Pybricks |
@@ -75,7 +79,9 @@ Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks proj
 | 10 | [Spin bowling](Robots%20del%20set/Tricky/10%20-%20Spin%20bowling) | [🎬](Robots%20del%20set/Tricky/10%20-%20Spin%20bowling/Spin%20bowling%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Tricky/10%20-%20Spin%20bowling/Spin%20bowling.lms) | — | [🧱](Robots%20del%20set/Tricky/10%20-%20Spin%20bowling/Spin%20bowling%20-%20Pybricks.py) |
 
 </details>
-<details>
+<a name="bot-gelo"></a>
+
+<details open>
 <summary><b>Gelo</b> · 7 activities</summary>
 
 | # | Activity | Building | Blocks | Python | Pybricks |
@@ -89,7 +95,9 @@ Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks proj
 | 7 | [Remote Control](Robots%20del%20set/Gelo/07%20-%20Remote%20Control) | [🎬](Robots%20del%20set/Gelo/07%20-%20Remote%20Control/Remote%20Control%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Gelo/07%20-%20Remote%20Control/Remote%20Control.lms) | — | [🧱](Robots%20del%20set/Gelo/07%20-%20Remote%20Control/Remote%20Control%20-%20Pybricks.py) |
 
 </details>
-<details>
+<a name="bot-blast"></a>
+
+<details open>
 <summary><b>Blast</b> · 11 activities</summary>
 
 | # | Activity | Building | Blocks | Python | Pybricks |
@@ -107,7 +115,9 @@ Open a robot to see its activities. 🎬 building video · 🧩 Word Blocks proj
 | 11 | [Winner!](Robots%20del%20set/Blast/11%20-%20Winner%21) | [🎬](Robots%20del%20set/Blast/11%20-%20Winner%21/Winner%21%20-%20Instrucciones%20de%20armado.webm) | [🧩](Robots%20del%20set/Blast/11%20-%20Winner%21/Winner%21.lms) | — | [🧱](Robots%20del%20set/Blast/11%20-%20Winner%21/Winner%21%20-%20Pybricks.py) |
 
 </details>
-<details>
+<a name="bot-m-v-p"></a>
+
+<details open>
 <summary><b>M.V.P.</b> · 8 activities</summary>
 
 | # | Activity | Building | Blocks | Python | Pybricks |

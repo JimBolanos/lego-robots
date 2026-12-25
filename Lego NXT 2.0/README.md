@@ -21,15 +21,17 @@ The four official robots of the **LEGO® MINDSTORMS® NXT 2.0 (8547)** set, take
 ## 🦾 Robots
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Shooterbot"><img src="Shooterbot/Shooterbot.png" width="200" alt="Shooterbot"></a><br><a href="Shooterbot"><b>Shooterbot</b></a><br><sub>The tracked vehicle that guards your room and shoots balls</sub></td>
-<td align="center" valign="top" width="25%"><a href="Color%20Sorter"><img src="Color%20Sorter/Color%20Sorter.png" width="200" alt="Color Sorter"></a><br><a href="Color%20Sorter"><b>Color Sorter</b></a><br><sub>The machine that sorts balls by color and launches them</sub></td>
-<td align="center" valign="top" width="25%"><a href="Robogator"><img src="Robogator/Robogator.png" width="200" alt="Robogator"></a><br><a href="Robogator"><b>Robogator</b></a><br><sub>The alligator that walks and bites when you get close</sub></td>
-<td align="center" valign="top" width="25%"><a href="Alpha%20Rex"><img src="Alpha%20Rex/Alpha%20Rex.png" width="200" alt="Alpha Rex"></a><br><a href="Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>The humanoid that walks, sees and recognizes colors</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-shooterbot"><img src="Shooterbot/Shooterbot.png" width="200" alt="Shooterbot"></a><br><a href="#bot-shooterbot"><b>Shooterbot</b></a><br><sub>The tracked vehicle that guards your room and shoots balls</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-color-sorter"><img src="Color%20Sorter/Color%20Sorter.png" width="200" alt="Color Sorter"></a><br><a href="#bot-color-sorter"><b>Color Sorter</b></a><br><sub>The machine that sorts balls by color and launches them</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-robogator"><img src="Robogator/Robogator.png" width="200" alt="Robogator"></a><br><a href="#bot-robogator"><b>Robogator</b></a><br><sub>The alligator that walks and bites when you get close</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-alpha-rex"><img src="Alpha%20Rex/Alpha%20Rex.png" width="200" alt="Alpha Rex"></a><br><a href="#bot-alpha-rex"><b>Alpha Rex</b></a><br><sub>The humanoid that walks, sees and recognizes colors</sub></td>
 </tr></table>
 
 Each robot is built in four stages, and each stage has its own program. Build them in order.
 
 📘 building instructions · 🧩 NXT-G program · 📝 programming guide, block by block · ✅ test guide
+
+<a name="bot-shooterbot"></a>
 
 ### Shooterbot
 
@@ -42,6 +44,8 @@ Each robot is built in four stages, and each stage has its own program. Build th
 | 3 | [Shooter](Shooterbot/03%20-%20Shooter) | [📘](Shooterbot/03%20-%20Shooter/Instrucciones%20de%20armado.pdf) | [🧩](Shooterbot/03%20-%20Shooter/Shooterbot%203.rbt) | [📝](Shooterbot/03%20-%20Shooter/Guia%20de%20programacion.pdf) | [✅](Shooterbot/03%20-%20Shooter/Guia%20de%20prueba.pdf) |
 | 4 | [Locate Objects](Shooterbot/04%20-%20Locate%20Objects) | [📘](Shooterbot/04%20-%20Locate%20Objects/Instrucciones%20de%20armado.pdf) | [🧩](Shooterbot/04%20-%20Locate%20Objects/Shooterbot%204.rbt) | [📝](Shooterbot/04%20-%20Locate%20Objects/Guia%20de%20programacion.pdf) | [✅](Shooterbot/04%20-%20Locate%20Objects/Guia%20de%20prueba.pdf) |
 
+<a name="bot-color-sorter"></a>
+
 ### Color Sorter
 
 **[📘 All the building instructions in one PDF](Color%20Sorter/Color%20Sorter%20-%20Instrucciones%20completas.pdf)** (148 steps)
@@ -53,6 +57,8 @@ Each robot is built in four stages, and each stage has its own program. Build th
 | 3 | [Sorting Tray](Color%20Sorter/03%20-%20Sorting%20Tray) | [📘](Color%20Sorter/03%20-%20Sorting%20Tray/Instrucciones%20de%20armado.pdf) | [🧩](Color%20Sorter/03%20-%20Sorting%20Tray/Color%20Sorter%203.rbt) | [📝](Color%20Sorter/03%20-%20Sorting%20Tray/Guia%20de%20programacion.pdf) | [✅](Color%20Sorter/03%20-%20Sorting%20Tray/Guia%20de%20prueba.pdf) |
 | 4 | [Color Catapult](Color%20Sorter/04%20-%20Color%20Catapult) | [📘](Color%20Sorter/04%20-%20Color%20Catapult/Instrucciones%20de%20armado.pdf) | [🧩](Color%20Sorter/04%20-%20Color%20Catapult/Color%20Sorter%204.rbt) | [📝](Color%20Sorter/04%20-%20Color%20Catapult/Guia%20de%20programacion.pdf) | [✅](Color%20Sorter/04%20-%20Color%20Catapult/Guia%20de%20prueba.pdf) |
 
+<a name="bot-robogator"></a>
+
 ### Robogator
 
 **[📘 All the building instructions in one PDF](Robogator/Robogator%20-%20Instrucciones%20completas.pdf)** (106 steps)
@@ -63,6 +69,8 @@ Each robot is built in four stages, and each stage has its own program. Build th
 | 2 | [Eyes](Robogator/02%20-%20Eyes) | [📘](Robogator/02%20-%20Eyes/Instrucciones%20de%20armado.pdf) | [🧩](Robogator/02%20-%20Eyes/Robogator%202.rbt) | [📝](Robogator/02%20-%20Eyes/Guia%20de%20programacion.pdf) | [✅](Robogator/02%20-%20Eyes/Guia%20de%20prueba.pdf) |
 | 3 | [Legs](Robogator/03%20-%20Legs) | [📘](Robogator/03%20-%20Legs/Instrucciones%20de%20armado.pdf) | [🧩](Robogator/03%20-%20Legs/Robogator%203.rbt) | [📝](Robogator/03%20-%20Legs/Guia%20de%20programacion.pdf) | [✅](Robogator/03%20-%20Legs/Guia%20de%20prueba.pdf) |
 | 4 | [Tail](Robogator/04%20-%20Tail) | [📘](Robogator/04%20-%20Tail/Instrucciones%20de%20armado.pdf) | [🧩](Robogator/04%20-%20Tail/Robogator%204.rbt) | [📝](Robogator/04%20-%20Tail/Guia%20de%20programacion.pdf) | [✅](Robogator/04%20-%20Tail/Guia%20de%20prueba.pdf) |
+
+<a name="bot-alpha-rex"></a>
 
 ### Alpha Rex
 
