@@ -1,0 +1,28 @@
+{
+ "uid": "bltbff4e968d2bd9d0c",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair, ColorSensor, DistanceSensor\nfrom mindstorms.control import Timer\n\nhub = MSHub()\nmotor_pair = MotorPair('A','B')\ndunker_arm_motor = Motor('C')\ndistance_sensor = DistanceSensor('D')\ncolor_sensor = ColorSensor('E')\ntimer = Timer()\n\n# {Comment 1}\nanimation = {\n    'Basketball': [\n        '18971:89887:89887:89887:18971',\n        '89887:89887:89887:18971:11111',\n        '89887:89887:18971:11111:11111',\n        '89887:18971:11111:11111:11111',\n        '18971:11111:11111:11111:11111',\n        '18971:11111:11111:11111:11111',\n        '89887:18971:11111:11111:11111',\n        '89887:89887:18971:11111:11111',\n        '89887:89887:89887:18971:11111'\n    ],\n    'Celebrate': [\n        '00000:00000:00000:00000:00900',\n        '00000:00000:00000:00900:00800',\n        '00000:00000:00900:00800:00700',\n        '00000:00000:00900:00500:00300',\n        '00000:00000:00900:00100:00100',\n        '00000:00600:06960:00600:00100',\n        '00000:05750:07970:05750:00100',\n        '00000:07970:09990:07970:00100',\n        '70807:08980:89898:08980:70807',\n        '90809:09890:98689:08980:90909',\n        '90809:09690:96569:08680:90909',\n        '70907:09190:91919:09190:70907',\n        '07070:70907:09090:70907:07070',\n        '70907:09090:90909:09090:70907',\n        '60806:08080:80808:08080:60806',\n        '40704:07070:70707:07070:40704',\n        '30603:06060:60606:06060:30603',\n        '50505:05050:50505:05050:50505',\n        '00000:00000:00000:00000:00000'\n    ]\n}\n\nhub.light_matrix.start_animation(animation['Basketball'], 8, True, 'overlay')\nmotor_pair.set_default_speed(50)\ndunker_arm_motor.set_default_speed(25)\ndunker_arm_motor.run_for_seconds(1)\ndistance_sensor.light_up_all(100)\nmotor_pair.start()\ntimer.reset()\n\nwhile True:\n    distance = distance_sensor.get_distance_cm()\n    if distance is None:\n        distance = 200\n    if distance < 8:\n        dunker_arm_motor.run_for_degrees(-110)\n        motor_pair.stop()\n        hub.speaker.play_sound('Hit')\n        break\n    if timer.now() > 4:\n        motor_pair.stop()\n\n# {Comment 2}\nmotor_pair.start(speed=-40)\ntimer.reset()\n\nwhile True:\n    # {Comment 3}\n    if color_sensor.get_color() == 'cyan':\n        hub.status_light.on('cyan')\n        motor_pair.stop()\n        dunker_arm_motor.run_for_seconds(0.4, -75)\n        break\n    if timer.now() > 4:\n        motor_pair.stop()\n\nhub.light_matrix.start_animation(animation['Celebrate'], 8, False, 'overlay', True)\nhub.speaker.start_sound('Slam dunk')\ndunker_arm_motor.run_for_seconds(1)\n",
+ "comments": [
+  {
+   "comment": "These are Tricky’s animations.",
+   "_metadata": {
+    "uid": "cs5acf4934e0f87df4"
+   }
+  },
+  {
+   "comment": "On the way back, Tricky’s speed is reduced to make it more accurate.",
+   "_metadata": {
+    "uid": "csc713450795e8e1c3"
+   }
+  },
+  {
+   "comment": "The Color Sensor detects the Basket and activates the Dunker Arm.",
+   "_metadata": {
+    "uid": "cs4a0e212562c115b0"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "TA002BPStep1"
+}

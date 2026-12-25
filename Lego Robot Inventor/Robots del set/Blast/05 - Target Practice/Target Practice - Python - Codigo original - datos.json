@@ -1,0 +1,40 @@
+{
+ "uid": "blt20b05d01a00f327d",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair\nfrom mindstorms.control import wait_for_seconds, Timer\n\nhub = MSHub()\nmotor_pair = MotorPair('C', 'A')\n\n# {Comment 5}\nblaster_motor = Motor('B')\narms_and_head_motor = Motor('D')\n\n# {Comment 1}\nanimation = {\n    'Scanning': [\n        '00000:00000:56789:00000:00000',\n        '00000:00000:45698:00000:00000',\n        '00000:00000:34987:00000:00000',\n        '00000:00000:29876:00000:00000',\n        '00000:00000:98765:00000:00000',\n        '00000:00000:89654:00000:00000',\n        '00000:00000:78943:00000:00000',\n        '00000:00000:67892:00000:00000'\n    ],\n    'Target Destroyed': [\n        '99999:99999:99999:99999:99999',\n        '77777:77777:77777:77777:77777',\n        '55555:55555:55755:55555:55555',\n        '33333:33333:33833:33333:33333',\n        '00000:00700:07970:00700:00000',\n        '00800:08980:89998:08980:00800',\n        '08980:89998:99999:89998:08980',\n        '89998:99999:99999:99999:89998',\n        '88888:88888:88188:88888:88888',\n        '99999:99099:90909:99099:99999',\n        '99099:90909:09990:90909:99099',\n        '91919:19991:99999:19991:91919',\n        '19991:99999:99999:99999:19991',\n        '18881:88888:88888:88888:18881',\n        '17771:77777:77777:77777:17771',\n        '06660:66666:66666:66666:06660',\n        '05550:55555:55555:55555:05550',\n        '04440:44444:44444:44444:04440',\n        '13331:33333:33333:33333:13331',\n        '00000:00000:00000:00000:00000'\n    ]\n}\n\n# {Comment 2}\ndef calibrate():\n    timer = Timer()\n    timer.reset()\n    arms_and_head_motor.start_at_power(100)\n    wait_for_seconds(0.3)\n    while arms_and_head_motor.get_speed() > 50 and timer.now() < 3:\n        pass\n    arms_and_head_motor.stop()\n    wait_for_seconds(0.2)\n    hub.motion_sensor.reset_yaw_angle()\n    wait_for_seconds(0.1)\n    timer.reset()\n    arms_and_head_motor.start(-50)\n    while hub.motion_sensor.get_yaw_angle() > -42 and timer.now() < 2:\n        pass\n    arms_and_head_motor.stop()\n    wait_for_seconds(0.2)\n    arms_and_head_motor.set_degrees_counted(0)\n\nhub.status_light.on('red')\nhub.light_matrix.set_orientation('left')\nhub.light_matrix.start_animation(animation['Scanning'], 5, True, 'overlay')\n\n# {Comment 3}\ncalibrate()\nmotor_pair.move(5, 'cm', steering=-100)\n\n# {Comment 4}\narms_and_head_motor.run_for_rotations(-1.2)\nhub.speaker.start_sound('Laser')\nblaster_motor.run_for_seconds(0.4)\nhub.speaker.start_sound('Laser')\nblaster_motor.run_for_degrees(-130)\nblaster_motor.run_for_degrees(60)\nhub.light_matrix.start_animation(animation['Target Destroyed'], 4, False, 'overlay', True)\nhub.speaker.play_sound('Damage')\nhub.speaker.play_sound('Target Destroyed')\n",
+ "comments": [
+  {
+   "comment": "These are Blast’s animations.",
+   "_metadata": {
+    "uid": "cs2df6faea10bfce8d"
+   }
+  },
+  {
+   "comment": "This calibrates Blast’s arms and head motor in port D, and runs it to the neutral position.",
+   "_metadata": {
+    "uid": "csfcee2a8c2d5a5445"
+   }
+  },
+  {
+   "comment": "This gets Blast ready to play.",
+   "_metadata": {
+    "uid": "cs20355c1dc8dd4afd"
+   }
+  },
+  {
+   "comment": "Changing the first value here will change the angle of the shots.",
+   "_metadata": {
+    "uid": "cs4b323375a724e21b"
+   }
+  },
+  {
+   "comment": "Motor B controls the shooting mechanism.",
+   "_metadata": {
+    "uid": "cs72fcb5c9e5186e2c"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "BA002PStep1"
+}

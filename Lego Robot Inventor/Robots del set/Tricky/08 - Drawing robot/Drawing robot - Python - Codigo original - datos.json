@@ -1,0 +1,28 @@
+{
+ "uid": "bltafff9c2f2471809d",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair\n\nhub = MSHub()\nmotor_pair = MotorPair('B', 'A')\npen_motor = Motor('C')\n\nmotor_pair.set_default_speed(35)\npen_motor.run_to_position(165, 'shortest path')\n\n# {Comment 1}\nfor _ in range(4):\n    pen_motor.run_for_degrees(90)\n\n    # {Comment 2}\n    motor_pair.move(10, 'cm')\n    pen_motor.run_for_degrees(-90)\n    motor_pair.move(170, 'degrees')\n\n    # {Comment 3}\n    motor_pair.move(184, 'degrees', steering=-100)\n    motor_pair.move(-163, 'degrees')\n",
+ "comments": [
+  {
+   "comment": "This sets the number of lines drawn.",
+   "_metadata": {
+    "uid": "cs6f9fd61ea9b68e05"
+   }
+  },
+  {
+   "comment": "This sets the length of the line.",
+   "_metadata": {
+    "uid": "cs888e7e201e8d2099"
+   }
+  },
+  {
+   "comment": "This controls how much Tricky turns between each line.",
+   "_metadata": {
+    "uid": "cs29bb302af3fd0921"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "TA004PStep1"
+}

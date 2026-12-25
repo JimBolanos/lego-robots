@@ -1,0 +1,29 @@
+{
+ "uid": "blt5bf208fea6e25e1a",
+ "_content_type_uid": "ventura_code_stack",
+ "title": "MA001AStep3",
+ "xml": "<xml xmlns=\"http://www.w3.org/1999/xhtml\" blockversion=\"6\"><variables></variables><block type=\"flipperevents_whenProgramStarts\" id=\"udawUz1jqfW6gOCX2vkS\" x=\"0\" y=\"0\"><next><block type=\"flippermodelspecific_moveBotCalibrate\" id=\"%[kPt]N(+`8a,TF7zfkx\"><comment id=\"Efn*!mtvrg|4(bJQ9{Iw\" pinned=\"true\" h=\"160\" w=\"220\" x=\"600\" y=\"-77\" minimized=\"false\">{Comment 1}</comment><next><block type=\"flippermoremotor_motorGoToRelativePosition\" id=\"bM)(RD,GYg({vt(r,GYK\"><comment id=\"#ta3,T|ftv-SBB[ZF#}V\" pinned=\"true\" h=\"120\" w=\"220\" x=\"600\" y=\"179\" minimized=\"false\">{Comment 2}</comment><value name=\"PORT\"><shadow type=\"flippermoremotor_multiple-port-selector\" id=\"/|~catc:E^l_p^z_J3]=\"><field name=\"field_flippermoremotor_multiple-port-selector\">A</field></shadow></value><value name=\"POSITION\"><shadow type=\"math_number\" id=\"X9W(%~t-A[!#y*J+rz2}\"><field name=\"NUM\">50</field></shadow></value><value name=\"SPEED\"><shadow type=\"math_number\" id=\"1WsAeJ::@etb*o20U~7}\"><field name=\"NUM\">35</field></shadow></value><next><block type=\"flippermotor_motorSetSpeed\" id=\"Bi*v+~FU9ba(.M%8zZAE\"><comment id=\"S4hN]k:t:4k[)S};2rzC\" pinned=\"true\" h=\"120\" w=\"220\" x=\"600\" y=\"319\" minimized=\"false\">{Comment 3}</comment><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"YJYV|c`~%sW.9pR*IKo0\"><field name=\"field_flippermotor_multiple-port-selector\">B</field></shadow></value><value name=\"SPEED\"><shadow type=\"math_number\" id=\"EB-@k6rGHxw18,8FP2T!\"><field name=\"NUM\">80</field></shadow></value><next><block type=\"flippermotor_motorTurnForDirection\" id=\"WdKR9oZ9@?JT7WN)|0q,\"><field name=\"UNIT\">rotations</field><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"(V.Suk#JM.gkVRyJtB#b\"><field name=\"field_flippermotor_multiple-port-selector\">B</field></shadow></value><value name=\"DIRECTION\"><shadow type=\"flippermotor_custom-icon-direction\" id=\"U:wut_fh8cNN}:f!)^t6\"><field name=\"field_flippermotor_custom-icon-direction\">counterclockwise</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"@BXIw},y=QawFht?^hdK\"><field name=\"NUM\">16</field></shadow></value></block></next></block></next></block></next></block></next></block></xml>",
+ "ghosted": false,
+ "comments": [
+  {
+   "comment": "This block gets MVP ready to play.",
+   "_metadata": {
+    "uid": "cs04e740837d8d630e"
+   }
+  },
+  {
+   "comment": "Motor A controls the steering.",
+   "_metadata": {
+    "uid": "cs0f74f700a609d409"
+   }
+  },
+  {
+   "comment": "Motor B controls the speed.",
+   "_metadata": {
+    "uid": "csfb234b69fe68ed7a"
+   }
+  }
+ ],
+ "locale": "en",
+ "project_manifest": "{\"animations\":{\"2a575a14-146d-48ad-86c9-4727ed64b963\":{\"id\":\"2a575a14-146d-48ad-86c9-4727ed64b963\",\"lastSave\":1594645008015,\"params\":{\"animationName\":\"Waiting\",\"fps\":1,\"loop\":true,\"frames\":[{\"pixels\":[0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556,0.5555555555555556]},{\"pixels\":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]}],\"transition\":2}}},\"prepopulatedSounds\":[\"Revving\",\"Cat Meow 1\"]}"
+}

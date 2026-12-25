@@ -1,0 +1,58 @@
+{
+ "uid": "blt1cc05f7a1c3ab973",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair, DistanceSensor\nfrom mindstorms.control import wait_for_seconds, Timer\nfrom math import copysign\nfrom random import randint\n\nhub = MSHub()\nmotor_pair_back_legs = MotorPair('A', 'B')\nmotor_pair_front_legs = MotorPair('C', 'D')\nmotors = (Motor('A'), Motor('B'), Motor('C'), Motor('D'))\ndistance_sensor = DistanceSensor('E')\ntimer = Timer()\n\n# {Comment 1}\nanimation = {\n    'Pulse': [\n        '00000:00000:00009:00000:00000',\n        '00000:00000:98765:00000:00000'\n    ]\n}\n\n# {Comment 2}\ndef set_speed(speed):\n    new_speed = round(speed*0.3 + copysign(30, speed))\n    new_speed = 0 if speed == 0 else max(-60, min(new_speed, 60))\n    motor_pair_back_legs.set_default_speed(new_speed)\n    motor_pair_front_legs.set_default_speed(new_speed)\n\n# {Comment 3}\ndef set_legs_position(direction):\n    position = {\n        'walk': (270, 270, 90, 90),\n        'left': (270, 45, 90, 315),\n        'right': (135, 270, 225, 90)\n    }\n    positions = position.get(direction, position['walk'])\n    for motor, pos in zip(motors, positions):\n        motor.run_to_position(pos)\n\n# {Comment 5}\ndef start_walking(direction):\n    set_legs_position(direction)\n    default_speed = motor_pair_back_legs.get_default_speed()\n    walk_speed = {\n        'forward': default_speed,\n        'backward': -default_speed,\n    }\n    speed = walk_speed.get(direction, 50)\n    motor_pair_back_legs.start(speed=speed)\n    motor_pair_front_legs.start(speed=speed)\n\n# {Comment 4}\ndef stop_walking():\n    motor_pair_back_legs.stop()\n    motor_pair_front_legs.stop()\n\n# {Comment 6}\ndef walk_for_seconds(direction, seconds):\n    start_walking(direction)\n    wait_for_seconds(seconds)\n    stop_walking()\n\ndistance_sensor.light_up_all()\nhub.light_matrix.set_orientation('left')\nhub.light_matrix.start_animation(animation['Pulse'], 2, True, 'slide left')\nhub.speaker.play_sound('Initialize')\nset_speed(80)\n\nwhile True:\n    start_walking('forward')\n    timer.reset()\n    while timer.now() < 10:\n        distance = distance_sensor.get_distance_cm()\n        if distance is None:\n            distance = 200\n\n        # {Comment 7}\n        if distance < 20:\n\n            # {Comment 8}\n            if randint(1, 2) == 1:\n                walk_for_seconds('left', 4)\n            else:\n                walk_for_seconds('right', 4)\n            timer.reset()\n            break\n\n    if timer.now() >= 10:\n        stop_walking()\n        break\n",
+ "comments": [
+  {
+   "comment": "This is Gelo’s animation.",
+   "_metadata": {
+    "uid": "csbc33cd0cccd64b98"
+   }
+  },
+  {
+   "comment": "This sets Gelo’s walking speed.",
+   "_metadata": {
+    "uid": "csb6c7a4b2690d8174"
+   }
+  },
+  {
+   "comment": "This sets Gelo’s legs to the walking position for the specified direction.",
+   "_metadata": {
+    "uid": "csd27c5299f0275975"
+   }
+  },
+  {
+   "comment": "This stops Gelo by turning off the motors.",
+   "_metadata": {
+    "uid": "cs384bcce80998d5cc"
+   }
+  },
+  {
+   "comment": "This makes Gelo walk in the specified direction forever.",
+   "_metadata": {
+    "uid": "cs60c495ff3ac7241c"
+   }
+  },
+  {
+   "comment": "This makes Gelo walk in the specified direction for the specified number of seconds.",
+   "_metadata": {
+    "uid": "cs726177eb5395cff8"
+   }
+  },
+  {
+   "comment": "This value sets the distance at which Gelo sees obstacles.",
+   "_metadata": {
+    "uid": "csccf61e05847d3fdb"
+   }
+  },
+  {
+   "comment": "This code determines which way Gelo will turn.",
+   "_metadata": {
+    "uid": "cs3c938f13ebd08439"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "GA002APStep1"
+}

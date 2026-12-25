@@ -1,0 +1,40 @@
+{
+ "uid": "bltf91fb92b9ef371d9",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair\nfrom mindstorms.control import wait_for_seconds, Timer\n\nhub = MSHub()\nmotor_pair_arms = MotorPair('B', 'F')\nleft_arm = Motor('B')\nright_arm = Motor('F')\n\n# {Comment 1}\nanimation = {\n    'Blinking':\n        ['77077:00000:99099:99099:00000']*5 +\n        ['77077:00000:00000:77077:00000',\n         '77077:00000:00000:00000:00000',\n         '77077:00000:00000:88088:00000'] +\n        ['77077:00000:99099:99099:00000']*8,\n    'Cool':\n        ['00000:77077:99999:99099:00000',\n         '77000:00077:99999:99099:00000']*2 +\n        ['00000:77077:00000:99999:99099',\n         '00077:77000:99999:99099:00000']*2\n}\n\ncool_eyes = '77077:00000:99999:99099:00000'\n\n# {Comment 2}\ndef calibrate():\n    timer = Timer()\n    timer.reset()\n    left_arm.start_at_power(70)\n    right_arm.start_at_power(-70)\n    wait_for_seconds(0.25)\n    while left_arm.get_speed() > 15 and timer.now() < 1:\n        pass\n    left_arm.stop()\n    while right_arm.get_speed() < -15 and timer.now() < 1:\n        pass\n    right_arm.stop()\n    wait_for_seconds(0.2)\n    right_arm.set_degrees_counted(right_arm.get_position() - 360)\n    right_arm.run_to_degrees_counted(0, 30)\n    left_arm.set_degrees_counted(left_arm.get_position())\n    left_arm.run_to_degrees_counted(0, 30)\n\n# {Comment 3}\ndef play_drums(bars, tempo):\n    if bars == 0 or tempo == 0:\n        return\n    stroke = {\n        'soft': (50, 55),\n        'hard': (60, 66),\n        'lift': (-45, -38),\n        'stop': (0, 0)\n    }\n    rhythm = [\n        ('hard', 'lift'),\n        ('lift', 'stop'),\n        ('soft', 'stop'),\n        ('lift', 'stop'),\n        ('soft', 'hard'),\n        ('lift', 'lift'),\n        ('soft', 'stop'),\n        ('lift', 'stop')\n    ]*bars\n    rhythm[-1] = ('lift', 'soft')\n    delay = 15/tempo\n    factor = max(0.7, min(tempo/110, 1.4))\n    for hihat, snare in rhythm:\n        left_power = round(stroke[hihat][0]*factor)\n        right_power = round(stroke[snare][1]*factor)\n        motor_pair_arms.start_tank_at_power(left_power, right_power)\n        wait_for_seconds(delay)\n    motor_pair_arms.stop()\n\nhub.status_light.off()\nhub.light_matrix.set_orientation('right')\nhub.light_matrix.show(cool_eyes)\ncalibrate()\nleft_arm.run_to_position(15)\nright_arm.run_to_position(345)\nhub.speaker.play_sound('1234')\nhub.light_matrix.start_animation(animation['Cool'], 5, True)\n\n# {Comment 4}\nplay_drums(4, 80)\nhub.light_matrix.start_animation(animation['Cool'], 8, True)\nwait_for_seconds(0.2)\nplay_drums(4, 130)\nleft_arm.run_to_position(15)\nright_arm.run_to_position(345)\n\n# {Comment 5}\nfor _ in range(8):\n    wait_for_seconds(0.1)\n    motor_pair_arms.start_tank_at_power(-50, 50)\n    wait_for_seconds(0.1)\n    motor_pair_arms.start_tank_at_power(50, -50)\n\nhub.speaker.start_sound('Yes')\nhub.light_matrix.start_animation(animation['Blinking'], 8, True, 'overlay')\nwait_for_seconds(0.3)\nleft_arm.run_to_position(0)\nright_arm.run_to_position(0)\n",
+ "comments": [
+  {
+   "comment": "These are Charlie’s animations.",
+   "_metadata": {
+    "uid": "cs7646fe59b99f70d3"
+   }
+  },
+  {
+   "comment": "This calibrates Charlie’s arm motors on ports B and F, and runs them to the neutral position.",
+   "_metadata": {
+    "uid": "csa1a904410601c16b"
+   }
+  },
+  {
+   "comment": "This runs Charlie’s arm motors on ports B and F to play the drums for the specified number of bars at the specified tempo.",
+   "_metadata": {
+    "uid": "cs0ecc0ab4dda31763"
+   }
+  },
+  {
+   "comment": "You can change these values to alter the drumming tempo and length.",
+   "_metadata": {
+    "uid": "csa44b0121fbd34cbc"
+   }
+  },
+  {
+   "comment": "This loop contains the drum solo at the end.",
+   "_metadata": {
+    "uid": "cs89592532a4a314d6"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "CA006APStep1"
+}

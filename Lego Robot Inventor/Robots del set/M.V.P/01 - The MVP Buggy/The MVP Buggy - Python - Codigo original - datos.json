@@ -1,0 +1,40 @@
+{
+ "uid": "blt7d390051d5fc9dec",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor\nfrom mindstorms.control import wait_for_seconds, Timer\n\nhub = MSHub()\n\n# {Comment 1}\nsteering_motor = Motor('A')\n\n# {Comment 2}\ndriving_motor = Motor('B')\n\n# {Comment 3}\ndef calibrate():\n    timer = Timer()\n    timer.reset()\n    steering_motor.start(80)\n    wait_for_seconds(0.5)\n    while steering_motor.get_speed() > 10 and timer.now() < 2:\n        pass\n    steering_motor.stop()\n    wait_for_seconds(0.2)\n    pos = ((15 - steering_motor.get_position()) % 30)\n    steering_motor.set_degrees_counted(90 - pos)\n    steering_motor.run_to_degrees_counted(0, 35)\n\n# {Comment 4}\ncalibrate()\n\n# {Comment 5}\nsteering_motor.run_to_degrees_counted(50, 35)\ndriving_motor.set_default_speed(80)\ndriving_motor.run_for_rotations(-16)\n",
+ "comments": [
+  {
+   "comment": "Motor A controls the steering.",
+   "_metadata": {
+    "uid": "cs6495e283698ef6d3"
+   }
+  },
+  {
+   "comment": "Motor B controls the speed.",
+   "_metadata": {
+    "uid": "cs1b4040ed5d51c2cb"
+   }
+  },
+  {
+   "comment": "This calibrates the MVP steering motor on port A, and runs it to the neutral position for driving straight.",
+   "_metadata": {
+    "uid": "csa4514da2cac2604f"
+   }
+  },
+  {
+   "comment": "This gets MVP ready to play.",
+   "_metadata": {
+    "uid": "csd97fc43d1307e42c"
+   }
+  },
+  {
+   "comment": "Setting the first value to “0” will make MVP drive straight.",
+   "_metadata": {
+    "uid": "csd9ab66d417f28504"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "MA001APStep1"
+}

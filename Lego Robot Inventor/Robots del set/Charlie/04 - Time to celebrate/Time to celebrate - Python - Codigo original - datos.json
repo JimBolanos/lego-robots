@@ -1,0 +1,40 @@
+{
+ "uid": "blt4df5bc14fcc93f4f",
+ "_content_type_uid": "ventura_python_code_stack",
+ "locale": "en",
+ "code": "from mindstorms import MSHub, Motor, MotorPair\nfrom mindstorms.control import wait_for_seconds, Timer\n\nhub = MSHub()\nleft_arm = Motor('B')\nright_arm = Motor('F')\n\n# {Comment 1}\nanimation = {\n    'Blinking':\n        ['77077:00000:99099:99099:00000']*5 +\n        ['77077:00000:00000:77077:00000',\n         '77077:00000:00000:00000:00000',\n         '77077:00000:00000:88088:00000'] +\n        ['77077:00000:99099:99099:00000']*8\n}\n\n# {Comment 2}\ndef calibrate():\n    timer = Timer()\n    timer.reset()\n    left_arm.start_at_power(70)\n    right_arm.start_at_power(-70)\n    wait_for_seconds(0.25)\n    while left_arm.get_speed() > 15 and timer.now() < 1:\n        pass\n    left_arm.stop()\n    while right_arm.get_speed() < -15 and timer.now() < 1:\n        pass\n    right_arm.stop()\n    wait_for_seconds(0.2)\n    right_arm.set_degrees_counted(right_arm.get_position() - 360)\n    right_arm.run_to_degrees_counted(0, 30)\n    left_arm.set_degrees_counted(left_arm.get_position())\n    left_arm.run_to_degrees_counted(0, 30)\n\nhub.status_light.on('black')\nhub.light_matrix.set_orientation('right')\nhub.light_matrix.start_animation(animation['Blinking'], 8, True, 'overlay')\n\n# {Comment 3}\ncalibrate()\nwait_for_seconds(3)\nhub.speaker.start_sound('Humming')\nmotor_pair_left = MotorPair('B', 'E')\nmotor_pair_right = MotorPair('A', 'F')\n\n# {Comment 4}\nfor _ in range(2):\n    right_arm.run_for_degrees(-100)\n    right_arm.run_for_degrees(100)\n    left_arm.run_for_degrees(100)\n    left_arm.run_for_degrees(-100)\nhub.speaker.start_sound('Humming')\n\n# {Comment 5}\nfor _ in range(2):\n    motor_pair_right.move(-5, steering=-100)\n    motor_pair_right.move(5, steering=-100)\n    motor_pair_left.move(-5, steering=100)\n    motor_pair_left.move(5, steering=100)\n\nmotor_pair = MotorPair('A', 'E')\nmotor_pair.set_default_speed(80)\nmotor_pair.move(40, steering=100)\nmotor_pair.move(40, steering=-100)\n\nright_arm.run_to_position(270, 'counterclockwise')\nwait_for_seconds(1)\nright_arm.run_for_seconds(1)\nhub.speaker.play_sound('Tadaa')\nright_arm.run_to_position(0, 'counterclockwise')\n",
+ "comments": [
+  {
+   "comment": "This is Charlie’s animation.",
+   "_metadata": {
+    "uid": "cs6cc5f09fc6e3ef7b"
+   }
+  },
+  {
+   "comment": "This calibrates Charlie’s arm motors on ports B and F, and runs them to the neutral position.",
+   "_metadata": {
+    "uid": "cs9377a7d76fa8cb03"
+   }
+  },
+  {
+   "comment": "This gets Charlie ready to play.",
+   "_metadata": {
+    "uid": "csfad574f05ed3a0a8"
+   }
+  },
+  {
+   "comment": "This is Charlie’s dance sequence.",
+   "_metadata": {
+    "uid": "cscc391c109d494abf"
+   }
+  },
+  {
+   "comment": "You can change this number to make Charlie dance for a longer or shorter time.",
+   "_metadata": {
+    "uid": "cse7819303ceba1049"
+   }
+  }
+ ],
+ "project_manifest": "",
+ "title": "CA001DPStep1"
+}
