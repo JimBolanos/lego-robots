@@ -1,0 +1,24 @@
+// NXT Segway with Rider - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Dave Parker
+// NXC version of the NXT-G program SegwayRemote.rbt: runs on the second NXT (the remote).
+// Connect it to the Segway by Bluetooth on connection 1.
+// Left button: lean back. Right button: lean forward.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+void Lean(bool forward, int tone, const byte button)
+{
+  SendRemoteBool(1, MAILBOX1, forward);
+  PlayToneEx(tone, 100, 1, false);
+  while (ButtonPressed(button, false));
+}
+
+task main()
+{
+  TextOut(14, 40, "Segway Rider");
+  TextOut(3, 8, "< Lean    Lean >");
+  TextOut(3, 0, "  Back  Forward");
+  while (true)
+  {
+    if (ButtonPressed(BTNLEFT, false)) Lean(false, 698, BTNLEFT);
+    if (ButtonPressed(BTNRIGHT, false)) Lean(true, 880, BTNRIGHT);
+  }
+}

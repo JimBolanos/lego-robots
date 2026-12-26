@@ -1,0 +1,41 @@
+// NXT Segway with Rider - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Dave Parker
+// NXC version of the NXT-G program Segway.rbt.
+// Ports: rider on A, wheels on B and C, color sensor on 3 (used as a light sensor).
+// Hold the robot balanced while it beeps. It stops when it falls.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define KP 25.0
+#define KI 1.0
+#define KD 10.0
+
+task main()
+{
+  float mid, error, prevError = 0, integral = 0, derivative, out;
+  int power;
+
+  SetSensorColorRed(S3);
+  SetSensorMode(S3, SENSOR_MODE_PERCENT);
+  Off(OUT_A);
+  repeat (3)
+  {
+    PlayTone(784, 200);
+    Wait(1000);
+  }
+  mid = Sensor(S3);
+  PlayTone(1047, 200);
+  Wait(200);
+
+  do
+  {
+    error = Sensor(S3) - mid;
+    integral = integral + error;
+    derivative = error - prevError;
+    out = KP * error + KI * integral + KD * derivative;
+    prevError = error;
+    power = out;
+    if (power > 100) power = 100;
+    if (power < -100) power = -100;
+    OnFwd(OUT_BC, power);
+  } while (out >= -1000 && out <= 1000);
+  Off(OUT_BC);
+}

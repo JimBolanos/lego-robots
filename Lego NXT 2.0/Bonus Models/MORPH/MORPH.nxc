@@ -1,0 +1,325 @@
+// M.O.R.P.H. - bonus model for LEGO MINDSTORMS NXT 2.0 (8547)
+// NXC version of the NXT-G programs in MORPH.rbtx.
+// Ports: wheels on A and C, body on B, touch sensors on 1 and 3, color sensor on 2, ultrasonic sensor on 4.
+// Copy the files of the Sounds folder to the brick.
+// Commands: green ball = drive, yellow = dance, blue = change shape, red = stop,
+// touch 1 = turn right, touch 3 = turn left. It sleeps after 15 seconds.
+// The color lamp and the color reading share one sensor: here they take turns in one task.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define STOPPED  0
+#define GREEN    1
+#define YELLOW   2
+#define OBSTACLE 3
+#define RIGHT    4
+#define LEFT     5
+#define BLUE     6
+#define RED      7
+#define DRIVE    8
+#define SLEEP    9
+
+int action = STOPPED;
+bool ignoreObstacle = true;   // obstacles only matter after the green command
+bool dancing = false;
+
+// ---------- sound ----------
+
+void Play(string file)
+{
+  PlayFileEx(file, 4, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+void Say(string file)
+{
+  Play("Robot.rso");
+  Play("Detect.rso");
+  Play(file);
+}
+
+// Play a note and then rest
+void Note(int tone, int time, int rest)
+{
+  PlayToneEx(tone, time, 4, false);
+  Wait(time + rest);
+}
+
+void Tequila1()
+{
+  repeat (3)
+  {
+    Note(659, 300, 0);
+    Note(466, 150, 0);
+    Note(587, 150, 150);
+    Note(466, 150, 150);
+    Note(659, 150, 150);
+    Note(466, 150, 150);
+    Note(587, 450, 0);
+    Note(698, 150, 0);
+    Note(587, 150, 150);
+  }
+  Note(466, 150, 0);
+  Note(587, 150, 150);
+  Note(466, 150, 150);
+  Note(659, 150, 150);
+  Note(466, 150, 450);
+}
+
+void Tequila2()
+{
+  repeat (2)
+  {
+    Wait(300);
+    Note(392, 150, 0);
+    Note(523, 300, 50);
+    Note(523, 150, 0);
+    Note(466, 150, 0);
+    Note(587, 150, 0);
+    Note(466, 150, 150);
+    Note(523, 150, 150);
+    Note(392, 150, 750);
+    Note(392, 150, 0);
+    Note(523, 300, 50);
+    Note(523, 150, 0);
+    Note(466, 150, 0);
+    Note(587, 150, 0);
+    Note(466, 150, 150);
+    Note(523, 300, 600);
+  }
+}
+
+void Tequila3()
+{
+  repeat (3)
+  {
+    Note(392, 150, 0);
+    Note(440, 150, 0);
+    Note(523, 150, 0);
+    Note(622, 1050, 0);
+    Note(523, 450, 450);
+  }
+  Wait(450);
+  repeat (4) Note(587, 150, 20);
+  Note(587, 150, 150);
+  Note(587, 150, 0);
+  Note(784, 300, 300);
+}
+
+// ---------- movements ----------
+
+// Move the body, but never longer than the given time
+void MoveBody(int power, int degrees, int time)
+{
+  long end = CurrentTick() + time;
+  long first = MotorRotationCount(OUT_B);
+  OnFwdReg(OUT_B, power, OUT_REGMODE_SPEED);
+  until (abs(MotorRotationCount(OUT_B) - first) >= degrees || CurrentTick() > end);
+  Off(OUT_B);
+  until (CurrentTick() > end);
+}
+
+// Drive and nod at the same time
+void DriveAndNod(int power, int time)
+{
+  long end = CurrentTick() + time;
+  OnFwdSync(OUT_AC, power, 0);
+  RotateMotor(OUT_B, -100, 150);
+  RotateMotor(OUT_B, 40, 150);
+  until (CurrentTick() > end);
+  Off(OUT_AC);
+}
+
+void Swing(int powerA, int powerC)
+{
+  repeat (2)
+  {
+    OnFwd(OUT_A, powerA);
+    OnFwd(OUT_C, powerC);
+    Wait(300);
+    OnFwd(OUT_A, -powerA);
+    OnFwd(OUT_C, -powerC);
+    Wait(300);
+    Off(OUT_AC);
+  }
+}
+
+task Dance()
+{
+  repeat (4)
+  {
+    DriveAndNod(-100, 1000);
+    DriveAndNod(100, 1000);
+  }
+  DriveAndNod(-100, 1000);
+  repeat (2)
+  {
+    Swing(100, 20);
+    Swing(20, 100);
+    Swing(-100, -20);
+    Swing(-20, -100);
+  }
+  repeat (3)
+  {
+    DriveAndNod(-100, 1200);
+    DriveAndNod(100, 1200);
+  }
+  OnFwdSync(OUT_AC, 75, 100);   // spin
+  MoveBody(-100, 500, 700);
+  RotateMotor(OUT_B, 40, 500);
+  dancing = false;
+}
+
+// ---------- sensors ----------
+
+// Read the color of the ball, then show the color of the action
+task ColorEye()
+{
+  while (true)
+  {
+    SetSensorColorFull(S2);
+    Wait(200);
+    switch (Sensor(S2))
+    {
+      case INPUT_GREENCOLOR:  action = GREEN;  ignoreObstacle = false; break;
+      case INPUT_YELLOWCOLOR: action = YELLOW; ignoreObstacle = true;  break;
+      case INPUT_BLUECOLOR:   action = BLUE;   ignoreObstacle = true;  break;
+      case INPUT_REDCOLOR:    action = RED;    ignoreObstacle = true;  break;
+    }
+    switch (action)
+    {
+      case GREEN:
+      case DRIVE:    SetSensorColorGreen(S2); Wait(300); break;
+      case RED:
+      case OBSTACLE: SetSensorColorRed(S2);   Wait(300); break;
+      case RIGHT:
+      case LEFT:
+      case BLUE:     SetSensorColorBlue(S2);  Wait(300); break;
+      case YELLOW:
+        SetSensorColorBlue(S2);  Wait(100);
+        SetSensorColorGreen(S2); Wait(100);
+        SetSensorColorRed(S2);   Wait(100);
+        break;
+    }
+  }
+}
+
+task Touch()
+{
+  while (true)
+  {
+    if (SENSOR_1) { action = RIGHT; ignoreObstacle = true; }
+    if (SENSOR_3) { action = LEFT;  ignoreObstacle = true; }
+    if (!ignoreObstacle && SensorUS(S4) < 23) action = OBSTACLE;
+    Wait(10);
+  }
+}
+
+// ---------- main program ----------
+
+bool BodyIsHome()
+{
+  return abs(MotorRotationCount(OUT_B)) <= 200;
+}
+
+task main()
+{
+  long idle;
+
+  SetSensorTouch(S1);
+  SetSensorTouch(S3);
+  SetSensorLowspeed(S4);
+  start ColorEye;
+  start Touch;
+  MoveBody(40, 600, 1500);
+  ResetRotationCount(OUT_B);
+  idle = CurrentTick();
+
+  while (true)
+  {
+    switch (action)
+    {
+      case STOPPED:
+        Off(OUT_ABC);
+        if (CurrentTick() - idle > 15000)
+        {
+          action = SLEEP;
+          do
+          {
+            Play("Snore.rso");
+            Wait(1000);
+          } while (SensorUS(S4) >= 20);
+          Play("! Backup.rso");
+          action = STOPPED;
+          idle = CurrentTick();
+        }
+        break;
+
+      case GREEN:
+        Say("Green.rso");
+        OnFwdSync(OUT_AC, 60, 0);
+        action = DRIVE;
+        idle = CurrentTick();
+        break;
+
+      case DRIVE:
+        OnFwdSync(OUT_AC, 60, 0);
+        idle = CurrentTick();
+        break;
+
+      case OBSTACLE:
+        PlayFileEx("! Backup.rso", 3, false);
+        RotateMotorEx(OUT_AC, -75, 540, 0, true, false);
+        RotateMotorEx(OUT_AC, -75, 540, 100, true, true);
+        action = DRIVE;
+        idle = CurrentTick();
+        break;
+
+      case RIGHT:
+        Say("Right.rso");
+        RotateMotorEx(OUT_AC, 100, 1800, -100, true, true);
+        action = STOPPED;
+        idle = CurrentTick();
+        break;
+
+      case LEFT:
+        Say("Left.rso");
+        RotateMotorEx(OUT_AC, 100, 1800, 100, true, true);
+        action = STOPPED;
+        idle = CurrentTick();
+        break;
+
+      case YELLOW:
+        if (BodyIsHome())
+        {
+          Say("Yellow.rso");
+          dancing = true;
+          start Dance;
+          Tequila1();
+          Tequila2();
+          Tequila3();
+          Play("MINDSTORMS.rso");
+          until (!dancing);
+        }
+        action = STOPPED;
+        idle = CurrentTick();
+        break;
+
+      case BLUE:
+        Say("Blue.rso");
+        PlayFileEx("! Hydraulic 03.rso", 4, false);
+        if (BodyIsHome()) MoveBody(-100, 530, 1300);
+        else MoveBody(40, 530, 1000);
+        action = STOPPED;
+        idle = CurrentTick();
+        break;
+
+      case RED:
+        Say("Red.rso");
+        Off(OUT_ABC);
+        action = STOPPED;
+        idle = CurrentTick();
+        break;
+    }
+  }
+}

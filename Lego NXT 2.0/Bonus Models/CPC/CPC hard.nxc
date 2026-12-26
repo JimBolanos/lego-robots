@@ -1,0 +1,66 @@
+// CPC, Color Programmable Car - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Mike Brandl
+// NXC version of the NXT-G program in "CPC - hard floor.rbtx".
+// Ports: wheels on A and C, ball feeder on B, color sensor on 1, ultrasonic sensor on 2.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define TURN 500   // degrees of one wheel for a 90 degree turn on a hard floor
+
+void Show(string a, string b)
+{
+  ClearScreen();
+  TextOut(8, 32, a);
+  TextOut(8, 16, b);
+}
+
+// Wait until the ball feeder stops moving. The stored NXT-G setting was not clear here: check this first
+void FeederReady()
+{
+  do
+  {
+    ResetRotationCount(OUT_B);
+    Wait(500);
+  } while (MotorRotationCount(OUT_B) != 0);
+  Off(OUT_B);
+}
+
+task main()
+{
+  SetSensorColorFull(S1);
+  SetSensorLowspeed(S2);
+  ClearScreen();
+  TextOut(0, 56, "CPC     (c) Mike");
+  LineOut(0, 52, 99, 52);
+  OnFwd(OUT_B, 10);
+  FeederReady();
+  Wait(2000);
+  while (true)
+  {
+    switch (Sensor(S1))
+    {
+      case INPUT_BLUECOLOR:
+        Show("it's BLUE", "turn left");
+        RotateMotor(OUT_A, 50, TURN);
+        break;
+      case INPUT_GREENCOLOR:
+        Show("it's GREEN", "wait for US");
+        OnFwdSync(OUT_AC, 50, 0);
+        until (SensorUS(S2) < 30);
+        Off(OUT_AC);
+        break;
+      case INPUT_YELLOWCOLOR:
+        Show("it's YELLOW", "turn right");
+        RotateMotor(OUT_C, 50, TURN);
+        break;
+      case INPUT_REDCOLOR:
+        Show("it's RED", "straight 0.5 m");
+        RotateMotorEx(OUT_AC, 50, 1440, 0, true, true);
+        break;
+      default:
+        Show("GIVE ME BALLS!", "");
+    }
+    Wait(1000);
+    RotateMotor(OUT_B, -10, 90);   // drop the ball and take the next one
+    OnFwd(OUT_B, 10);
+    FeederReady();
+  }
+}

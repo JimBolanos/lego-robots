@@ -1,0 +1,54 @@
+// NXT Segway with Rider - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Dave Parker
+// NXC version of the NXT-G program SegwayBT.rbt: Segway with Bluetooth remote control.
+// Run SegwayRemote on a second NXT connected to this one.
+// Ports: rider on A, wheels on B and C, color sensor on 3 (used as a light sensor).
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define KP 40.0
+#define KI 1.5
+#define KD 15.0
+
+int Limit(float x)
+{
+  int p = x;
+  if (p > 100) p = 100;
+  if (p < -100) p = -100;
+  return p;
+}
+
+task main()
+{
+  float mid, error, prevError = 0, integral = 0, derivative, out;
+  int leanAngle = 0;
+  bool forward;
+
+  SetSensorColorRed(S3);
+  SetSensorMode(S3, SENSOR_MODE_PERCENT);
+  Off(OUT_A);
+  repeat (3)
+  {
+    PlayTone(784, 200);
+    Wait(1000);
+  }
+  mid = Sensor(S3);
+  PlayTone(1047, 200);
+  Wait(200);
+
+  do
+  {
+    // The remote moves the rider 3 degrees each time
+    if (ReceiveRemoteBool(MAILBOX1, true, forward) == NO_ERR)
+    {
+      if (forward) leanAngle -= 3; else leanAngle += 3;
+    }
+    OnFwd(OUT_A, Limit((leanAngle - MotorRotationCount(OUT_A)) * 10));
+
+    error = Sensor(S3) - mid;
+    integral = integral + error;
+    derivative = error - prevError;
+    out = KP * error + KI * integral + KD * derivative;
+    prevError = error;
+    OnFwd(OUT_BC, Limit(out));
+  } while (out >= -1000 && out <= 1000);
+  Off(OUT_ABC);
+}

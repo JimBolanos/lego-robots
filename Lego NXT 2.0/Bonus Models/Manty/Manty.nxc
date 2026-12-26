@@ -1,0 +1,93 @@
+// Manty - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Laurens Valk
+// NXC version of the NXT-G program in Manty.rbtx.
+// Ports: front legs on A, walking legs on B and C, touch sensor on 1, ultrasonic sensor on 4.
+// Copy Manty.ric to the brick to see the picture (optional).
+// STATUS: IN TESTING. Not yet run on a robot.
+
+bool object = false;
+
+// Put both legs in the same position, using the touch sensor
+inline void Synchronize()
+{
+  OnFwdSync(OUT_BC, 20, -17);
+  until (SENSOR_1);
+  Off(OUT_BC);
+  OnFwdReg(OUT_B, 40, OUT_REGMODE_SPEED);
+  until (SENSOR_1);
+  RotateMotor(OUT_B, 40, 200);
+  OnFwdReg(OUT_C, 40, OUT_REGMODE_SPEED);
+  until (SENSOR_1);
+  RotateMotor(OUT_C, 40, 20);
+}
+
+// Walk until something is seen, then turn to a random side
+task Walk()
+{
+  object = false;
+  Synchronize();
+  while (true)
+  {
+    OnFwdSync(OUT_BC, 50, 0);
+    until (object);
+    if (Random(101) < 50) RotateMotorEx(OUT_BC, 50, 1080, 100, true, true);
+    else RotateMotorEx(OUT_BC, -50, 1080, 100, true, true);
+    object = false;
+    Synchronize();
+  }
+}
+
+// Move the front legs and look for objects
+task FrontLegs()
+{
+  while (true)
+  {
+    OnFwd(OUT_A, 15);
+    Wait(1000);
+    Float(OUT_A);
+    RotateMotorEx(OUT_A, -10, 130, 0, false, false);
+    do
+    {
+      RotateMotorEx(OUT_A, 15, 50, 0, false, false);
+      RotateMotorEx(OUT_A, -15, 50, 0, false, false);
+      Wait(1000);
+    } while (SensorUS(S4) >= 120);
+    object = true;
+    OnFwd(OUT_A, 15);
+    Wait(1000);
+    Float(OUT_A);
+    while (object) Wait(10);
+  }
+}
+
+// Orange button: synchronize the legs again
+task Screen()
+{
+  ClearScreen();
+  GraphicOut(7, 2, "Manty.ric");
+  LineOut(0, 10, 99, 10);
+  TextOut(68, 57, "Manty");
+  TextOut(2, 0, "By: Laurens Valk");
+  TextOut(0, 56, "Press");
+  TextOut(0, 48, "orange");
+  TextOut(0, 40, "button");
+  TextOut(0, 32, "to syn-");
+  TextOut(1, 24, "chronize");
+  TextOut(1, 16, "the legs");
+  while (true)
+  {
+    until (ButtonPressed(BTNCENTER, false));
+    while (ButtonPressed(BTNCENTER, false));
+    Synchronize();
+    OnFwdSync(OUT_BC, 50, 0);
+    object = false;
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorLowspeed(S4);
+  start Walk;
+  start FrontLegs;
+  start Screen;
+}

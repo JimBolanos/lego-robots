@@ -1,0 +1,164 @@
+// Pinball - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Rob Torok
+// NXC version of the NXT-G program in Pinball.rbtx.
+// Ports: spinner on A, flippers on B and C, color sensor on 1, touch sensors on 2 and 3.
+// Copy the three files of the Sounds folder to the brick.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+int score, seconds, done;
+bool finished;
+
+void Play(string file)
+{
+  PlayFileEx(file, 3, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+void WaitEnter()
+{
+  until (ButtonPressed(BTNCENTER, false));
+  while (ButtonPressed(BTNCENTER, false));
+}
+
+void Init()
+{
+  score = 0;
+  seconds = 30;
+  finished = false;
+  done = 0;
+  OnFwd(OUT_B, 50); Wait(100); Float(OUT_B);
+  OnRev(OUT_C, 50); Wait(100); Float(OUT_C);
+}
+
+// Two flippers, one touch sensor each
+task FlipperB()
+{
+  while (true)
+  {
+    until (SENSOR_2);
+    OnRev(OUT_B, 100); Wait(250);
+    OnFwd(OUT_B, 50); Wait(200);
+    Float(OUT_B);
+  }
+}
+
+task FlipperC()
+{
+  while (true)
+  {
+    until (SENSOR_3);
+    OnFwd(OUT_C, 100); Wait(250);
+    OnRev(OUT_C, 50); Wait(200);
+    Float(OUT_C);
+  }
+}
+
+// The spinner speeds up and slows down, first one way and then the other
+task Spinner()
+{
+  int i;
+  while (true)
+  {
+    for (i = 0; i < 50; i++) { OnRev(OUT_A, i); Wait(200); }
+    for (i = 0; i < 50; i++) { OnRev(OUT_A, 50 - i); Wait(200); }
+    for (i = 0; i < 50; i++) { OnFwd(OUT_A, i); Wait(200); }
+    for (i = 0; i < 50; i++) { OnFwd(OUT_A, 50 - i); Wait(200); }
+  }
+}
+
+// Three tasks that run during the game
+task ShowScore()
+{
+  while (!finished)
+  {
+    ClearScreen();
+    TextOut(18, 48, "Pinball NXT");
+    TextOut(18, 40, "-----------");
+    TextOut(8, 24, StrCat("Score: ", NumToStr(score)));
+    TextOut(8, 8, StrCat("Time:  ", NumToStr(seconds)));
+    Wait(100);
+  }
+  done++;
+}
+
+task Countdown()
+{
+  while (!finished)
+  {
+    Wait(1000);
+    seconds--;
+    if (seconds < 1)
+    {
+      Play("! Error 02.rso");
+      finished = true;
+    }
+    else if (seconds < 10) PlayFileEx("! Ticktack.rso", 3, false);
+  }
+  done++;
+}
+
+// A colored ball gives 100 points and 5 more seconds
+task DetectBall()
+{
+  int c;
+  while (!finished)
+  {
+    c = Sensor(S1);
+    if (c >= INPUT_BLUECOLOR && c <= INPUT_REDCOLOR)
+    {
+      Play("! Laser.rso");
+      score += 100;
+      seconds += 5;
+    }
+    else Wait(10);
+  }
+  done++;
+}
+
+// Text that moves up until the orange button is pressed
+void Welcome()
+{
+  int line = 0;
+  long t = CurrentTick();
+  until (ButtonPressed(BTNCENTER, false))
+  {
+    if (CurrentTick() - t > 400)
+    {
+      ClearScreen();
+      TextOut(17, line * 8, "Pinball NXT");
+      if (line >= 2) TextOut(19, (line - 2) * 8, "Press Enter");
+      if (line >= 3) TextOut(28, (line - 3) * 8, "to start!");
+      if (line > 10) line = 0; else line++;
+      t = CurrentTick();
+    }
+  }
+  while (ButtonPressed(BTNCENTER, false));
+  Play("! Laser.rso");
+}
+
+task main()
+{
+  SetSensorColorFull(S1);
+  SetSensorTouch(S2);
+  SetSensorTouch(S3);
+  Init();
+  start FlipperB;
+  start FlipperC;
+  start Spinner;
+  Welcome();
+  while (true)
+  {
+    Init();
+    start ShowScore;
+    start Countdown;
+    start DetectBall;
+    until (done == 3);
+    ClearScreen();
+    TextOut(22, 48, "GAME OVER!");
+    TextOut(22, 40, "----------");
+    TextOut(8, 24, StrCat("Score: ", NumToStr(score)));
+    TextOut(18, 11, "Press Enter");
+    TextOut(11, 0, "to play again.");
+    WaitEnter();
+  }
+}
