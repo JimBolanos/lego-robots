@@ -6,7 +6,7 @@
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 16 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 17 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
 <a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
@@ -198,6 +198,8 @@ Los cuatro robots del set 8547, con instrucciones de armado en PDF, programas y 
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-llama"><img src="Lego%20NXT%202.0/Bonus%20Models/Llama/Llama.jpg" height="95" alt="Llama"></a><br><a href="Lego%20NXT%202.0/README.md#bot-llama"><b>Llama</b></a><br><sub>Escupe bolas cuando te acercas</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-lotto-bot"><img src="Lego%20NXT%202.0/Bonus%20Models/Lotto%20Bot/Lotto%20Bot.jpg" height="95" alt="Lotto Bot"></a><br><a href="Lego%20NXT%202.0/README.md#bot-lotto-bot"><b>Lotto Bot</b></a><br><sub>Una máquina de lotería con orugas</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-pinball"><img src="Lego%20NXT%202.0/Bonus%20Models/Pinball/Pinball.jpg" height="95" alt="Pinball Machine"></a><br><a href="Lego%20NXT%202.0/README.md#bot-pinball"><b>Pinball Machine</b></a><br><sub>Una mesa de pinball que cuenta tus puntos</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-stonehenge"><img src="Lego%20NXT%202.0/Bonus%20Models/Stonehenge/Stonehenge.jpg" height="95" alt="Stonehenge"></a><br><a href="Lego%20NXT%202.0/README.md#bot-stonehenge"><b>Stonehenge</b></a><br><sub>Un brazo que hace malabares y ordena bolas de colores</sub></td>
 </tr></table>
 
 <a name="nxt-10-set-8527"></a>
