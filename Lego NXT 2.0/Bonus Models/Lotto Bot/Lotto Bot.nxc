@@ -1,0 +1,163 @@
+// Lotto Bot - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Eric Steenstra
+// NXC version of the NXT-G program Lotto Bot.rbt. A lottery machine on tracks.
+// Choose 1 to 5 minutes with the arrows and press the orange button. Then press
+// the touch sensor: the robot drives around while it mixes the balls, and when
+// the time is over it takes one out and says its color.
+// Ports: ball drum on A, tracks on B and C, touch sensors on 1 and 2,
+// color sensor on 3, ultrasonic sensor on 4.
+// The voices are the standard sounds of the LEGO software. Without them it runs silent.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define MENU  0
+#define READY 1
+#define DRAW  2
+#define DRIVE 3
+#define TURN  4
+
+int state = MENU;
+long limit;            // length of the game in ms
+long gameStart;        // when the game started
+bool timeUp = false;
+bool ballSeen = false;
+
+void Say(string file)
+{
+  PlayFileEx(file, 3, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Drive for some time, or less if the game ends or something is near
+void DriveTime(long ms, bool look)
+{
+  long begin;
+  begin = CurrentTick();
+  while (CurrentTick() - begin < ms)
+  {
+    if (CurrentTick() - gameStart > limit) { timeUp = true; break; }
+    if (look && SensorUS(S4) < 10) { Say("Distance.rso"); break; }
+  }
+  Off(OUT_BC);
+}
+
+// Says the color of the ball that passes in front of the sensor
+task ColorWatch()
+{
+  int c;
+  while (true)
+  {
+    c = SENSOR_3;
+    if (c == INPUT_BLUECOLOR)   { Say("Blue.rso");   ballSeen = true; }
+    if (c == INPUT_GREENCOLOR)  { Say("Green.rso");  ballSeen = true; }
+    if (c == INPUT_YELLOWCOLOR) { Say("Yellow.rso"); ballSeen = true; }
+    if (c == INPUT_REDCOLOR)    { Say("Red.rso");    ballSeen = true; }
+    Wait(10);
+  }
+}
+
+// Shows the seconds of the game while the robot takes out a ball
+task ShowTime()
+{
+  while (true)
+  {
+    if (state == DRAW)
+    {
+      TextOut(8, LCD_LINE2, "Time:");
+      NumOut(8, LCD_LINE4, (CurrentTick() - gameStart) / 1000);
+    }
+    Wait(100);
+  }
+}
+
+void Menu()
+{
+  int minutes = 3;
+  while (!ButtonPressed(BTNCENTER, false))
+  {
+    TextOut(36, LCD_LINE1, "Time");
+    TextOut(5, LCD_LINE3, "-");
+    NumOut(47, LCD_LINE3, minutes);
+    TextOut(90, LCD_LINE3, "+");
+    if (ButtonPressed(BTNLEFT, false) && minutes > 1)  { minutes--; Wait(500); }
+    if (ButtonPressed(BTNRIGHT, false) && minutes < 5) { minutes++; Wait(500); }
+  }
+  limit = minutes * 60000;
+  Wait(500);
+  ClearScreen();
+  state = READY;
+}
+
+void Ready()
+{
+  ClearScreen();
+  TextOut(36, LCD_LINE2, "START");
+  TextOut(33, LCD_LINE7, "TOUCH");
+  Say("OK.rso");
+  Say("Start.rso");
+  until (SENSOR_1);
+  gameStart = CurrentTick();
+  timeUp = false;
+  ClearScreen();
+  OnFwd(OUT_A, 25);           // mix the balls
+  state = DRIVE;
+}
+
+void Drive()
+{
+  Say("Forward.rso");
+  OnRev(OUT_BC, 100);
+  DriveTime(1200 + Random(9800), true);
+  if (timeUp) state = DRAW; else state = TURN;
+}
+
+void Turn()
+{
+  if (Random(2) == 0) { Say("Left.rso");  OnRev(OUT_B, 100); OnFwd(OUT_C, 100); }
+  else                { Say("Right.rso"); OnFwd(OUT_B, 100); OnRev(OUT_C, 100); }
+  DriveTime(903 + Random(1797), false);
+  if (timeUp) state = DRAW; else state = DRIVE;
+}
+
+void Draw()
+{
+  Off(OUT_ABC);
+  Say("Attention.rso");
+  ballSeen = false;
+  until (ballSeen)            // try again until a ball comes out
+  {
+    OnRev(OUT_A, 22);
+    until (SENSOR_2);         // the drum is in position
+    Off(OUT_A);
+    RotateMotor(OUT_A, 21, 300);
+    RotateMotor(OUT_A, 32, -400);
+    Wait(600);
+  }
+  Wait(1000);
+  Say("Fantastic.rso");
+  Wait(2000);
+  state = READY;
+}
+
+task Game()
+{
+  while (true)
+  {
+    switch (state)
+    {
+      case MENU:  Menu();  break;
+      case READY: Ready(); break;
+      case DRIVE: Drive(); break;
+      case TURN:  Turn();  break;
+      case DRAW:  Draw();  break;
+    }
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorTouch(S2);
+  SetSensorColorFull(S3);
+  SetSensorLowspeed(S4);
+  Precedes(Game, ColorWatch, ShowTime);
+}
