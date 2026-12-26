@@ -38,7 +38,7 @@
 - **16 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
 - **More than 350 PDFs, 650 videos and 500 programs**, sorted by set and by robot.
 - **The 12 bonus models of NXT 2.0 together again**, all with building instructions. LEGO no longer has them on its site.
-- **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
+- **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 bonus models and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
 - **A free app** for Mac, Windows and Linux to browse everything, in English and Spanish.
 
 The robots belong to LEGO and to the fans who designed them. Each set page gives them credit.
@@ -402,7 +402,7 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 
 | Language | Hardware | Projects |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 bonus models (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (word blocks) | SPIKE Prime | [Lessons of the SPIKE Prime set](Lego%20SPIKE%20Prime) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |

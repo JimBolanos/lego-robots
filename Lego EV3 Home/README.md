@@ -16,7 +16,7 @@ The robots of the **LEGO® MINDSTORMS® EV3 (31313)** set, plus the *More Robots
 
 **5 set robots · 24 missions · 12 More Robots · 2 Robot Remix**
 
-[Set robots](#-set-robots) · [More Robots](#-more-robots) · [Robot Remix](#-robot-remix) · [How to use](#-how-to-use) · [Credits](#-credits)
+[Set robots](#-set-robots) · [More Robots](#-more-robots) · [Robot Remix](#-robot-remix) · [Pybricks](#-pybricks-versions-test) · [How to use](#-how-to-use) · [Credits](#-credits)
 
 ## 🦾 Set robots
 
@@ -146,18 +146,18 @@ Twelve bonus robots by MINDSTORMS fans, built with one 31313 set. The app downlo
 
 | Robot | Build | Program | Guide | Videos |
 |---|:-:|:-:|:-:|:-:|
-| <a name="bot-banner-print3r"></a>[BANNER PRINT3R](More%20Robots/BANNER%20PRINT3R) | [📘](More%20Robots/BANNER%20PRINT3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BANNER%20PRINT3R/BANNER%20PRINT3R.ev3) | [📝](More%20Robots/BANNER%20PRINT3R/Guia.pdf) | — |
-| <a name="bot-bobb3e"></a>[BOBB3E](More%20Robots/BOBB3E) | [📘](More%20Robots/BOBB3E/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BOBB3E/BOBB3E.ev3) | [📝](More%20Robots/BOBB3E/Guia.pdf) | — |
-| <a name="bot-dinor3x"></a>[DINOR3X](More%20Robots/DINOR3X) | [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](More%20Robots/DINOR3X/DINOR3X.ev3) | [📝](More%20Robots/DINOR3X/Guia.pdf) | [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2001.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2002.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2003.mp4) |
-| <a name="bot-el3ctric-guitar"></a>[EL3CTRIC GUITAR](More%20Robots/EL3CTRIC%20GUITAR) | [📘](More%20Robots/EL3CTRIC%20GUITAR/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EL3CTRIC%20GUITAR/EL3CTRIC%20GUITAR.ev3) | [📝](More%20Robots/EL3CTRIC%20GUITAR/Guia.pdf) | — |
-| <a name="bot-ev3d4"></a>[EV3D4](More%20Robots/EV3D4) | [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20EV3D4.pdf) | [🧩](More%20Robots/EV3D4/EV3D4.ev3) | [📝](More%20Robots/EV3D4/Guia.pdf) | — |
-| <a name="bot-ev3game"></a>[EV3GAME](More%20Robots/EV3GAME) | [📘](More%20Robots/EV3GAME/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3GAME/EV3GAME.ev3) | [📝](More%20Robots/EV3GAME/Guia.pdf) | [🎬](More%20Robots/EV3GAME/Video%20-%20Building_stop_motion_Martyn.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Demo_video_lessShuffling.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Gripper_mission_02.mp4) |
-| <a name="bot-ev3meg"></a>[EV3MEG](More%20Robots/EV3MEG) | [📘](More%20Robots/EV3MEG/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3MEG/EV3MEG.ev3) | [📝](More%20Robots/EV3MEG/Guia.pdf) | [🎬](More%20Robots/EV3MEG/Presentacion.wmv) [🎬](More%20Robots/EV3MEG/Video%20-%20EV3MEG-small.wmv) |
-| <a name="bot-kraz3"></a>[KRAZ3](More%20Robots/KRAZ3) | [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20KRAZ3.pdf) | [🧩](More%20Robots/KRAZ3/KRAZ3.ev3) | [📝](More%20Robots/KRAZ3/Guia.pdf) | [🎬](More%20Robots/KRAZ3/Presentacion.mp4) |
-| <a name="bot-mr-b3am"></a>[MR-B3AM](More%20Robots/MR-B3AM) | [📘](More%20Robots/MR-B3AM/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/MR-B3AM/MR-B3AM.ev3) | [📝](More%20Robots/MR-B3AM/Guia.pdf) | — |
-| <a name="bot-rac3-truck"></a>[RAC3 TRUCK](More%20Robots/RAC3%20TRUCK) | [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%201.pdf) [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%202.pdf) | [🧩](More%20Robots/RAC3%20TRUCK/RAC3%20TRUCK.ev3) | [📝](More%20Robots/RAC3%20TRUCK/Guia.pdf) | — |
-| <a name="bot-robodoz3r"></a>[ROBODOZ3R](More%20Robots/ROBODOZ3R) | [📘](More%20Robots/ROBODOZ3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/ROBODOZ3R/ROBODOZ3R.ev3) | [📝](More%20Robots/ROBODOZ3R/Guia.pdf) | — |
-| <a name="bot-wack3m"></a>[WACK3M](More%20Robots/WACK3M) | [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%201%20Unidad%20izquierda.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%202%20Martillo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%203%20Todas%20las%20unidades.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%204%20Sensor%20infrarrojo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%205%20Boton%20de%20inicio.pdf) | [🧩](More%20Robots/WACK3M/WACK3M.ev3) | [📝](More%20Robots/WACK3M/Guia.pdf) | [🎬](More%20Robots/WACK3M/Presentacion.wmv) [🎬](More%20Robots/WACK3M/Video%20-%20WACK3M-001.wmv) |
+| <a name="bot-banner-print3r"></a>[BANNER PRINT3R](More%20Robots/BANNER%20PRINT3R) | [📘](More%20Robots/BANNER%20PRINT3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BANNER%20PRINT3R/BANNER%20PRINT3R.ev3) [🐍](More%20Robots/BANNER%20PRINT3R/BANNER%20PRINT3R%20-%20Pybricks.py) | [📝](More%20Robots/BANNER%20PRINT3R/Guia.pdf) | — |
+| <a name="bot-bobb3e"></a>[BOBB3E](More%20Robots/BOBB3E) | [📘](More%20Robots/BOBB3E/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/BOBB3E/BOBB3E.ev3) [🐍](More%20Robots/BOBB3E/BOBB3E%20-%20Pybricks.py) | [📝](More%20Robots/BOBB3E/Guia.pdf) | — |
+| <a name="bot-dinor3x"></a>[DINOR3X](More%20Robots/DINOR3X) | [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](More%20Robots/DINOR3X/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](More%20Robots/DINOR3X/DINOR3X.ev3) [🐍](More%20Robots/DINOR3X/DINOR3X%20-%20Pybricks.py) | [📝](More%20Robots/DINOR3X/Guia.pdf) | [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2001.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2002.mp4) [🎬](More%20Robots/DINOR3X/Video%20de%20la%20mision%2003.mp4) |
+| <a name="bot-el3ctric-guitar"></a>[EL3CTRIC GUITAR](More%20Robots/EL3CTRIC%20GUITAR) | [📘](More%20Robots/EL3CTRIC%20GUITAR/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EL3CTRIC%20GUITAR/EL3CTRIC%20GUITAR.ev3) [🐍](More%20Robots/EL3CTRIC%20GUITAR/EL3CTRIC%20GUITAR%20-%20Pybricks.py) | [📝](More%20Robots/EL3CTRIC%20GUITAR/Guia.pdf) | — |
+| <a name="bot-ev3d4"></a>[EV3D4](More%20Robots/EV3D4) | [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/EV3D4/Instrucciones%20de%20armado%20-%20EV3D4.pdf) | [🧩](More%20Robots/EV3D4/EV3D4.ev3) [🐍](More%20Robots/EV3D4/EV3D4%20-%20Pybricks.py) | [📝](More%20Robots/EV3D4/Guia.pdf) | — |
+| <a name="bot-ev3game"></a>[EV3GAME](More%20Robots/EV3GAME) | [📘](More%20Robots/EV3GAME/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3GAME/EV3GAME.ev3) [🐍](More%20Robots/EV3GAME/EV3GAME%20-%20Pybricks.py) | [📝](More%20Robots/EV3GAME/Guia.pdf) | [🎬](More%20Robots/EV3GAME/Video%20-%20Building_stop_motion_Martyn.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Demo_video_lessShuffling.mp4) [🎬](More%20Robots/EV3GAME/Video%20-%20Gripper_mission_02.mp4) |
+| <a name="bot-ev3meg"></a>[EV3MEG](More%20Robots/EV3MEG) | [📘](More%20Robots/EV3MEG/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/EV3MEG/EV3MEG.ev3) [🐍](More%20Robots/EV3MEG/EV3MEG%20-%20Pybricks.py) | [📝](More%20Robots/EV3MEG/Guia.pdf) | [🎬](More%20Robots/EV3MEG/Presentacion.wmv) [🎬](More%20Robots/EV3MEG/Video%20-%20EV3MEG-small.wmv) |
+| <a name="bot-kraz3"></a>[KRAZ3](More%20Robots/KRAZ3) | [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20Control%20remoto.pdf) [📘](More%20Robots/KRAZ3/Instrucciones%20de%20armado%20-%20KRAZ3.pdf) | [🧩](More%20Robots/KRAZ3/KRAZ3.ev3) [🐍](More%20Robots/KRAZ3/KRAZ3%20-%20Pybricks.py) | [📝](More%20Robots/KRAZ3/Guia.pdf) | [🎬](More%20Robots/KRAZ3/Presentacion.mp4) |
+| <a name="bot-mr-b3am"></a>[MR-B3AM](More%20Robots/MR-B3AM) | [📘](More%20Robots/MR-B3AM/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/MR-B3AM/MR-B3AM.ev3) [🐍](More%20Robots/MR-B3AM/MR-B3AM%20-%20Pybricks.py) | [📝](More%20Robots/MR-B3AM/Guia.pdf) | — |
+| <a name="bot-rac3-truck"></a>[RAC3 TRUCK](More%20Robots/RAC3%20TRUCK) | [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%201.pdf) [📘](More%20Robots/RAC3%20TRUCK/Instrucciones%20de%20armado%20-%202.pdf) | [🧩](More%20Robots/RAC3%20TRUCK/RAC3%20TRUCK.ev3) [🐍](More%20Robots/RAC3%20TRUCK/RAC3%20TRUCK%20-%20Pybricks.py) | [📝](More%20Robots/RAC3%20TRUCK/Guia.pdf) | — |
+| <a name="bot-robodoz3r"></a>[ROBODOZ3R](More%20Robots/ROBODOZ3R) | [📘](More%20Robots/ROBODOZ3R/Instrucciones%20de%20armado.pdf) | [🧩](More%20Robots/ROBODOZ3R/ROBODOZ3R.ev3) [🐍](More%20Robots/ROBODOZ3R/ROBODOZ3R%20-%20Pybricks.py) | [📝](More%20Robots/ROBODOZ3R/Guia.pdf) | — |
+| <a name="bot-wack3m"></a>[WACK3M](More%20Robots/WACK3M) | [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%201%20Unidad%20izquierda.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%202%20Martillo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%203%20Todas%20las%20unidades.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%204%20Sensor%20infrarrojo.pdf) [📘](More%20Robots/WACK3M/Instrucciones%20de%20armado%20-%205%20Boton%20de%20inicio.pdf) | [🧩](More%20Robots/WACK3M/WACK3M.ev3) [🐍](More%20Robots/WACK3M/WACK3M%20-%20Pybricks.py) | [📝](More%20Robots/WACK3M/Guia.pdf) | [🎬](More%20Robots/WACK3M/Presentacion.wmv) [🎬](More%20Robots/WACK3M/Video%20-%20WACK3M-001.wmv) |
 
 </details>
 
@@ -174,8 +174,24 @@ These two models combine the EV3 set with a LEGO Technic set.
 
 | Robot | Build | Program | Guide | Videos |
 |---|:-:|:-:|:-:|:-:|
-| <a name="bot-cuckoo-clock"></a>[CUCKOO CLOCK](Robot%20Remix/CUCKOO%20CLOCK) | [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%202.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%203.pdf) | [🧩](Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.ev3) | [📝](Robot%20Remix/CUCKOO%20CLOCK/Guia.pdf) | [🎬](Robot%20Remix/CUCKOO%20CLOCK/Presentacion.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%203.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%204.mp4) |
-| <a name="bot-doodlebot"></a>[DOODLEBOT](Robot%20Remix/DOODLEBOT) | [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](Robot%20Remix/DOODLEBOT/DOODLEBOT.ev3) | [📝](Robot%20Remix/DOODLEBOT/Guia.pdf) | [🎬](Robot%20Remix/DOODLEBOT/Presentacion.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%203.mp4) |
+| <a name="bot-cuckoo-clock"></a>[CUCKOO CLOCK](Robot%20Remix/CUCKOO%20CLOCK) | [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%202.pdf) [📘](Robot%20Remix/CUCKOO%20CLOCK/Instrucciones%20de%20armado%20-%20Mision%203.pdf) | [🧩](Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.ev3) [🐍](Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK%20-%20Pybricks.py) | [📝](Robot%20Remix/CUCKOO%20CLOCK/Guia.pdf) | [🎬](Robot%20Remix/CUCKOO%20CLOCK/Presentacion.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%203.mp4) [🎬](Robot%20Remix/CUCKOO%20CLOCK/Video%20de%20la%20mision%204.mp4) |
+| <a name="bot-doodlebot"></a>[DOODLEBOT](Robot%20Remix/DOODLEBOT) | [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%201.pdf) [📘](Robot%20Remix/DOODLEBOT/Instrucciones%20de%20armado%20-%20Mision%202.pdf) | [🧩](Robot%20Remix/DOODLEBOT/DOODLEBOT.ev3) [🐍](Robot%20Remix/DOODLEBOT/DOODLEBOT%20-%20Pybricks.py) | [📝](Robot%20Remix/DOODLEBOT/Guia.pdf) | [🎬](Robot%20Remix/DOODLEBOT/Presentacion.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%201.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%202.mp4) [🎬](Robot%20Remix/DOODLEBOT/Video%20de%20la%20mision%203.mp4) |
+
+## 🐍 Pybricks versions (test)
+
+The 14 *More Robots* and *Robot Remix* models also have a [Pybricks](https://pybricks.com) version (🐍 in the tables): Python programs that do not need the LEGO software.
+
+> [!IMPORTANT]
+> **In testing.** The 13 new programs were checked in a simulator, but not yet on a real robot. DOODLEBOT is the port from [pybricks/doodlebot](../pybricks/doodlebot). Please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
+
+1. Install the Pybricks firmware on your EV3 with [code.pybricks.com](https://code.pybricks.com).
+2. Import the `.py` file and run it.
+3. Robots with several programs have a `MODE` number at the top of the file: change it to choose the program.
+
+What is different from the original programs:
+
+- Pybricks cannot play the recorded sounds, so short beeps replace them.
+- EV3MEG and MR-B3AM use the UP button of the brick, because in Pybricks the center button stops the program.
 
 ## 🚀 How to use
 
@@ -194,6 +210,7 @@ The file names are in Spanish. The guides are in English.
 | `Instrucciones de armado.pdf` | Building instructions |
 | `Instrucciones completas.pdf` | Building instructions of all the missions of a set robot |
 | `.ev3` | Original program |
+| `- Pybricks.py` | Pybricks version, in testing |
 | `Guia.pdf` | The guide of the app: mission, program, tests and tips |
 | `Presentacion` | Intro video |
 | `Video de la mision` | The robot in action |
