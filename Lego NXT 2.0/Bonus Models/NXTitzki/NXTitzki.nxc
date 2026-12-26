@@ -1,0 +1,29 @@
+// NXTitzki - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Matthias Paul Scholz
+// NXC version of the NXT-G program NXTitzki.rbt. A robot that plays basketball.
+// Ports: wheels on A and C, arms on B, ultrasonic sensor on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  SetSensorLowspeed(S3);
+
+  // Drive until something is closer than 20 cm
+  OnFwdSync(OUT_AC, 100, 0);
+  until (SensorUS(S3) < 20);
+  Off(OUT_AC);
+
+  // Move the arms in two steps, then back
+  RotateMotor(OUT_B, -100, 45);
+  Wait(500);
+  RotateMotor(OUT_B, -50, 45);
+  Wait(500);
+  RotateMotor(OUT_B, 75, 35);
+
+  // Drive away: a curve and then straight
+  OnFwdSync(OUT_AC, 100, 33);
+  Wait(2000);
+  Off(OUT_AC);
+  OnFwdSync(OUT_AC, 100, 0);
+  Wait(5000);
+  Off(OUT_AC);
+}
