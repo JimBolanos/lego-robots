@@ -2,6 +2,8 @@
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
 <p align="center"><img src="assets/banner.png" width="100%" alt="Robots LEGO MINDSTORMS: instrucciones de armado, programas y videos"></p>
 
+**Un archivo gratis de la historia de LEGO MINDSTORMS: 16 sets y 8 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
+
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
@@ -30,6 +32,18 @@
 > 🎬 **Cómo abrir los videos (`.webm`):** haz clic en el video y luego en **Download raw file**. Abre el archivo descargado con [VLC](https://www.videolan.org/vlc/) (gratis), Chrome, Edge o Firefox. En una Mac, arrástralo a la ventana del navegador o usa *Abrir con*: QuickTime Player no reproduce WebM.
 
 > Las páginas de cada set están en inglés.
+
+<a name="achievements"></a>
+
+## 🏆 Lo que hemos logrado
+
+- **16 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor y SPIKE Prime.
+- **Más de 350 PDF, 650 videos y 500 programas**, ordenados por set y por robot.
+- **Los 12 modelos bonus del NXT 2.0 juntos otra vez**, todos con instrucciones de armado. LEGO ya no los tiene en su sitio.
+- **Programas antiguos en lenguajes abiertos**: NQC para el RCX, NXC para el NXT y Pybricks para Robot Inventor. Las versiones nuevas dicen *in testing* (en prueba) hasta que corran en un robot real.
+- **Una app gratis** para Mac, Windows y Linux para recorrerlo todo, en inglés y español.
+
+Los robots pertenecen a LEGO y a los fans que los diseñaron. La página de cada set les da el crédito.
 
 <a name="app"></a>
 
