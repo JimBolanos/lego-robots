@@ -10,6 +10,8 @@ This whole archive as an app, with its own video player.
 | **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [How to install](Windows/README.md) |
 | **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [How to install](Linux/README.md) |
 
+> The home screen and the list of robots are read from this repository when the app starts, so new robots appear without a new version. The home screen comes from [`assets/home.json`](../assets/home.json).
+
 ## How to browse
 
 The app needs an internet connection: it reads its content from this repository, so new uploads show up by themselves.
