@@ -8,9 +8,11 @@
 
 > 🎬 The videos are `.webm` files: click one, **Download raw file**, and open it with [VLC](https://www.videolan.org/vlc/), Chrome, Edge or Firefox.
 
+<p align="center"><img src="Models.jpg" width="100%" alt="Models of the Droid Developer Kit with their names: L-3GO, R2-D2, Gungan Sub and Battle Droid on STAP"></p>
+
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="#bot-r2-d2"><img src="R2-D2/R2-D2%20-%20sequence%20A.png" height="120" alt="R2-D2"></a><br><a href="#bot-r2-d2"><b>R2-D2</b></a><br><sub>4 building videos</sub></td>
-<td align="center" valign="top" width="25%"><a href="#bot-microscout-droid"><img src="MicroScout%20Droid/Body.png" height="120" alt="MicroScout Droid"></a><br><a href="#bot-microscout-droid"><b>MicroScout Droid</b></a><br><sub>5 building videos</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-l-3go"><img src="L-3GO/Body.png" height="120" alt="L-3GO"></a><br><a href="#bot-l-3go"><b>L-3GO</b></a><br><sub>5 building videos</sub></td>
 <td align="center" valign="top" width="25%"><a href="#bot-frames"><img src="Frames/Frame%20V.png" height="120" alt="Frames"></a><br><a href="#bot-frames"><b>Frames</b></a><br><sub>3 building videos</sub></td>
 <td align="center" valign="top" width="25%"><a href="#bot-modules"><img src="Modules/Module%207.png" height="120" alt="Modules"></a><br><a href="#bot-modules"><b>Modules</b></a><br><sub>7 building videos</sub></td>
 </tr></table>
@@ -28,19 +30,19 @@ The R2-D2 model of the set. The CD has four building sequences.
 | <img src="R2-D2/R2-D2%20-%20sequence%20B.png" width="200" alt="R2-D2 - sequence B"> | **R2-D2 - sequence B** | [🎬](R2-D2/R2-D2%20-%20sequence%20B.webm) | [📄 PDF](R2-D2/R2-D2%20-%20sequence%20B%20-%20steps.pdf) |
 | <img src="R2-D2/R2-D2%20-%20sequence%20C.png" width="200" alt="R2-D2 - sequence C"> | **R2-D2 - sequence C** | [🎬](R2-D2/R2-D2%20-%20sequence%20C.webm) | [📄 PDF](R2-D2/R2-D2%20-%20sequence%20C%20-%20steps.pdf) |
 
-<a name="bot-microscout-droid"></a>
+<a name="bot-l-3go"></a>
 
-## MicroScout Droid
+## L-3GO
 
-A droid built around the MicroScout, with interchangeable arms and heads.
+The L-3GO Trainer Droid, built around the MicroScout, with interchangeable arms and heads.
 
 | Picture | Model | Build video | Steps |
 |:-:|---|:-:|:-:|
-| <img src="MicroScout%20Droid/Body.png" width="200" alt="Body"> | **Body** | [🎬](MicroScout%20Droid/Body.webm) | [📄 PDF](MicroScout%20Droid/Body%20-%20steps.pdf) |
-| <img src="MicroScout%20Droid/Arms%20B.png" width="200" alt="Arms B"> | **Arms B** | [🎬](MicroScout%20Droid/Arms%20B.webm) | [📄 PDF](MicroScout%20Droid/Arms%20B%20-%20steps.pdf) |
-| <img src="MicroScout%20Droid/Arms%20C.png" width="200" alt="Arms C"> | **Arms C** | [🎬](MicroScout%20Droid/Arms%20C.webm) | [📄 PDF](MicroScout%20Droid/Arms%20C%20-%20steps.pdf) |
-| <img src="MicroScout%20Droid/Head%20B.png" width="200" alt="Head B"> | **Head B** | [🎬](MicroScout%20Droid/Head%20B.webm) | [📄 PDF](MicroScout%20Droid/Head%20B%20-%20steps.pdf) |
-| <img src="MicroScout%20Droid/Head%20C.png" width="200" alt="Head C"> | **Head C** | [🎬](MicroScout%20Droid/Head%20C.webm) | [📄 PDF](MicroScout%20Droid/Head%20C%20-%20steps.pdf) |
+| <img src="L-3GO/Body.png" width="200" alt="Body"> | **Body** | [🎬](L-3GO/Body.webm) | [📄 PDF](L-3GO/Body%20-%20steps.pdf) |
+| <img src="L-3GO/Arms%20B.png" width="200" alt="Arms B"> | **Arms B** | [🎬](L-3GO/Arms%20B.webm) | [📄 PDF](L-3GO/Arms%20B%20-%20steps.pdf) |
+| <img src="L-3GO/Arms%20C.png" width="200" alt="Arms C"> | **Arms C** | [🎬](L-3GO/Arms%20C.webm) | [📄 PDF](L-3GO/Arms%20C%20-%20steps.pdf) |
+| <img src="L-3GO/Head%20B.png" width="200" alt="Head B"> | **Head B** | [🎬](L-3GO/Head%20B.webm) | [📄 PDF](L-3GO/Head%20B%20-%20steps.pdf) |
+| <img src="L-3GO/Head%20C.png" width="200" alt="Head C"> | **Head C** | [🎬](L-3GO/Head%20C.webm) | [📄 PDF](L-3GO/Head%20C%20-%20steps.pdf) |
 
 <a name="bot-frames"></a>
 
@@ -78,7 +80,7 @@ Extra models shown on the CD-ROM. These are videos of the finished models; the C
 
 <table><tr>
 <td align="center" valign="top" width="33%"><a href="Plus%20models/Battle%20Droid%20on%20STAP.webm"><img src="Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Plus%20models/Battle%20Droid%20on%20STAP.webm"><b>Battle Droid on STAP</b></a><br><sub>Plus model · video<br>Instructions by Arturo Moncada-Torres</sub></td>
-<td align="center" valign="top" width="33%"><a href="Plus%20models/Submarine.webm"><img src="Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Plus%20models/Submarine.webm"><b>Submarine</b></a><br><sub>Plus model · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Plus%20models/Gungan%20Sub.webm"><img src="Plus%20models/Gungan%20Sub.png" height="140" alt="Gungan Sub"></a><br><a href="Plus%20models/Gungan%20Sub.webm"><b>Gungan Sub</b></a><br><sub>Plus model · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Plus%20models/Piranha.webm"><img src="Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Plus%20models/Piranha.webm"><b>Piranha</b></a><br><sub>Plus model · video</sub></td>
 </tr></table>
 

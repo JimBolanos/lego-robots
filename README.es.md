@@ -45,7 +45,7 @@ R2-D2 y los droides MicroScout, con videos de armado, pasos en PDF y videos de l
 
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><img src="Lego%20Droid%20Developer%20Kit/R2-D2/R2-D2%20-%20sequence%20A.png" height="120" alt="R2-D2"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-r2-d2"><b>R2-D2</b></a><br><sub>4 videos de armado</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><img src="Lego%20Droid%20Developer%20Kit/MicroScout%20Droid/Body.png" height="120" alt="MicroScout Droid"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-microscout-droid"><b>MicroScout Droid</b></a><br><sub>5 videos de armado</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-l-3go"><img src="Lego%20Droid%20Developer%20Kit/L-3GO/Body.png" height="120" alt="L-3GO"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-l-3go"><b>L-3GO</b></a><br><sub>5 videos de armado</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-frames"><img src="Lego%20Droid%20Developer%20Kit/Frames/Frame%20V.png" height="120" alt="Frames"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-frames"><b>Frames</b></a><br><sub>3 videos de armado</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-modules"><img src="Lego%20Droid%20Developer%20Kit/Modules/Module%207.png" height="120" alt="Modules"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-modules"><b>Modules</b></a><br><sub>7 videos de armado</sub></td>
 </tr></table>
@@ -54,7 +54,7 @@ R2-D2 y los droides MicroScout, con videos de armado, pasos en PDF y videos de l
 
 <table><tr>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Battle%20Droid%20on%20STAP.png" height="140" alt="Battle Droid on STAP"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Battle Droid on STAP</b></a><br><sub>Modelo extra · video<br>Instrucciones de Arturo Moncada-Torres</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Submarine.png" height="140" alt="Submarine"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Submarine</b></a><br><sub>Modelo extra · video</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Gungan%20Sub.png" height="140" alt="Gungan Sub"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Gungan Sub</b></a><br><sub>Modelo extra · video</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><img src="Lego%20Droid%20Developer%20Kit/Plus%20models/Piranha.png" height="140" alt="Piranha"></a><br><a href="Lego%20Droid%20Developer%20Kit/README.md#bot-plus-models"><b>Piranha</b></a><br><sub>Modelo extra · video</sub></td>
 </tr></table>
 
