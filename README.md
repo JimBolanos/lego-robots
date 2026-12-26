@@ -6,7 +6,7 @@
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 18 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 19 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
 <a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
@@ -199,6 +199,7 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 </tr><tr>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-stonehenge"><img src="Lego%20NXT%202.0/Bonus%20Models/Stonehenge/Stonehenge.jpg" height="95" alt="Stonehenge"></a><br><a href="Lego%20NXT%202.0/README.md#bot-stonehenge"><b>Stonehenge</b></a><br><sub>An arm that juggles and sorts colored balls</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-segway"><img src="Lego%20NXT%202.0/Bonus%20Models/Segway/Segway.jpg" height="95" alt="Segway with Rider"></a><br><a href="Lego%20NXT%202.0/README.md#bot-segway"><b>Segway with Rider</b></a><br><sub>Keeps its balance on two wheels</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-archerfish"><img src="Lego%20NXT%202.0/Bonus%20Models/Archerfish/Archerfish.jpg" height="95" alt="Archerfish"></a><br><a href="Lego%20NXT%202.0/README.md#bot-archerfish"><b>Archerfish</b></a><br><sub>A fish that shoots balls at its prey</sub></td>
 </tr></table>
 
 <a name="nxt-10-set-8527"></a>

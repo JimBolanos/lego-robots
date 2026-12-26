@@ -89,7 +89,7 @@ Each robot is built in four stages, and each stage has its own program. Build th
 
 ## 🌟 Bonus Models
 
-LEGO published twelve bonus models made by fans for this set. Ten of them are here.
+LEGO published twelve bonus models made by fans for this set. Eleven of them are here.
 
 <table><tr>
 <td align="center" valign="top" width="25%"><a href="#bot-morph"><img src="Bonus%20Models/MORPH/MORPH.jpg" width="160" alt="M.O.R.P.H."></a><br><a href="#bot-morph"><b>M.O.R.P.H.</b></a><br><sub>A robot on tracks that moves its arms and dances</sub></td>
@@ -104,6 +104,7 @@ LEGO published twelve bonus models made by fans for this set. Ten of them are he
 </tr><tr>
 <td align="center" valign="top" width="25%"><a href="#bot-stonehenge"><img src="Bonus%20Models/Stonehenge/Stonehenge.jpg" width="160" alt="Stonehenge"></a><br><a href="#bot-stonehenge"><b>Stonehenge</b></a><br><sub>An arm that juggles and sorts colored balls</sub></td>
 <td align="center" valign="top" width="25%"><a href="#bot-segway"><img src="Bonus%20Models/Segway/Segway.jpg" width="160" alt="Segway with Rider"></a><br><a href="#bot-segway"><b>Segway with Rider</b></a><br><sub>Keeps its balance on two wheels</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-archerfish"><img src="Bonus%20Models/Archerfish/Archerfish.jpg" width="160" alt="Archerfish"></a><br><a href="#bot-archerfish"><b>Archerfish</b></a><br><sub>A fish that shoots balls at its prey</sub></td>
 </tr></table>
 
 | Robot | Designer | Build | Program |
@@ -118,13 +119,13 @@ LEGO published twelve bonus models made by fans for this set. Ten of them are he
 | <a name="bot-pinball"></a>**Pinball Machine** | Rob Torok | [📘](Bonus%20Models/Pinball/Pinball%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/Pinball/Pinball.rbtx) · [📄 NXC](Bonus%20Models/Pinball/Pinball.nxc) (in testing) · [🔊 sounds](Bonus%20Models/Pinball/Sounds) |
 | <a name="bot-stonehenge"></a>**Stonehenge** | Philippe Hurbain | [📘](Bonus%20Models/Stonehenge/Stonehenge%20-%20Instrucciones%20completas.pdf) | [🧩 Sorter, archived](https://web.archive.org/web/20170723015857/http://cache.lego.com/upload/contentTemplating/Mindstorms2History/otherfiles/downloadDEAAD8A28B956B69EA73E8F024EA7E7A.rbtx) |
 | <a name="bot-segway"></a>**Segway with Rider** | Dave Parker | [📘 his page](https://www.nxtprograms.com/NXT2/segway/steps.html) | [🧩 NXT-G](Bonus%20Models/Segway/Segway.rbt) · [🧩 Bluetooth](Bonus%20Models/Segway/SegwayBT.rbt) · [🧩 remote](Bonus%20Models/Segway/SegwayRemote.rbt) · [📄 NXC](Bonus%20Models/Segway/Segway.nxc) · [📄 NXC Bluetooth](Bonus%20Models/Segway/SegwayBT.nxc) · [📄 NXC remote](Bonus%20Models/Segway/SegwayRemote.nxc) (in testing) |
+| <a name="bot-archerfish"></a>**Archerfish** | Fay Rhodes | [📘](Bonus%20Models/Archerfish/Archerfish%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Archerfish/Archerfish.nxc) (in testing) · NXT-G blocks on page 18 of the PDF |
 
-The other two are not in the archive yet. LEGO closed the server where they were, but these links lead to the saved copies or to the designer's page:
+The last one is not in the archive yet. LEGO closed the server where it was, but these links lead to the saved copies:
 
 | Robot | Designer | Files |
 |---|---|---|
 | NXTitzki | Matthias Paul Scholz | [PDF](https://web.archive.org/web/20141107223034/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/download111381C2623B5D360DC922BA81EC19D5.pdf) · [program](https://web.archive.org/web/20170723014209/http://cache.lego.com/upload/contentTemplating/Mindstorms2News/otherfiles/download48A2C5DDA629878281BF8E439EA87C46.rbt) |
-| Archerfish | Fay Rhodes | [PDF](https://web.archive.org/web/20121209110949/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadFC2458E2E0ABF09F006AFFFA809BACB7.pdf) |
 
 ## 🚀 How to use
 

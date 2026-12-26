@@ -1,0 +1,27 @@
+// Archerfish - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Fay Rhodes
+// NXC version of the NXT-G program on page 18 of the instructions.
+// Ports: head (ball shooter) on B, tail on C, ultrasonic sensor on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Move the tail slowly from side to side
+task Tail()
+{
+  RotateMotorEx(OUT_C, 15, 30, 0, false, false);
+  while (true)
+  {
+    RotateMotorEx(OUT_C, -15, 60, 0, false, false);
+    RotateMotorEx(OUT_C, 15, 60, 0, false, false);
+  }
+}
+
+// Shoot when an "insect" is near
+task main()
+{
+  SetSensorLowspeed(S4);
+  start Tail;
+  while (true)
+  {
+    until (SensorUS(S4) < 61);     // closer than 24 inches
+    RotateMotor(OUT_B, 100, 360);  // the page does not give the turn: 1 rotation is the NXT-G default
+  }
+}
