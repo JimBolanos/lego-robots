@@ -1,0 +1,34 @@
+// Aerial Tram with Winch
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: tram motor on A, winch on C, light sensor on 3.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define LIGHT      SENSOR_3
+#define THRESHOLD  43    // the light grey beam reads above it, the black one below
+
+void hook()              // one way, pause, and back
+{
+  Off(OUT_A);
+  OnRev(OUT_C);
+  Wait(400);
+  Off(OUT_C);
+  Wait(100);
+  OnFwd(OUT_C);
+  Wait(400);
+  Off(OUT_C);
+}
+
+task main()
+{
+  SetSensor(LIGHT, SENSOR_LIGHT);
+  while (true)
+  {
+    until (LIGHT > THRESHOLD);   // light grey end of the cable
+    hook();
+    OnFwd(OUT_A);
+    until (LIGHT < THRESHOLD);   // black end of the cable
+    hook();
+    OnRev(OUT_A);
+  }
+}

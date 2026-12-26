@@ -1,0 +1,16 @@
+// Bug (Robotics Discovery Set 9735) - WaitFor
+// In testing. Motors: A and B. Feelers: left on 1, right on 2.
+// Touch a feeler to start the Bug, touch it again to stop it.
+
+task main()
+{
+  SetPower(OUT_A + OUT_B, 7);
+  while (true) {
+    until (SENSOR_1 == 1 || SENSOR_2 == 1);
+    OnFwd(OUT_A + OUT_B);
+    until (SENSOR_1 == 0 && SENSOR_2 == 0);
+    until (SENSOR_1 == 1 || SENSOR_2 == 1);
+    Off(OUT_A + OUT_B);
+    until (SENSOR_1 == 0 && SENSOR_2 == 0);
+  }
+}

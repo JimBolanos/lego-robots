@@ -1,0 +1,32 @@
+// Disc Shooter
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: turntable on A, disc track and shooter wheels on B and C,
+// light sensor on 2 (sees each disc), touch sensor on 3 (counts the turns).
+// Start with no discs on the track and six in the magazine.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+#define BRIGHT  50    // light reading when a disc passes
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  OnRev(OUT_B);
+  OnFwd(OUT_C);
+  repeat (6)                    // six discs
+  {
+    until (SENSOR_2 > BRIGHT);
+    Wait(50);
+    Toggle(OUT_A);              // aim at the other side
+    On(OUT_A);
+    repeat (5)
+    {
+      until (SENSOR_3 == 1);
+      until (SENSOR_3 == 0);
+    }
+    Off(OUT_A);
+  }
+  Wait(200);
+  Float(OUT_B + OUT_C);
+}

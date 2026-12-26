@@ -1,0 +1,89 @@
+// Plotter: writes the word LEGO
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: pneumatics (pen) on A, paper on B, pen carriage on C,
+// touch sensors on 1 (counts the carriage) and 2 (counts the paper).
+// Start with the carriage on the left, the pen up and paper between the wheels.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+// Moves are counted in clicks of the touch sensors. Negative = the other way.
+void carriage(int clicks)
+{
+  ClearSensor(SENSOR_1);
+  if (clicks > 0) OnFwd(OUT_C);
+  else { OnRev(OUT_C); clicks = -clicks; }
+  until (SENSOR_1 >= clicks);
+  Off(OUT_C);
+}
+
+void paper(int clicks)
+{
+  ClearSensor(SENSOR_2);
+  if (clicks > 0) OnFwd(OUT_B);
+  else { OnRev(OUT_B); clicks = -clicks; }
+  until (SENSOR_2 >= clicks);
+  Off(OUT_B);
+}
+
+void penDown() { OnRev(OUT_A); Wait(500); Off(OUT_A); }
+void penUp()   { OnFwd(OUT_A); Wait(500); Off(OUT_A); }
+
+sub L()
+{
+  penDown();
+  paper(22);
+  carriage(13);
+  penUp();
+  paper(-22);
+  carriage(6);
+}
+
+sub E()
+{
+  carriage(13);
+  penDown();
+  carriage(-13);
+  paper(11);
+  carriage(13);
+  carriage(-13);
+  paper(11);
+  carriage(14);
+  penUp();
+  paper(-22);
+  carriage(6);
+}
+
+sub G()
+{
+  carriage(13);
+  penDown();
+  carriage(-13);
+  paper(22);
+  carriage(13);
+  paper(-11);
+  carriage(-6);
+  penUp();
+  paper(-11);
+  carriage(12);
+}
+
+sub O()
+{
+  penDown();
+  paper(22);
+  carriage(13);
+  paper(-22);
+  carriage(-13);
+  penUp();
+  carriage(19);
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_PULSE);   // counts presses
+  SetSensor(SENSOR_2, SENSOR_PULSE);
+  L();
+  E();
+  G();
+  O();
+}

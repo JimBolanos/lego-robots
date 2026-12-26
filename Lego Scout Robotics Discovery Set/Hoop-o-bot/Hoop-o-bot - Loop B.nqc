@@ -1,0 +1,11 @@
+// Hoop-o-bot (Robotics Discovery Set 9735) - Loop B: throw the ball back
+// In testing. Motor A: wheels. Motor B: ball thrower.
+
+task main()
+{
+  while (true) {
+    OnFwd(OUT_B); Wait(100);
+    OnRev(OUT_B); Wait(100);
+    Off(OUT_B); Wait(100);
+  }
+}

@@ -1,0 +1,17 @@
+// Volume Control
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: motor on B, touch sensors on 1 and 3 (one for each way).
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  while (true)
+  {
+    if (SENSOR_1 == 1) OnFwd(OUT_B);
+    else if (SENSOR_3 == 1) OnRev(OUT_B);
+    else Off(OUT_B);
+  }
+}

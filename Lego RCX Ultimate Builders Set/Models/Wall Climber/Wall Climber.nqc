@@ -1,0 +1,26 @@
+// Wall Climber
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: motors on A and C, touch sensors on 1 (stops C) and 3 (stops A).
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  OnFwd(OUT_A);
+  Wait(100);
+  Off(OUT_A);
+  while (true)
+  {
+    On(OUT_C);
+    Wait(50);
+    until (SENSOR_1 == 1);
+    Off(OUT_C);
+    Toggle(OUT_A + OUT_C);   // the next step goes the other way
+    On(OUT_A);
+    Wait(100);
+    until (SENSOR_3 == 1);
+    Off(OUT_A);
+  }
+}

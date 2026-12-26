@@ -1,0 +1,21 @@
+// Bug (Robotics Discovery Set 9735) - Avoid
+// In testing. Motors: A and B. Feelers: left on 1, right on 2.
+// If the Bug turns to the wrong side, swap the motor wires.
+
+task main()
+{
+  SetPower(OUT_A + OUT_B, 7);
+  OnFwd(OUT_A + OUT_B);
+  while (true) {
+    if (SENSOR_1 == 1) {
+      OnRev(OUT_A + OUT_B); Wait(80);
+      OnFwd(OUT_A); Wait(60);
+      OnFwd(OUT_A + OUT_B);
+    }
+    if (SENSOR_2 == 1) {
+      OnRev(OUT_A + OUT_B); Wait(80);
+      OnFwd(OUT_B); Wait(60);
+      OnFwd(OUT_A + OUT_B);
+    }
+  }
+}

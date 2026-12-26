@@ -1,0 +1,40 @@
+// Tabletop Cleaner
+// NQC translation of the LEGO Script program of the same name.
+// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// Wiring: treads on A and C, brushes on B, table edge touch sensors on 1 and 3.
+// Needs RCX firmware 2.0. Compile with:  nqc -TRCX2
+
+task edge1()
+{
+  OnRev(OUT_A + OUT_C);   // back up
+  Wait(100);
+  OnFwd(OUT_A);           // turn
+  Wait(100);
+  OnFwd(OUT_C);           // go on
+}
+
+task edge3()
+{
+  OnRev(OUT_A + OUT_C);
+  Wait(100);
+  OnFwd(OUT_C);
+  Wait(100);
+  OnFwd(OUT_A);
+}
+
+task main()
+{
+  int old1 = 0, old3 = 0;
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  OnFwd(OUT_A + OUT_C);
+  OnRev(OUT_B);
+  while (true)
+  {
+    // A new press always starts the escape again, even in the middle of one
+    if (SENSOR_1 == 1 && old1 == 0) { stop edge3; start edge1; }
+    old1 = SENSOR_1;
+    if (SENSOR_3 == 1 && old3 == 0) { stop edge1; start edge3; }
+    old3 = SENSOR_3;
+  }
+}

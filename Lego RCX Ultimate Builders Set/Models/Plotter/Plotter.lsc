@@ -1,0 +1,233 @@
+program test {
+	
+	#include <RCX2.h>
+	#include <RCX2MLT.h>
+	#include <RCX2Sounds.h>
+	#include <RCX2Def.h>
+	var horizontalposition = 0
+	var verticalposition = 0
+	sensor touch1 on 1
+	touch1 is switch as boolean
+	event tPress_touch1EventPress when touch1.pressed
+	
+	
+	sensor touch2 on 2
+	touch2 is switch as boolean
+	event tPress_touch2EventPress when touch2.pressed
+	
+	
+	event equal_verticalpositionEventEqual when verticalposition = 220
+	
+	event equal_horizontalpositionEventEqual when horizontalposition = 130
+	
+	event equal_horizontalpositionEventEqual0 when horizontalposition = 190
+	
+	event equal_verticalpositionEventEqual0 when verticalposition = 110
+	
+	event equal_horizontalpositionEventEqual1 when horizontalposition = 60
+	
+	event equal_horizontalpositionEventEqual2 when horizontalposition = 120
+	
+	event equal_horizontalpositionEventEqual3 when horizontalposition = 140
+	
+	macro L {
+		direction [  ] [ A ]
+		on [ A  ]  for 500
+		verticalposition = 0
+		direction [ B  ] [ ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		direction [ A  ] [ ]
+		on [ A  ]  for 500
+		verticalposition = 0
+		direction [  ] [ B ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual1
+		off [ C  ] 
+	}
+	macro E {
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		direction [  ] [ A ]
+		on [ A  ]  for 500
+		horizontalposition = 0
+		direction [  ] [ C ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		verticalposition = 0
+		direction [ B  ] [ ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual0
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		horizontalposition = 0
+		direction [  ] [ C ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		verticalposition = 0
+		direction [ B  ] [ ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual0
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual3
+		off [ C  ] 
+		direction [ A  ] [ ]
+		on [ A  ]  for 500
+		verticalposition = 0
+		direction [  ] [ B ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual1
+		off [ C  ] 
+	}
+	macro G {
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		direction [  ] [ A ]
+		on [ A  ]  for 500
+		horizontalposition = 0
+		direction [  ] [ C ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		verticalposition = 0
+		direction [ B  ] [ ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		verticalposition = 0
+		direction [  ] [ B ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual0
+		off [ B  ] 
+		horizontalposition = 0
+		direction [  ] [ C ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual1
+		off [ C  ] 
+		direction [ A  ] [ ]
+		on [ A  ]  for 500
+		verticalposition = 0
+		direction [  ] [ B ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual0
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual2
+		off [ C  ] 
+	}
+	macro O {
+		direction [  ] [ A ]
+		on [ A  ]  for 500
+		verticalposition = 0
+		direction [ B  ] [ ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		verticalposition = 0
+		direction [  ] [ B ]
+		on [ B  ] 
+		wait until equal_verticalpositionEventEqual
+		off [ B  ] 
+		horizontalposition = 0
+		direction [  ] [ C ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual
+		off [ C  ] 
+		direction [ A  ] [ ]
+		on [ A  ]  for 500
+		horizontalposition = 0
+		direction [ C  ] [ ]
+		on [ C  ] 
+		wait until equal_horizontalpositionEventEqual0
+		off [ C  ] 
+	}
+	
+	main {
+		ext InterfaceType "kFreestyle"
+		rcx_ClearTimers
+		bbs_GlobalReset([A B C])
+		trigger equal_verticalpositionEventEqual
+		trigger equal_horizontalpositionEventEqual
+		trigger equal_horizontalpositionEventEqual0
+		trigger equal_verticalpositionEventEqual0
+		trigger equal_horizontalpositionEventEqual1
+		trigger equal_horizontalpositionEventEqual2
+		trigger equal_horizontalpositionEventEqual3
+		start TouchWatcher0
+		start TouchWatcher1
+		rcx_Priority( 8)
+		trigger tPress_touch1EventPress
+		trigger tPress_touch2EventPress
+		try {
+			L
+		} retry on fail
+		try {
+			E
+		} retry on fail
+		try {
+			G
+		} retry on fail
+		try {
+			O
+		} retry on fail
+	}
+	
+	
+	watcher TouchWatcher0 monitor tPress_touch1EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			horizontalposition += 10
+		} restart on fail
+	} restart on event
+	watcher TouchWatcher1 monitor tPress_touch2EventPress
+	{ 
+		rcx_Priority( 3 )
+		try {
+			verticalposition += 10
+		} restart on fail
+	} restart on event
+}

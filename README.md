@@ -3,12 +3,13 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="16%" alt="Droid Developer Kit"></a>
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="16%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="16%" alt="NXT: 8 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="16%" alt="EV3: 23 robots"></a>
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="16%" alt="Robot Inventor: 26 robots"></a>
-<a href="#spike-prime"><img src="assets/card-spike.png" width="16%" alt="SPIKE Prime: 37 lessons"></a>
+<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="13.6%" alt="Droid Developer Kit"></a>
+<a href="#scout"><img src="assets/card-scout.png" width="13.6%" alt="Scout: 2 robots"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="13.6%" alt="RCX: 12 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="13.6%" alt="NXT: 8 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="13.6%" alt="EV3: 23 robots"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="13.6%" alt="Robot Inventor: 26 robots"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="13.6%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
@@ -16,7 +17,8 @@
 | Brick | Go to |
 |---|---|
 | **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit)<br>[LEGO MINDSTORMS Star Wars Dark Side Developer Kit (9754)](#dark-side-developer-kit) |
-| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures](#rcx-expansion-sets) |
+| **Scout** | [LEGO MINDSTORMS Robotics Discovery Set (9735)](#scout) |
+| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
@@ -85,6 +87,21 @@ Three Constructopedia books with the MicroScout models, plus step-by-step AAT in
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
+<a name="scout"></a>
+
+## LEGO MINDSTORMS Robotics Discovery Set (9735)
+
+The Bug and the Hoop-o-bot of the blue Scout brick, with the original PDF books and NQC programs (in testing). **[See every model →](Lego%20Scout%20Robotics%20Discovery%20Set)**
+
+<p align="center"><a href="Lego%20Scout%20Robotics%20Discovery%20Set"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Portada.png" height="200" alt="Robotics Discovery Set 9735"></a></p>
+
+<table><tr>
+<td align="center" valign="top" width="50%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Bug/Bug.jpg" height="160" alt="Bug"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><b>Bug</b></a><br><sub>Book 1 · 2 programs</sub></td>
+<td align="center" valign="top" width="50%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Hoop-o-bot/Hoop-o-bot.jpg" height="160" alt="Hoop-o-bot"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><b>Hoop-o-bot</b></a><br><sub>Book 3 · 3 programs</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 <a name="rcx-20-set-3804"></a>
 
 ## LEGO MINDSTORMS Robotics Invention System 2.0 (3804)
@@ -136,12 +153,13 @@ The 12 challenges and programs of the Robotics Invention System 1.0 (9719), with
 
 ### RCX Plus kits (expansion sets)
 
-Add-on kits for the Robotics Invention System: Exploration Mars, RoboSports and Extreme Creatures, with their manuals, programs and videos.
+Add-on kits for the Robotics Invention System: Exploration Mars, RoboSports, Extreme Creatures and Ultimate Builders Set, with their manuals, programs and videos.
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20Exploration%20Mars/README.md"><img src="Lego%20RCX%20Exploration%20Mars/Portada.png" height="160" alt="Exploration Mars"></a><br><a href="Lego%20RCX%20Exploration%20Mars/README.md"><b>Exploration Mars</b></a><br><sub>9736 · Mission videos and programs</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20RoboSports/README.md"><img src="Lego%20RCX%20RoboSports/Portada.png" height="160" alt="RoboSports"></a><br><a href="Lego%20RCX%20RoboSports/README.md"><b>RoboSports</b></a><br><sub>9730 · 12 challenges</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><img src="Lego%20RCX%20Extreme%20Creatures/Portada.png" height="160" alt="Extreme Creatures"></a><br><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><b>Extreme Creatures</b></a><br><sub>9732 · 12 challenges</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Exploration%20Mars/README.md"><img src="Lego%20RCX%20Exploration%20Mars/Portada.png" height="160" alt="Exploration Mars"></a><br><a href="Lego%20RCX%20Exploration%20Mars/README.md"><b>Exploration Mars</b></a><br><sub>9736 · Mission videos and programs</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20RoboSports/README.md"><img src="Lego%20RCX%20RoboSports/Portada.png" height="160" alt="RoboSports"></a><br><a href="Lego%20RCX%20RoboSports/README.md"><b>RoboSports</b></a><br><sub>9730 · 12 challenges</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><img src="Lego%20RCX%20Extreme%20Creatures/Portada.png" height="160" alt="Extreme Creatures"></a><br><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><b>Extreme Creatures</b></a><br><sub>9732 · 12 challenges</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><img src="Lego%20RCX%20Ultimate%20Builders%20Set/Portada.png" height="160" alt="Ultimate Builders Set"></a><br><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><b>Ultimate Builders Set</b></a><br><sub>3800 · 7 projects, 17 modules</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -333,7 +351,7 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 | **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |
 | **EV3 Classroom** (word blocks) | EV3 | [Robots of the EV3 Education set](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
-| **NQC** | RCX, Scout | [RIS 2.0 programs](Lego%20RCX%202.0) · [RIS 1.0 challenges](Lego%20RCX%201.0#challenges-and-programs) · [RCX Plus kits](#rcx-expansion-sets) |
+| **NQC** | RCX, Scout | [RIS 2.0 programs](Lego%20RCX%202.0) · [RIS 1.0 challenges](Lego%20RCX%201.0#challenges-and-programs) · [RCX Plus kits](#rcx-expansion-sets) · [Scout Robotics Discovery Set](Lego%20Scout%20Robotics%20Discovery%20Set) |
 | **NXC** | NXT | [NXT 2.0 programs (test)](Lego%20NXT%202.0) |
 
 Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/brickcode-studio-win11), my editor for the RCX, NXT, EV3 and Powered Up hubs.
@@ -344,6 +362,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>
