@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
-<a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 2 robots"></a>
+<a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 8 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
@@ -93,13 +93,14 @@ Three Constructopedia books with the MicroScout models, plus step-by-step AAT in
 
 ## LEGO MINDSTORMS Robotics Discovery Set (9735)
 
-The Bug and the Hoop-o-bot of the blue Scout brick, with the original PDF books and NQC programs (in testing). **[See every model →](Lego%20Scout%20Robotics%20Discovery%20Set)**
+The Bug, the Intruder Alarm and the Hoop-o-bot of the blue Scout brick, with the original PDF books and NQC programs (in testing). **[See every model →](Lego%20Scout%20Robotics%20Discovery%20Set)**
 
 <p align="center"><a href="Lego%20Scout%20Robotics%20Discovery%20Set"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Portada.png" height="200" alt="Robotics Discovery Set 9735"></a></p>
 
 <table><tr>
-<td align="center" valign="top" width="50%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Bug/Bug.jpg" height="160" alt="Bug"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><b>Bug</b></a><br><sub>Book 1 · 2 programs</sub></td>
-<td align="center" valign="top" width="50%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Hoop-o-bot/Hoop-o-bot.jpg" height="160" alt="Hoop-o-bot"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><b>Hoop-o-bot</b></a><br><sub>Book 3 · 3 programs</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Bug/Bug.jpg" height="160" alt="Bug"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-bug"><b>Bug</b></a><br><sub>Book 1 · 2 programs</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-intruder-alarm"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Intruder%20Alarm/Intruder%20Alarm.jpg" height="160" alt="Intruder Alarm"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-intruder-alarm"><b>Intruder Alarm</b></a><br><sub>Book 2 · 1 program</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><img src="Lego%20Scout%20Robotics%20Discovery%20Set/Hoop-o-bot/Hoop-o-bot.jpg" height="160" alt="Hoop-o-bot"></a><br><a href="Lego%20Scout%20Robotics%20Discovery%20Set/README.md#bot-hoop-o-bot"><b>Hoop-o-bot</b></a><br><sub>Book 3 · 3 programs</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>

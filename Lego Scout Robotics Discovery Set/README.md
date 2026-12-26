@@ -6,7 +6,7 @@
 
 The set of the **Scout**, the blue brick: two motors, two touch sensors and a built-in light sensor. It works without a computer: you choose the commands with its buttons and screen.
 
-The set has three Constructopedia books. Book 1 and book 3 are here; book 2, *The Intruder Alarm*, is not in the archive yet.
+The set has three Constructopedia books, one for each robot, and an [info card with all the Scout commands (PDF)](Info%20card.pdf).
 
 <a name="bot-bug"></a>
 
@@ -22,6 +22,20 @@ A robotic insect that explores the house, avoids what its feelers touch and look
 |---|---|:-:|
 | **Avoid** | Drives forward; backs up and turns when a feeler is touched | [📄](Bug/Bug%20-%20Avoid.nqc) |
 | **WaitFor** | Touch a feeler to start, touch it again to stop | [📄](Bug/Bug%20-%20WaitFor.nqc) |
+
+<a name="bot-intruder-alarm"></a>
+
+## Intruder Alarm
+
+An alarm that watches a beam of light and launches a dart when somebody crosses it.
+
+<img src="Intruder%20Alarm/Intruder%20Alarm.jpg" width="400" alt="Intruder Alarm">
+
+**[📕 Book 2: The Alarm Book (PDF)](Intruder%20Alarm/Intruder%20Alarm%20-%20Instrucciones%20completas.pdf)**. Do not aim the launcher at people or animals.
+
+| Program | What it does | NQC |
+|---|---|:-:|
+| **WaitFor** | Waits until the light is blocked, then runs the motor and sounds the alarm | [📄](Intruder%20Alarm/Intruder%20Alarm%20-%20WaitFor.nqc) |
 
 <a name="bot-hoop-o-bot"></a>
 

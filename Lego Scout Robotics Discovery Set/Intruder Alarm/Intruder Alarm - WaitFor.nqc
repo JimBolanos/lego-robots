@@ -1,0 +1,18 @@
+// Intruder Alarm (Robotics Discovery Set 9735)
+// In testing. Motor: port A. Uses the light sensor inside the Scout.
+// Point a lamp at the Scout: when somebody blocks the light, the alarm goes off.
+
+task main()
+{
+  CalibrateSensor();
+  while (true) {
+    until (SENSOR_3 == 0);
+    OnFwd(OUT_A);
+    repeat (5) {
+      PlaySound(SOUND_FAST_UP);
+      Wait(50);
+    }
+    Off(OUT_A);
+    until (SENSOR_3 > 0);
+  }
+}
