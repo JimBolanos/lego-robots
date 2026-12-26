@@ -4,7 +4,8 @@
 <b>Robot Inventor</b> &nbsp;•&nbsp;
 <a href="../Lego%20EV3%20Home/README.md">EV3 Home</a> &nbsp;•&nbsp;
 <a href="../Lego%20EV3%20Education/README.md">EV3 Education</a> &nbsp;•&nbsp;
-<a href="../Lego%20NXT%202.0/README.md">NXT 2.0</a>
+<a href="../Lego%20NXT%202.0/README.md">NXT 2.0</a> &nbsp;•&nbsp;
+<a href="../Lego%20SPIKE%20Prime/README.md">SPIKE Prime</a>
 </p>
 
 <img src="../assets/strip-inventor.png" width="100%" alt="Robot Inventor">

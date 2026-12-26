@@ -1,0 +1,23 @@
+{
+ "_content_type_uid": "code_stack",
+ "uid": "bltf5d2a372b5bba3c6",
+ "locale": "en-us",
+ "comments": [
+  {
+   "comment": "When the Left Button on the Hub is pressed, your Driving Base will move forward and stop when it detects a perpendicular line.",
+   "_metadata": {
+    "uid": "cs25b8d45191f33a09"
+   }
+  },
+  {
+   "comment": "When the Right Button on the Hub is pressed, your Driving Base will follow a parallel line.",
+   "_metadata": {
+    "uid": "csd3007db04fda4311"
+   }
+  }
+ ],
+ "ghosted": false,
+ "product_line": "SPIKE",
+ "title": "SPIKE Competition Ready Training camp 3 Step03-Program",
+ "xml": "<xml xmlns=\"http://www.w3.org/1999/xhtml\" blockversion=\"24\" ishorizontal=\"false\" displaymonitorincludedimages=\"11\"><variables></variables><block type=\"flipperevents_whenButton\" id=\"m*MpRJ?r-e/R/F76914F\" x=\"-99\" y=\"31\"><field name=\"BUTTON\">left</field><field name=\"EVENT\">pressed</field><comment id=\"G!LyG7py;?eVayhwf:oj\" pinned=\"true\" h=\"200\" w=\"200\" x=\"393\" y=\"39.11111111111127\" minimized=\"false\">{Comment 1}</comment><next><block type=\"flippermove_setMovementPair\" id=\"~~QQ}zq(E$c*GeRU2GuN\"><value name=\"PAIR\"><shadow type=\"flippermove_movement-port-selector\" id=\"K=tQQ%@9h-W2V^2e;[Td\"><field name=\"field_flippermove_movement-port-selector\">CD</field></shadow></value><next><block type=\"flippermove_movementSpeed\" id=\"uMiG/KFWaja:e?K~~AC_\"><value name=\"SPEED\"><shadow type=\"math_number\" id=\"+A#,,7D.o?w9Q{h;:9*Q\"><field name=\"NUM\">50</field></shadow></value><next><block type=\"flippermove_startMove\" id=\"5s6c?|EE5t-!{7p9-|fw\"><value name=\"DIRECTION\"><shadow type=\"flippermove_custom-icon-direction\" id=\"E$i[i3n$kjGnvliagb5.\"><field name=\"field_flippermove_custom-icon-direction\">forward</field></shadow></value><next><block type=\"control_wait_until\" id=\"#%rI~f5{7$Kl0a9qk=ew\"><value name=\"CONDITION\"><block type=\"flippersensors_isColor\" id=\"cgOH=rDQ{}TS`O[T%aV?\"><value name=\"PORT\"><shadow type=\"flippersensors_color-sensor-selector\" id=\"yVG9R8kHhunjx]l9zVIH\"><field name=\"field_flippersensors_color-sensor-selector\">B</field></shadow></value><value name=\"VALUE\"><shadow type=\"flippersensors_color-selector\" id=\"6CQEk_JfLRjG}Q{W)f;K\"><field name=\"field_flippersensors_color-selector\">0</field></shadow></value></block></value><next><block type=\"flippermove_stopMove\" id=\"5$3j+N[svF#}4i{gB_i=\"></block></next></block></next></block></next></block></next></block></next></block><block type=\"flipperevents_whenButton\" id=\"_)1(E9nU{2,5-{dOoUXv\" x=\"-104\" y=\"412\"><field name=\"BUTTON\">right</field><field name=\"EVENT\">pressed</field><comment id=\"beqZ%q=GeRT3ViW44|K^\" pinned=\"true\" h=\"200\" w=\"200\" x=\"396\" y=\"413.6296296296291\" minimized=\"false\">{Comment 2}</comment><next><block type=\"flippermove_setMovementPair\" id=\"P+ILuA)9HgG?2f?x|;$P\"><value name=\"PAIR\"><shadow type=\"flippermove_movement-port-selector\" id=\"AywoifUSsQ/N~RnQqKBP\"><field name=\"field_flippermove_movement-port-selector\">CD</field></shadow></value><next><block type=\"flippermove_movementSpeed\" id=\"=J3*B8:l:)-_-iWPie%4\"><value name=\"SPEED\"><shadow type=\"math_number\" id=\"9eagjVpPBXQjEIrg%:?b\"><field name=\"NUM\">30</field></shadow></value><next><block type=\"control_forever\" id=\"4,{3=$Ti7$Jik7T~4c9J\"><statement name=\"SUBSTACK\"><block type=\"control_if_else\" id=\"-]yl~)V=fj!Tp^.XOBG5\"><value name=\"CONDITION\"><block type=\"flippersensors_isColor\" id=\"m_K(v0W@fj3$]^ZUOy_(\"><value name=\"PORT\"><shadow type=\"flippersensors_color-sensor-selector\" id=\"T$u,^T=$(%_40r3?Qa^8\"><field name=\"field_flippersensors_color-sensor-selector\">B</field></shadow></value><value name=\"VALUE\"><shadow type=\"flippersensors_color-selector\" id=\"^j:uTL+icm@)pm729v}P\"><field name=\"field_flippersensors_color-selector\">0</field></shadow></value></block></value><statement name=\"SUBSTACK\"><block type=\"flippermove_startSteer\" id=\"n[K,hqMB3yj58x:A0`{L\"><value name=\"STEERING\"><shadow type=\"flippermove_rotation-wheel\" id=\"WgbNj5P1OE.?.!@/Q/?!\"><field name=\"field_flippermove_rotation-wheel\">50</field></shadow></value></block></statement><statement name=\"SUBSTACK2\"><block type=\"flippermove_startSteer\" id=\"SAYBzMGw^K+1X[caYsEI\"><value name=\"STEERING\"><shadow type=\"flippermove_rotation-wheel\" id=\"wZ,1O.]?d`@yy7w~_4Pq\"><field name=\"field_flippermove_rotation-wheel\">-50</field></shadow></value></block></statement></block></statement></block></next></block></next></block></next></block></xml>"
+}

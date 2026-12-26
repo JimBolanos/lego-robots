@@ -1,0 +1,23 @@
+{
+ "_content_type_uid": "code_stack",
+ "locale": "en-us",
+ "uid": "bltfba810a295432f3a",
+ "comments": [
+  {
+   "comment": "Trace horizontally (left-right)\r\n",
+   "_metadata": {
+    "uid": "csdfd03a5a49cd7509"
+   }
+  },
+  {
+   "comment": "Trace vertically (up-down)",
+   "_metadata": {
+    "uid": "cs25b34c8022fd027f"
+   }
+  }
+ ],
+ "ghosted": false,
+ "product_line": "SPIKE",
+ "title": "SPIKE Kickstart your business Track your packages Step03-Program",
+ "xml": "<xml xmlns=\"http://www.w3.org/1999/xhtml\"> <variables><variable type=\"broadcast_msg\" id=\"Rs7!]MDY#VFRaDH;!h2a\" islocal=\"false\" iscloud=\"false\">Go!</variable></variables><block type=\"flipperevents_whenProgramStarts\" id=\"tBSMkyNNCQEoqu1lmIA7\" x=\"0\" y=\"0\"><next><block type=\"flippermotor_motorSetSpeed\" id=\"a-EX5W^CA~}1tzPq?TWk\"><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"e({|@tjD$-xlg^.;2hlK\"><field name=\"field_flippermotor_multiple-port-selector\">A</field></shadow></value><value name=\"SPEED\"><shadow type=\"math_number\" id=\"Ki|rAbY{i-@4_krw-LTN\"><field name=\"NUM\">75</field></shadow></value><next><block type=\"flippermotor_motorSetSpeed\" id=\"bnC7og3nQ!;YW@ZtJ5?*\"><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"jX@7@^}C5X,SvJ(Lrl^{\"><field name=\"field_flippermotor_multiple-port-selector\">C</field></shadow></value><value name=\"SPEED\"><shadow type=\"math_number\" id=\"+H|wp:V|73q4/X%]aG0J\"><field name=\"NUM\">75</field></shadow></value><next><block type=\"flippermotor_motorTurnForDirection\" id=\"Ni[b^K?QG/F4vD^QfZ8`\"><field name=\"UNIT\">seconds</field><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"9qR*{IpYbkbDGV}0O/Pm\"><field name=\"field_flippermotor_multiple-port-selector\">A</field></shadow></value><value name=\"DIRECTION\"><shadow type=\"flippermotor_custom-icon-direction\" id=\"1F;RxGv49{X!y_t11Pn[\"><field name=\"field_flippermotor_custom-icon-direction\">clockwise</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"}9[jFM[=TCU0[aUJQVJI\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"control_wait\" id=\"xonfqz1U@$[(`OQA?K;@\"><value name=\"DURATION\"><shadow type=\"math_positive_number\" id=\"9}7ce0OY:(BV/[(3{m{;\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"event_broadcast\" id=\"=bsM$T}[=v25%ii=o)|E\"><value name=\"BROADCAST_INPUT\"><shadow type=\"event_broadcast_menu\" id=\"nS{gut=qpFr{7*!3)B^l\"><field name=\"BROADCAST_OPTION\" id=\"Rs7!]MDY#VFRaDH;!h2a\" variabletype=\"broadcast_msg\">Go!</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block><block type=\"event_whenbroadcastreceived\" id=\"`ySkL8kj=|JW;Hul}{Bf\" x=\"0\" y=\"368\"><field name=\"BROADCAST_OPTION\" id=\"Rs7!]MDY#VFRaDH;!h2a\" variabletype=\"broadcast_msg\">Go!</field><next><block type=\"flippermotor_motorTurnForDirection\" id=\"lqpM+JZBIFmfHv(V+M~=\"><field name=\"UNIT\">degrees</field><comment id=\"C[mKshx_2,N`Q1ura,s,\" pinned=\"true\" h=\"105\" w=\"374\" x=\"601\" y=\"331\" minimized=\"false\">{Comment 1}</comment><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"f-Se|U+paDB8@M-wNn]s\"><field name=\"field_flippermotor_multiple-port-selector\">C</field></shadow></value><value name=\"DIRECTION\"><shadow type=\"flippermotor_custom-icon-direction\" id=\"nm_`dX`#g}|^S6*H@,=k\"><field name=\"field_flippermotor_custom-icon-direction\">clockwise</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"~A~+!=[|/:P)]b`Nnv-H\"><field name=\"NUM\">425</field></shadow></value><next><block type=\"flippermotor_motorTurnForDirection\" id=\"|E9[b$Gp}SK-f#`_2ge%\"><field name=\"UNIT\">degrees</field><comment id=\"%2;{m#Z=ElCYf+.mZ/2R\" pinned=\"true\" h=\"114\" w=\"375\" x=\"602\" y=\"485\" minimized=\"false\">{Comment 2}</comment><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"@yeTu@@~MSjAJuOy!._E\"><field name=\"field_flippermotor_multiple-port-selector\">A</field></shadow></value><value name=\"DIRECTION\"><shadow type=\"flippermotor_custom-icon-direction\" id=\"7#aPsz#|{d6dVZ`7q:gn\"><field name=\"field_flippermotor_custom-icon-direction\">counterclockwise</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"*{]:Prw@*@fjUsUw+uD8\"><field name=\"NUM\">360</field></shadow></value></block></next></block></next></block></xml> "
+}

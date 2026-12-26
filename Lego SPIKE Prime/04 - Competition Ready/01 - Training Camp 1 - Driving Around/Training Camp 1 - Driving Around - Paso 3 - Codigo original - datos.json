@@ -1,0 +1,41 @@
+{
+ "_content_type_uid": "code_stack",
+ "uid": "blt8e0fceed496d7a03",
+ "locale": "en-us",
+ "comments": [
+  {
+   "comment": "This stack defines the parameters of your Driving Base.",
+   "_metadata": {
+    "uid": "csa3582b2c58762f23"
+   }
+  },
+  {
+   "comment": "When the program starts, your Driving Base should turn 90 degrees using the Gyro Sensor in the Hub.",
+   "_metadata": {
+    "uid": "cs3089e5dc77a1fce6"
+   }
+  },
+  {
+   "comment": "When the Left Button on the Hub is pressed, your Driving Base should move forward and backward.",
+   "_metadata": {
+    "uid": "cs32c857aceff0e46f"
+   }
+  },
+  {
+   "comment": "\r\nWhen the Right Button on the Hub is pressed, your Driving Base should move in a circular motion.",
+   "_metadata": {
+    "uid": "cs66603a178eb8fe7f"
+   }
+  },
+  {
+   "comment": "You can also create 3 separate programs and download them in different memory positions on your Hub. That way you can play them individually.",
+   "_metadata": {
+    "uid": "cse1c0f8c2601e0af8"
+   }
+  }
+ ],
+ "ghosted": false,
+ "product_line": "SPIKE",
+ "title": "SPIKE Competition Ready Training camp 1 Step03-Program",
+ "xml": "<xml xmlns=\"http://www.w3.org/1999/xhtml\" blockversion=\"24\" ishorizontal=\"false\" displaymonitorincludedimages=\"\"><variables></variables><block type=\"flipperevents_whenProgramStarts\" id=\"~Du=MM/y*8,X}n2%GiZ*\" x=\"0\" y=\"0\"><comment id=\"}INai/TL5p]S,:pyxFM$\" pinned=\"true\" h=\"202\" w=\"299\" x=\"593\" y=\"6\" minimized=\"false\">{Comment 1}</comment><next><block type=\"flippermove_setMovementPair\" id=\"du5BtdfcS7H3]c+D@Ur?\"><value name=\"PAIR\"><shadow type=\"flippermove_movement-port-selector\" id=\"LsmwpGaFEw14WR6R5+Sw\"><field name=\"field_flippermove_movement-port-selector\">CD</field></shadow></value><next><block type=\"flippermove_movementSpeed\" id=\"Ts:sh$1=+u4,$kL#O,g|\"><value name=\"SPEED\"><shadow type=\"math_number\" id=\"iL]l2{pqpte`CiM6hnKq\"><field name=\"NUM\">50</field></shadow></value><next><block type=\"flippermove_setDistance\" id=\"?[=v50_-W+oy)(;ke8?T\"><field name=\"UNIT\">cm</field><value name=\"DISTANCE\"><shadow type=\"math_number\" id=\"SzR^3=0B2Z{,)2fhHz@E\"><field name=\"NUM\">17.5</field></shadow></value></block></next></block></next></block></next></block><block type=\"flipperevents_whenProgramStarts\" id=\".;}cGM|q]eRW{]FlIJ+G\" x=\"0\" y=\"272\"><comment id=\"CDGnQV~PS8Pmt8pWThHj\" pinned=\"true\" h=\"201\" w=\"306\" x=\"594\" y=\"278\" minimized=\"false\">{Comment 2}</comment><next><block type=\"control_wait\" id=\"lkD.JnQ1#wZiH[?)~q=`\"><value name=\"DURATION\"><shadow type=\"math_positive_number\" id=\"@YOLs#HZa80=wp:e,@GO\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"flippersensors_resetYaw\" id=\"K~En0V;aoXQ-B-etl`it\"><next><block type=\"flippermove_startSteer\" id=\"PfxD~wGm}VL];q(Z:(|B\"><value name=\"STEERING\"><shadow type=\"flippermove_rotation-wheel\" id=\",ZqRm^Pue!^F8;t8lIsb\"><field name=\"field_flippermove_rotation-wheel\">100</field></shadow></value><next><block type=\"control_wait_until\" id=\"9e%XE+m=QzBUfxo^[=W;\"><value name=\"CONDITION\"><block type=\"operator_gt\" id=\"HHi+_l*c@P**NO=8[qZ|\"><value name=\"OPERAND1\"><shadow id=\"}omn(8i@q0sF@v-J:P=Q\" type=\"text\"><field name=\"TEXT\"></field></shadow><block type=\"flippersensors_orientationAxis\" id=\"e;og=zQm,nBhN?%AM+bx\"><field name=\"AXIS\">yaw</field></block></value><value name=\"OPERAND2\"><shadow type=\"text\" id=\"?plWpY!(Fu|VZ*D:tZ}t\"><field name=\"TEXT\">89</field></shadow></value></block></value><next><block type=\"flippermove_stopMove\" id=\"CnH15gu/S/nDtNkp=3({\"></block></next></block></next></block></next></block></next></block></next></block><block type=\"flipperevents_whenButton\" id=\"#gQ0]JT(*r2mVB$2%oL)\" x=\"0\" y=\"656\"><field name=\"BUTTON\">left</field><field name=\"EVENT\">pressed</field><comment id=\"Fjb7HsT?)4Y=sgn.@Jh0\" pinned=\"true\" h=\"200\" w=\"307\" x=\"595\" y=\"660\" minimized=\"false\">{Comment 3}</comment><next><block type=\"control_wait\" id=\"],`$[e2FEmeuJD~y!8(T\"><value name=\"DURATION\"><shadow type=\"math_positive_number\" id=\"+rGDUSTTpLsh:jTo65zW\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"flippermove_move\" id=\"[[;Kpj-HEn)TwEo4qAut\"><field name=\"UNIT\">cm</field><value name=\"DIRECTION\"><shadow type=\"flippermove_custom-icon-direction\" id=\"ya(qQ`:to=.HiOp}4Fpl\"><field name=\"field_flippermove_custom-icon-direction\">forward</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"XKvvRs`-?FMhaemC}yuz\"><field name=\"NUM\">20</field></shadow></value><next><block type=\"flippermove_move\" id=\"xbW{yw/@ilg79?M=a+8d\"><field name=\"UNIT\">cm</field><value name=\"DIRECTION\"><shadow type=\"flippermove_custom-icon-direction\" id=\"iN81Jr_IkDaMf5xHHOdDT\"><field name=\"field_flippermove_custom-icon-direction\">back</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"/jLMaFRQ?xcuE4_Z90ML\"><field name=\"NUM\">20</field></shadow></value></block></next></block></next></block></next></block><block type=\"flipperevents_whenButton\" id=\"LL4b?i}LsM|ME8L!pPPh\" x=\"5\" y=\"914\"><field name=\"BUTTON\">right</field><field name=\"EVENT\">pressed</field><comment id=\"Q|FB+7Z}R#/LZ[lbE,h/\" pinned=\"true\" h=\"182\" w=\"310\" x=\"596\" y=\"973.074074074074\" minimized=\"false\">\n{Comment 4}</comment><next><block type=\"control_wait\" id=\"D,[b*QL~KJR,)x=kMNy?\"><value name=\"DURATION\"><shadow type=\"math_positive_number\" id=\"fWrO@+Db-hx_:+xr{i|I\"><field name=\"NUM\">1</field></shadow></value><next><block type=\"flippermove_steer\" id=\")L:=i7~$H]p%lK}J*lhD\"><field name=\"UNIT\">rotations</field><value name=\"STEERING\"><shadow type=\"flippermove_rotation-wheel\" id=\"r800yQfQ+j5kMx]xc:@Z\"><field name=\"field_flippermove_rotation-wheel\">-40</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"G]t/s`7vm[=RfMguL{-@\"><field name=\"NUM\">20</field></shadow></value></block></next></block></next></block></xml>"
+}

@@ -4,7 +4,8 @@
 <a href="../Lego%20Robot%20Inventor/README.md">Robot Inventor</a> &nbsp;•&nbsp;
 <a href="../Lego%20EV3%20Home/README.md">EV3 Home</a> &nbsp;•&nbsp;
 <a href="../Lego%20EV3%20Education/README.md">EV3 Education</a> &nbsp;•&nbsp;
-<b>NXT 2.0</b>
+<b>NXT 2.0</b> &nbsp;•&nbsp;
+<a href="../Lego%20SPIKE%20Prime/README.md">SPIKE Prime</a>
 </p>
 
 <img src="../assets/strip-nxt.png" width="100%" alt="NXT 2.0">

@@ -2,10 +2,11 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="24%" alt="Robot Inventor: 26 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="24%" alt="EV3: 23 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="24%" alt="NXT: 4 robots"></a>
-<a href="#rcx"><img src="assets/card-rcx.png" width="24%" alt="RCX: coming soon"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="19%" alt="Robot Inventor: 26 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="19%" alt="EV3: 23 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="19%" alt="NXT: 4 robots"></a>
+<a href="#rcx"><img src="assets/card-rcx.png" width="19%" alt="RCX: coming soon"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="19%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
@@ -16,6 +17,7 @@
 | **EV3** | [Home set](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set](#ev3-education-set) |
 | **NXT** | [NXT 2.0 set](#nxt) |
 | **RCX** | Coming soon |
+| **SPIKE Prime** | [Units](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 ## Robot Inventor
@@ -155,12 +157,34 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 
 Coming soon.
 
+## SPIKE Prime
+
+<a href="Lego%20SPIKE%20Prime"><img src="assets/strip-spike.png" width="100%" alt="SPIKE Prime"></a>
+
+The 37 lessons of the LEGO Education SPIKE Prime set, with building videos, programs, guides and videos. Click a unit to see its models. **[See every lesson →](Lego%20SPIKE%20Prime)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#invention-squad"><img src="Lego%20SPIKE%20Prime/01%20-%20Invention%20Squad/Invention%20Squad.png" height="130" alt="Invention Squad"></a><br><a href="Lego%20SPIKE%20Prime/README.md#invention-squad"><b>Invention Squad</b></a><br><sub>5 lessons</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#kickstart-a-business"><img src="Lego%20SPIKE%20Prime/02%20-%20Kickstart%20a%20Business/Kickstart%20a%20Business.png" height="130" alt="Kickstart a Business"></a><br><a href="Lego%20SPIKE%20Prime/README.md#kickstart-a-business"><b>Kickstart a Business</b></a><br><sub>6 lessons</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#life-hacks"><img src="Lego%20SPIKE%20Prime/03%20-%20Life%20Hacks/Life%20Hacks.png" height="130" alt="Life Hacks"></a><br><a href="Lego%20SPIKE%20Prime/README.md#life-hacks"><b>Life Hacks</b></a><br><sub>7 lessons</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><img src="Lego%20SPIKE%20Prime/04%20-%20Competition%20Ready/Competition%20Ready.png" height="130" alt="Competition Ready"></a><br><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><b>Competition Ready</b></a><br><sub>8 lessons</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><img src="Lego%20SPIKE%20Prime/05%20-%20Training%20Trackers/Training%20Trackers.png" height="130" alt="Training Trackers"></a><br><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><b>Training Trackers</b></a><br><sub>6 lessons</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><img src="Lego%20SPIKE%20Prime/06%20-%20Supplementary%20Lessons/Supplementary%20Lessons.png" height="130" alt="Supplementary Lessons"></a><br><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><b>Supplementary Lessons</b></a><br><sub>5 lessons</sub></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 ## Find by language
 
 | Language | Hardware | Projects |
 |---|---|---|
 | **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
+| **SPIKE App 3** (word blocks) | SPIKE Prime | [Lessons of the SPIKE Prime set](Lego%20SPIKE%20Prime) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |
 | **EV3 Classroom** (word blocks) | EV3 | [Robots of the EV3 Education set](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
@@ -173,6 +197,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

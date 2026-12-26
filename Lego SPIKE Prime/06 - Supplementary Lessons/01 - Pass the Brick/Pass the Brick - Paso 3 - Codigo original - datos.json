@@ -1,0 +1,29 @@
+{
+ "_content_type_uid": "code_stack",
+ "locale": "en",
+ "uid": "blt8840f58c24a33ab9",
+ "comments": [
+  {
+   "comment": "This stack will make the hand open once to start.",
+   "_metadata": {
+    "uid": "csac7ff4a6387db882"
+   }
+  },
+  {
+   "comment": "This stack will make the hand close when you’re pressing the Left Button on the Hub.",
+   "_metadata": {
+    "uid": "cs0c2602c664a29cdc"
+   }
+  },
+  {
+   "comment": "This stack will make the hand open when you release the Left Button on the Hub ... but it’s missing a block after this one. You have to add it!",
+   "_metadata": {
+    "uid": "cs792acb70efbd0db5"
+   }
+  }
+ ],
+ "ghosted": false,
+ "product_line": "SPIKE",
+ "title": "SPIKE Extra resources Pass the Brick Step03-Program",
+ "xml": "<xml xmlns=\"http://www.w3.org/1999/xhtml\" blockversion=\"22\" ishorizontal=\"false\" displaymonitorincludedimages=\"11\"><variables></variables><block type=\"flipperevents_whenProgramStarts\" id=\"J0XNSkUBYXhBYe2cUOit\" x=\"0\" y=\"0\"><comment id=\"rgnR,GTD?=iAkkx`jak7\" pinned=\"true\" h=\"127.4074096679687\" w=\"274.073974609375\" x=\"518\" y=\"6.518518518518519\" minimized=\"false\">{Comment 1}</comment><next><block type=\"flippermotor_motorTurnForDirection\" id=\"3WW+Y+^?+F??r??V)7Xo\"><field name=\"UNIT\">seconds</field><value name=\"PORT\"><shadow type=\"flippermotor_multiple-port-selector\" id=\"$p;x6Ld{,Ce((.SOf)Fx\"><field name=\"field_flippermotor_multiple-port-selector\">F</field></shadow></value><value name=\"DIRECTION\"><shadow type=\"flippermotor_custom-icon-direction\" id=\"5hn|Rvk+us8X3E_qg7#!\"><field name=\"field_flippermotor_custom-icon-direction\">clockwise</field></shadow></value><value name=\"VALUE\"><shadow type=\"math_number\" id=\"3sP_/}/`gF)xYV)fPR~I\"><field name=\"NUM\">0.2</field></shadow></value></block></next></block><block type=\"flipperevents_whenButton\" id=\")gkz{QartQhY$G*]L6tH\" x=\"0\" y=\"197\"><field name=\"BUTTON\">left</field><field name=\"EVENT\">pressed</field><comment id=\"Nb?hBHy8m~fTs~=2w=+:\" pinned=\"true\" h=\"125.9259033203125\" w=\"284.4444580078125\" x=\"519\" y=\"202.07407407407408\" minimized=\"false\">{Comment 2}</comment><next><block type=\"flippermoremotor_motorStartPower\" id=\"-Cs3m0UXErZE_gnO;M5i\"><value name=\"PORT\"><shadow type=\"flippermoremotor_multiple-port-selector\" id=\"o^UH$YSsT}Y#%;iq+i_z\"><field name=\"field_flippermoremotor_multiple-port-selector\">F</field></shadow></value><value name=\"POWER\"><shadow type=\"math_number\" id=\"V,Vq^:k]2@xjMzh!sIP|\"><field name=\"NUM\">-100</field></shadow></value></block></next></block><block type=\"flipperevents_whenButton\" id=\"BSWwYLSF9,F}8ca`^:e;\" x=\"0\" y=\"387\"><field name=\"BUTTON\">left</field><field name=\"EVENT\">released</field><comment id=\"7Hgc^j@l]N6+hUVWS!rx\" pinned=\"true\" h=\"136.2962646484375\" w=\"271.111083984375\" x=\"525\" y=\"394.66666666666663\" minimized=\"false\">{Comment 3}</comment></block></xml>"
+}
