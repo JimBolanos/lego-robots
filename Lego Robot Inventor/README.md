@@ -1,3 +1,14 @@
+<!-- menu -->
+<p align="center">
+<a href="../README.md"><b>⌂ All robots</b></a> &nbsp;•&nbsp;
+<b>Robot Inventor</b> &nbsp;•&nbsp;
+<a href="../Lego%20EV3%20Home/README.md">EV3 Home</a> &nbsp;•&nbsp;
+<a href="../Lego%20EV3%20Education/README.md">EV3 Education</a> &nbsp;•&nbsp;
+<a href="../Lego%20NXT%202.0/README.md">NXT 2.0</a>
+</p>
+
+<img src="../assets/strip-inventor.png" width="100%" alt="Robot Inventor">
+
 # 🤖 Lego Robot Inventor
 
 The robots of the **LEGO® MINDSTORMS® Robot Inventor (51515)** set and the community models, with their videos, building instructions and programs.

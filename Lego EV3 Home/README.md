@@ -1,3 +1,14 @@
+<!-- menu -->
+<p align="center">
+<a href="../README.md"><b>⌂ All robots</b></a> &nbsp;•&nbsp;
+<a href="../Lego%20Robot%20Inventor/README.md">Robot Inventor</a> &nbsp;•&nbsp;
+<b>EV3 Home</b> &nbsp;•&nbsp;
+<a href="../Lego%20EV3%20Education/README.md">EV3 Education</a> &nbsp;•&nbsp;
+<a href="../Lego%20NXT%202.0/README.md">NXT 2.0</a>
+</p>
+
+<img src="../assets/strip-ev3.png" width="100%" alt="EV3 Home">
+
 # 🤖 Lego EV3 Home
 
 The robots of the **LEGO® MINDSTORMS® EV3 (31313)** set, plus the *More Robots* and *Robot Remix* models of its original app (EV3 Home Edition, the LabVIEW version): building instructions, programs, guides and videos.

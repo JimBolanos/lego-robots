@@ -1,0 +1,7 @@
+Puppy
+
+Interact with this charming robot. Pet it, feed it, and experience its reactions!
+
+It uses the Color Sensor, Touch Sensor, and advanced programming to control its behaviors.
+
+Building steps: 132

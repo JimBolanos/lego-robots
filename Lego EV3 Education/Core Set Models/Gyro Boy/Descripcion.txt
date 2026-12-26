@@ -1,0 +1,7 @@
+Gyro Boy
+
+This robot with an attitude not only reacts to colors and objects, but it also balances itself while moving around!
+
+It takes advantage of all the EV3 motors and sensors as well as advanced programming to control its behaviors.
+
+Building steps: 118

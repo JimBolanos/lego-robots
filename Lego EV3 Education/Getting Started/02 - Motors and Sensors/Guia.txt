@@ -1,0 +1,25 @@
+Motors and Sensors
+
+1. Let’s try some inputs and outputs!
+   You’re going to control a Large Motor, a Touch Sensor, and a Color Sensor.
+
+2. Connect a Large Motor to Port D.
+   Download and run this program. What happens?
+
+3. Did it rotate?
+   Confirm that your motor has turned one rotation before stopping.
+
+4. Connect a Touch Sensor to Port 1.
+   Download and run this program. What happens when you press the Touch Sensor?
+
+5. Did it detect your press?
+   Confirm that the Large Motor has turned one rotation after you’ve pressed the Touch Sensor.
+
+6. Connect a Color Sensor to Port 4.
+   Download and run this program. What happens when you place a green brick in front of the Color Sensor?
+
+7. Did it detect the green brick?
+   Confirm that the Large Motor has turned one rotation after the Color Sensor has detected the green brick.
+
+8. You’re in control!
+   What’s next? Take a peek at the next activity.

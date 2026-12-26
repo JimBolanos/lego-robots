@@ -1,0 +1,13 @@
+Hello World
+
+1. This is the EV3 Brick.
+   You’re going to create a small program for it. Ready?
+
+2. Prepare your EV3 Brick.
+   Remove the back cover and insert the EV3 Rechargeable Battery. Save the cover. You’ll need it if you ever decide to use AA batteries instead.
+
+3. Turn on your EV3 Brick.
+   Press the Center Button to power on your EV3 Brick.
+
+7. Hello world!
+   What's next? Take a peek at the next activity.

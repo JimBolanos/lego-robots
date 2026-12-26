@@ -1,0 +1,16 @@
+Get Moving - Driving Base
+
+1. Let’s get moving!
+   You’re going to build a Driving Base and make it move. Here we go!
+
+2. Build the Driving Base.
+   It uses two Large Motors to move around. Let’s build it!
+
+3. Try it out!
+   Download and run this program. What happens?
+
+4. Your turn!
+   Change the values of each block’s parameters and see what happens.
+
+5. Congratulations!
+   You’re ready to move on to the next steps! Have a look at the unit plans to see what’s coming next.

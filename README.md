@@ -1,17 +1,32 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="LEGO Robots by Jim Bolanos"></p>
+<a name="lego-mindstorms-robots"></a>
+<p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#-robot-inventor-set"><b>🤖 Robot Inventor set</b></a> &nbsp;•&nbsp;
-<a href="#-community-models"><b>🌍 Community models</b></a> &nbsp;•&nbsp;
-<a href="#-ev3-home-set"><b>🐍 EV3 Home set</b></a> &nbsp;•&nbsp;
-<a href="#-nxt-20-set"><b>🐊 NXT 2.0 set</b></a> &nbsp;•&nbsp;
-<a href="#-find-by-language"><b>💻 By language</b></a> &nbsp;•&nbsp;
-<a href="#-license"><b>📄 License</b></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="24%" alt="Robot Inventor: 26 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="24%" alt="EV3: 23 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="24%" alt="NXT: 4 robots"></a>
+<a href="#rcx"><img src="assets/card-rcx.png" width="24%" alt="RCX: coming soon"></a>
 </p>
 
-LEGO MINDSTORMS robots with their building instructions, programs and videos. **Click a photo to open the robot.**
+**Click a brick to jump to its robots, then click a photo to open the robot.**
 
-## 🤖 Robot Inventor set
+| Brick | Go to |
+|---|---|
+| **Robot Inventor** | [Set robots](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **EV3** | [Home set](#ev3-home-set) · [More Robots and Robot Remix](#ev3-more-robots-and-robot-remix) · [Education set](#ev3-education-set) |
+| **NXT** | [NXT 2.0 set](#nxt) |
+| **RCX** | Coming soon |
+| **All** | [Find by language](#find-by-language) · [License](#license) |
+
+## Robot Inventor
+
+<a href="Lego%20Robot%20Inventor"><img src="assets/strip-inventor.png" width="100%" alt="Robot Inventor"></a>
+
+> 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
+
+> 🧱 **New: [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) of all the programs, ready to test.** They do not need the LEGO app. They have not been tried on real robots yet, so please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
+
+### Robot Inventor: set robots
 
 The five robots of set 51515, with videos, building instructions and programs. **[See every activity →](Lego%20Robot%20Inventor)**
 
@@ -23,13 +38,9 @@ The five robots of set 51515, with videos, building instructions and programs. *
 <td align="center" valign="top" width="20%"><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><img src="Lego%20Robot%20Inventor/imagenes/MA001A.jpg" height="95" alt="M.V.P."></a><br><a href="Lego%20Robot%20Inventor/Robots%20del%20set/M.V.P"><b>M.V.P.</b></a><br><sub>8 activities</sub></td>
 </tr></table>
 
-> 🎬 The videos are in **WebM** format (`.webm`). Download them and open them in a web browser or a video player such as VLC.
+### Robot Inventor: community models
 
-> 🧱 **New: [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) of all the programs, ready to test.** They do not need the LEGO app. They have not been tried on real robots yet, so please [report what fails](https://github.com/JimBolanos/lego-robots/issues).
-
-## 🌍 Community models
-
-21 fan models from the Robot Inventor app, with videos, building instructions and programs. **[See the full guide →](Lego%20Robot%20Inventor/README.md#-community-models)**
+21 fan models from the Robot Inventor app. **[See the full guide →](Lego%20Robot%20Inventor/README.md#-community-models)**
 
 <table>
 <tr>
@@ -65,9 +76,15 @@ The five robots of set 51515, with videos, building instructions and programs. *
 </tr>
 </table>
 
-## 🐍 EV3 Home set
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
-The five robots of set 31313, plus the bonus models of its app, with PDF building instructions, programs, guides and videos. **[See every mission →](Lego%20EV3%20Home)**
+## EV3
+
+<a href="Lego%20EV3%20Home"><img src="assets/strip-ev3.png" width="100%" alt="EV3"></a>
+
+### EV3: Home set
+
+The five robots of set 31313, with PDF building instructions, EV3-G programs, guides and videos. **[See every mission →](Lego%20EV3%20Home)**
 
 <table>
 <tr>
@@ -79,7 +96,9 @@ The five robots of set 31313, plus the bonus models of its app, with PDF buildin
 </tr>
 </table>
 
-**[More Robots](Lego%20EV3%20Home/README.md#-more-robots)** and **[Robot Remix](Lego%20EV3%20Home/README.md#-robot-remix)**
+### EV3: More Robots and Robot Remix
+
+The bonus models of the EV3 Home app: 12 *More Robots* by fans and 2 *Robot Remix*. **[See the files →](Lego%20EV3%20Home/README.md#-more-robots)**
 
 <table>
 <tr>
@@ -104,7 +123,22 @@ The five robots of set 31313, plus the bonus models of its app, with PDF buildin
 </tr>
 </table>
 
-## 🐊 NXT 2.0 set
+### EV3: Education set
+
+The four models of the Education core set (45544), with building videos and EV3 Classroom programs. **[See the files and first lessons →](Lego%20EV3%20Education)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy/Gyro%20Boy.png" height="95" alt="Gyro Boy"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Gyro%20Boy"><b>Gyro Boy</b></a><br><sub>Balances on two wheels and reacts to colors and objects</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Color%20Sorter"><b>Color Sorter</b></a><br><sub>Scans colored objects and puts each one in its place</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Puppy"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Puppy/Puppy.png" height="95" alt="Puppy"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Puppy"><b>Puppy</b></a><br><sub>A pet you can feed and play with</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" height="95" alt="Robot Arm H25"></a><br><a href="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+## NXT
+
+<a href="Lego%20NXT%202.0"><img src="assets/strip-nxt.png" width="100%" alt="NXT"></a>
 
 The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
 
@@ -115,21 +149,30 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
 </tr></table>
 
-## 💻 Find by language
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
+## RCX
+
+Coming soon.
+
+## Find by language
 
 | Language | Hardware | Projects |
 |---|---|---|
 | **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |
+| **EV3 Classroom** (word blocks) | EV3 | [Robots of the EV3 Education set](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
 | **NQC** | RCX, Scout | No projects yet |
 | **NXC** | NXT | No projects yet |
 
-## 📄 License
+Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/brickcode-studio-win11), my editor for the RCX, NXT, EV3 and Powered Up hubs.
+
+## License
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

@@ -1,0 +1,7 @@
+Robot Arm H25
+
+Pick up objects from specific locations and deliver them to other places!
+
+It uses the Color Sensor and Touch Sensor to control its movements.
+
+Building steps: 108

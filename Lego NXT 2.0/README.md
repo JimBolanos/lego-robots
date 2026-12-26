@@ -1,3 +1,14 @@
+<!-- menu -->
+<p align="center">
+<a href="../README.md"><b>⌂ All robots</b></a> &nbsp;•&nbsp;
+<a href="../Lego%20Robot%20Inventor/README.md">Robot Inventor</a> &nbsp;•&nbsp;
+<a href="../Lego%20EV3%20Home/README.md">EV3 Home</a> &nbsp;•&nbsp;
+<a href="../Lego%20EV3%20Education/README.md">EV3 Education</a> &nbsp;•&nbsp;
+<b>NXT 2.0</b>
+</p>
+
+<img src="../assets/strip-nxt.png" width="100%" alt="NXT 2.0">
+
 # 🤖 Lego NXT 2.0
 
 The four official robots of the **LEGO® MINDSTORMS® NXT 2.0 (8547)** set, taken from its app: building instructions, programs and guides.

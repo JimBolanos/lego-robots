@@ -1,0 +1,7 @@
+Color Sorter
+
+Scan and load colored objects and let the Color Sorter place them in the right area!
+
+It uses the Touch Sensor, Color Sensor, and motors to control its movements.
+
+Building steps: 114
