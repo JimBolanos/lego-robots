@@ -1,6 +1,6 @@
 // NXTitzki - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Matthias Paul Scholz
 // NXC version of the NXT-G program NXTitzki.rbt. A robot that plays basketball.
-// Ports: wheels on A and C, arms on B, ultrasonic sensor on 3.
+// Ports: tracks on A and C, arms on B, ultrasonic sensor on 3.
 // STATUS: IN TESTING. Not yet run on a robot.
 
 task main()
