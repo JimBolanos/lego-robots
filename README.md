@@ -1,22 +1,15 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="LEGO Robots by Jim Bolanos"></p>
 
 <p align="center">
-<a href="#-my-robots"><b>🦾 My robots</b></a> &nbsp;•&nbsp;
 <a href="#-robot-inventor-set"><b>🤖 Robot Inventor set</b></a> &nbsp;•&nbsp;
 <a href="#-community-models"><b>🌍 Community models</b></a> &nbsp;•&nbsp;
+<a href="#-ev3-home-set"><b>🐍 EV3 Home set</b></a> &nbsp;•&nbsp;
 <a href="#-nxt-20-set"><b>🐊 NXT 2.0 set</b></a> &nbsp;•&nbsp;
 <a href="#-find-by-language"><b>💻 By language</b></a> &nbsp;•&nbsp;
 <a href="#-license"><b>📄 License</b></a>
 </p>
 
-My LEGO Mindstorms robots and the code that runs them. **Click a photo to open the robot.**
-
-## 🦾 My robots
-
-<table><tr>
-<td align="center" valign="top" width="50%"><a href="pybricks/robot-arm-h25"><img src="pybricks/robot-arm-h25/photos/robot.jpg" height="190" alt="Robot Arm H25 v2"></a><br><a href="pybricks/robot-arm-h25"><b>Robot Arm H25 v2</b></a><br><sub>EV3 · Pybricks<br>Picks up an object and drops it in the middle</sub></td>
-<td align="center" valign="top" width="50%"><a href="pybricks/doodlebot"><img src="pybricks/doodlebot/photos/robot.png" height="190" alt="Doodlebot"></a><br><a href="pybricks/doodlebot"><b>Doodlebot</b></a><br><sub>EV3 · Pybricks<br>Draws a face and shapes with a pen</sub></td>
-</tr></table>
+LEGO MINDSTORMS robots with their building instructions, programs and videos. **Click a photo to open the robot.**
 
 ## 🤖 Robot Inventor set
 
@@ -72,6 +65,45 @@ The five robots of set 51515, with videos, building instructions and programs. *
 </tr>
 </table>
 
+## 🐍 EV3 Home set
+
+The five robots of set 31313, plus the bonus models of its app, with PDF building instructions, programs, guides and videos. **[See every mission →](Lego%20EV3%20Home)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R/TRACK3R.png" height="85" alt="TRACK3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/TRACK3R"><b>TRACK3R</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R/SPIK3R.png" height="85" alt="SPIK3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/SPIK3R"><b>SPIK3R</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM"><img src="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM/EV3RSTORM.png" height="85" alt="EV3RSTORM"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/EV3RSTORM"><b>EV3RSTORM</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR"><img src="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR/R3PTAR.png" height="85" alt="R3PTAR"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/R3PTAR"><b>R3PTAR</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R"><img src="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R/GRIPP3R.png" height="85" alt="GRIPP3R"></a><br><a href="Lego%20EV3%20Home/Robots%20del%20set/GRIPP3R"><b>GRIPP3R</b></a></td>
+</tr>
+</table>
+
+**[More Robots](Lego%20EV3%20Home/README.md#-more-robots)** and **[Robot Remix](Lego%20EV3%20Home/README.md#-robot-remix)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/BANNER%20PRINT3R"><img src="Lego%20EV3%20Home/imagenes/BANNER%20PRINT3R.jpg" height="70" alt="BANNER PRINT3R"></a><br><a href="Lego%20EV3%20Home/More%20Robots/BANNER%20PRINT3R"><b>BANNER PRINT3R</b></a><br><sub>by Ralph Hempel</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/BOBB3E"><img src="Lego%20EV3%20Home/imagenes/BOBB3E.jpg" height="70" alt="BOBB3E"></a><br><a href="Lego%20EV3%20Home/More%20Robots/BOBB3E"><b>BOBB3E</b></a><br><sub>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/DINOR3X"><img src="Lego%20EV3%20Home/imagenes/DINOR3X.jpg" height="70" alt="DINOR3X"></a><br><a href="Lego%20EV3%20Home/More%20Robots/DINOR3X"><b>DINOR3X</b></a><br><sub>by Lasse S. Lauesen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EL3CTRIC%20GUITAR"><img src="Lego%20EV3%20Home/imagenes/EL3CTRIC%20GUITAR.jpg" height="70" alt="EL3CTRIC GUITAR"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EL3CTRIC%20GUITAR"><b>EL3CTRIC GUITAR</b></a><br><sub>by Daniele Benedettelli</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3D4"><img src="Lego%20EV3%20Home/imagenes/EV3D4.jpg" height="70" alt="EV3D4"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3D4"><b>EV3D4</b></a><br><sub>by Vassilis Chryssanthakopoulos</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3GAME"><img src="Lego%20EV3%20Home/imagenes/EV3GAME.jpg" height="70" alt="EV3GAME"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3GAME"><b>EV3GAME</b></a><br><sub>by Ricardo Oliveira</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/EV3MEG"><img src="Lego%20EV3%20Home/imagenes/EV3MEG.jpg" height="70" alt="EV3MEG"></a><br><a href="Lego%20EV3%20Home/More%20Robots/EV3MEG"><b>EV3MEG</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/KRAZ3"><img src="Lego%20EV3%20Home/imagenes/KRAZ3.jpg" height="70" alt="KRAZ3"></a><br><a href="Lego%20EV3%20Home/More%20Robots/KRAZ3"><b>KRAZ3</b></a><br><sub>by Marc-André Bazergui</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/MR-B3AM"><img src="Lego%20EV3%20Home/imagenes/MR-B3AM.jpg" height="70" alt="MR-B3AM"></a><br><a href="Lego%20EV3%20Home/More%20Robots/MR-B3AM"><b>MR-B3AM</b></a><br><sub>by Kenneth R. Madsen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/RAC3%20TRUCK"><img src="Lego%20EV3%20Home/imagenes/RAC3%20TRUCK.jpg" height="70" alt="RAC3 TRUCK"></a><br><a href="Lego%20EV3%20Home/More%20Robots/RAC3%20TRUCK"><b>RAC3 TRUCK</b></a><br><sub>by Laurens Valk</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/ROBODOZ3R"><img src="Lego%20EV3%20Home/imagenes/ROBODOZ3R.jpg" height="70" alt="ROBODOZ3R"></a><br><a href="Lego%20EV3%20Home/More%20Robots/ROBODOZ3R"><b>ROBODOZ3R</b></a><br><sub>by Mark Crosbie</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/More%20Robots/WACK3M"><img src="Lego%20EV3%20Home/imagenes/WACK3M.jpg" height="70" alt="WACK3M"></a><br><a href="Lego%20EV3%20Home/More%20Robots/WACK3M"><b>WACK3M</b></a><br><sub>by Martyn Boogaarts</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK"><img src="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK/CUCKOO%20CLOCK.png" height="70" alt="CUCKOO CLOCK"></a><br><a href="Lego%20EV3%20Home/Robot%20Remix/CUCKOO%20CLOCK"><b>CUCKOO CLOCK</b></a><br><sub>+ LEGO Technic 42052</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT"><img src="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT/DOODLEBOT.png" height="70" alt="DOODLEBOT"></a><br><a href="Lego%20EV3%20Home/Robot%20Remix/DOODLEBOT"><b>DOODLEBOT</b></a><br><sub>+ LEGO Technic 42069</sub></td>
+</tr>
+</table>
+
 ## 🐊 NXT 2.0 set
 
 The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
@@ -89,6 +121,7 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 |---|---|---|
 | **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
+| **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
 | **NQC** | RCX, Scout | No projects yet |
 | **NXC** | NXT | No projects yet |
@@ -97,6 +130,6 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

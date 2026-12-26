@@ -1,0 +1,2 @@
+EV3MEG is a small helper robot that can drive and follow a black line on a light surface.
+It uses a smart fuzzy logic to drive.

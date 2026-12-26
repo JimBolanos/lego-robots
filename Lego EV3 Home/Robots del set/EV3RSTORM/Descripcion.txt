@@ -1,0 +1,1 @@
+EV3RSTORM moves around on tracked skates and can attack with his Spinning Tri-blade or Blasting Bazooka. He can detect objects, follow the Infrared Beacon and receive commands remotely.

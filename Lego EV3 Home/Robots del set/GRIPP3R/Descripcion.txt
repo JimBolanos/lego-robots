@@ -1,0 +1,1 @@
+GRIPP3R is a strong robot that can lift and carry heavy things with its Grasping Grippers. Control it remotely to make it pick up what you want!

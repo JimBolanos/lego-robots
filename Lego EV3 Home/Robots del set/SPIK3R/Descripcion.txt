@@ -1,0 +1,1 @@
+SPIK3R is a complex robot that crawls and turns to search for targets. It can attack with its Crushing Claws, or shoot with its Lightning Tail.

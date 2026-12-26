@@ -1,0 +1,15 @@
+WACK3M, is a game of speed.
+
+Random disks will pop up and it is your task to slam them back down with the hammer or your hand (don't break the machine).
+
+
+
+Start with the left disk unit and the hammer, with a small test program you can allready slam away.
+
+Second build the middle and right disk unit, and attach the EV3 brick.
+
+Last add the sensors; IR for detecting the hammer; touch for starting the game.
+
+
+
+Are you ready for a game ?

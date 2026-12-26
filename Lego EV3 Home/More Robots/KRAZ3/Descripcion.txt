@@ -1,0 +1,2 @@
+Meet KRAZ3 ! A little companion robot that wiggles his head when he finds color spots on the mission pad
+Built his little crazy bug friend to control him around and create your own interaction.
