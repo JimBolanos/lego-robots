@@ -14,7 +14,7 @@
 
 The four official robots of the **LEGO® MINDSTORMS® NXT 2.0 (8547)** set, taken from its app: building instructions, programs and guides.
 
-**4 robots · 16 stages · 435 building steps · 5 bonus models**
+**4 robots · 16 stages · 435 building steps · 8 bonus models**
 
 [Robots](#-robots) · [Bonus Models](#-bonus-models) · [How to use](#-how-to-use) · [Credits](#-credits)
 
@@ -89,14 +89,18 @@ Each robot is built in four stages, and each stage has its own program. Build th
 
 ## 🌟 Bonus Models
 
-LEGO published twelve bonus models made by fans for this set. Five of them are here.
+LEGO published twelve bonus models made by fans for this set. Eight of them are here.
 
 <table><tr>
-<td align="center" valign="top" width="20%"><a href="#bot-morph"><img src="Bonus%20Models/MORPH/MORPH.jpg" width="160" alt="M.O.R.P.H."></a><br><a href="#bot-morph"><b>M.O.R.P.H.</b></a><br><sub>A robot on tracks that moves its arms and dances</sub></td>
-<td align="center" valign="top" width="20%"><a href="#bot-manty"><img src="Bonus%20Models/Manty/Manty.jpg" width="160" alt="Manty"></a><br><a href="#bot-manty"><b>Manty</b></a><br><sub>A praying mantis</sub></td>
-<td align="center" valign="top" width="20%"><a href="#bot-tripod"><img src="Bonus%20Models/Tripod/Tripod.jpg" width="160" alt="Tripod"></a><br><a href="#bot-tripod"><b>Tripod</b></a><br><sub>A walking machine with three legs</sub></td>
-<td align="center" valign="top" width="20%"><a href="#bot-mindcuber"><img src="Bonus%20Models/MindCuber/MindCuber.jpg" width="160" alt="MindCuber"></a><br><a href="#bot-mindcuber"><b>MindCuber</b></a><br><sub>Solves the Rubik's Cube</sub></td>
-<td align="center" valign="top" width="20%"><a href="#bot-cpc"><img src="Bonus%20Models/CPC/CPC.jpg" width="160" alt="Color Programmable Car"></a><br><a href="#bot-cpc"><b>Color Programmable Car</b></a><br><sub>A car you drive by dropping colored balls into it</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-morph"><img src="Bonus%20Models/MORPH/MORPH.jpg" width="160" alt="M.O.R.P.H."></a><br><a href="#bot-morph"><b>M.O.R.P.H.</b></a><br><sub>A robot on tracks that moves its arms and dances</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-manty"><img src="Bonus%20Models/Manty/Manty.jpg" width="160" alt="Manty"></a><br><a href="#bot-manty"><b>Manty</b></a><br><sub>A praying mantis</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-tripod"><img src="Bonus%20Models/Tripod/Tripod.jpg" width="160" alt="Tripod"></a><br><a href="#bot-tripod"><b>Tripod</b></a><br><sub>A walking machine with three legs</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-mindcuber"><img src="Bonus%20Models/MindCuber/MindCuber.jpg" width="160" alt="MindCuber"></a><br><a href="#bot-mindcuber"><b>MindCuber</b></a><br><sub>Solves the Rubik's Cube</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="25%"><a href="#bot-cpc"><img src="Bonus%20Models/CPC/CPC.jpg" width="160" alt="Color Programmable Car"></a><br><a href="#bot-cpc"><b>Color Programmable Car</b></a><br><sub>A car you drive by dropping colored balls into it</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-llama"><img src="Bonus%20Models/Llama/Llama.jpg" width="160" alt="Llama"></a><br><a href="#bot-llama"><b>Llama</b></a><br><sub>Spits balls when you get close</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-lotto-bot"><img src="Bonus%20Models/Lotto%20Bot/Lotto%20Bot.jpg" width="160" alt="Lotto Bot"></a><br><a href="#bot-lotto-bot"><b>Lotto Bot</b></a><br><sub>A lottery machine on tracks</sub></td>
+<td align="center" valign="top" width="25%"><a href="#bot-pinball"><img src="Bonus%20Models/Pinball/Pinball.jpg" width="160" alt="Pinball Machine"></a><br><a href="#bot-pinball"><b>Pinball Machine</b></a><br><sub>A pinball table that counts your points</sub></td>
 </tr></table>
 
 | Robot | Designer | Build | Program |
@@ -106,18 +110,18 @@ LEGO published twelve bonus models made by fans for this set. Five of them are h
 | <a name="bot-tripod"></a>**Tripod** | Daniele Benedettelli | [📘](Bonus%20Models/Tripod/Tripod%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Tripod/Tripod.nxc) (compile with optimization level 0) |
 | <a name="bot-mindcuber"></a>**MindCuber** | David Gilday | [📘](Bonus%20Models/MindCuber/MindCuber%20-%20Instrucciones%20completas.pdf) | [💾 v2.0 ready to download](Bonus%20Models/MindCuber/MindCuber%20v2.0.rxe) · [📄 NXC v2.2](Bonus%20Models/MindCuber/MindCuber%20v2.2/MindCuber.nxc) |
 | <a name="bot-cpc"></a>**Color Programmable Car** | Mike Brandl | [🧱 LDD model](Bonus%20Models/CPC/CPC.lxf) · [📘 PDF, archived](https://web.archive.org/web/20141107215822/http://cache.lego.com/Media/Download/Mindstorms2BuildingInstructions/otherfiles/download034937980B5ED9EF17F5FD4E85AFA8F9/ColorProgrammableCar_PDF.pdf) | [🧩 hard floor](Bonus%20Models/CPC/CPC%20-%20hard%20floor.rbtx) · [🧩 soft floor](Bonus%20Models/CPC/CPC%20-%20soft%20floor.rbtx) |
+| <a name="bot-llama"></a>**Llama** | Fay Rhodes | [📘](Bonus%20Models/Llama/Llama%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Llama/Llama.nxc) (in testing) · NXT-G blocks on page 19 of the PDF |
+| <a name="bot-lotto-bot"></a>**Lotto Bot** | Eric Steenstra | [📘](Bonus%20Models/Lotto%20Bot/Lotto%20Bot%20-%20Instrucciones%20completas.pdf) | Not found yet |
+| <a name="bot-pinball"></a>**Pinball Machine** | Rob Torok | [📘 PDF, archived](https://web.archive.org/web/20160910214624/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadE965D0A56299A042181EF8274F0393B8.pdf) | [🧩 NXT-G](Bonus%20Models/Pinball/Pinball.rbtx) |
 
-The other seven are not in the archive yet. LEGO closed the server where they were, but these links lead to the saved copies or to the designer's page:
+The other four are not in the archive yet. LEGO closed the server where they were, but these links lead to the saved copies or to the designer's page:
 
 | Robot | Designer | Files |
 |---|---|---|
-| Llama | Fay Rhodes | [PDF](https://web.archive.org/web/20121209082136/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadD335F1965B2CC49F320EA0FEEBD596E4.pdf) |
 | Stonehenge | Philippe Hurbain | [PDF](https://web.archive.org/web/20170517060622/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadA2F1DD4F7A8814FA79CFC157C74764F4.pdf) · [program Sorter](https://web.archive.org/web/20170723015857/http://cache.lego.com/upload/contentTemplating/Mindstorms2History/otherfiles/downloadDEAAD8A28B956B69EA73E8F024EA7E7A.rbtx) |
 | Segway with Rider | Dave Parker | [his page](https://www.nxtprograms.com/NXT2/segway/index.html) |
 | NXTitzki | Matthias Paul Scholz | [PDF](https://web.archive.org/web/20141107223034/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/download111381C2623B5D360DC922BA81EC19D5.pdf) · [program](https://web.archive.org/web/20170723014209/http://cache.lego.com/upload/contentTemplating/Mindstorms2News/otherfiles/download48A2C5DDA629878281BF8E439EA87C46.rbt) |
 | Archerfish | Fay Rhodes | [PDF](https://web.archive.org/web/20121209110949/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadFC2458E2E0ABF09F006AFFFA809BACB7.pdf) |
-| Pinball Machine | Rob Torok | [PDF](https://web.archive.org/web/20160910214624/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/downloadE965D0A56299A042181EF8274F0393B8.pdf) · [program](https://web.archive.org/web/20121209072529/http://cache.lego.com/upload/contentTemplating/Mindstorms2BuildingInstructions/otherfiles/download522F8159E903F960F3B112AF16D66C16.zip) |
-| Lotto Bot | Eric Steenstra | [PDF](https://web.archive.org/web/20141107215825/http://cache.lego.com/Media/Download/Mindstorms2BuildingInstructions/otherfiles/download1B7D59ABF94F6FC99590BED2FF3AC1BA/BonusModel12Lottobot_PDF.pdf) |
 
 ## 🚀 How to use
 
@@ -146,7 +150,7 @@ The file names are in Spanish. The guides are in English.
 
 ## 🙌 Credits
 
-- The bonus models belong to their designers: Kirk Backstrom, Laurens Valk ([Robot Square](https://robotsquare.com/2012/03/03/tutorial-official-bonus-models/), where the pictures come from), Daniele Benedettelli ([page](https://robotics.benedettelli.com/tripod/), program under the GPL), David Gilday ([mindcuber.com](https://mindcuber.com), for non-commercial use) and Mike Brandl ([page](https://lego.brandls.info/roboter/2010/legrob-cpc.htm)).
+- The bonus models belong to their designers: Kirk Backstrom, Laurens Valk ([Robot Square](https://robotsquare.com/2012/03/03/tutorial-official-bonus-models/), where the pictures come from), Daniele Benedettelli ([page](https://robotics.benedettelli.com/tripod/), program under the GPL), David Gilday ([mindcuber.com](https://mindcuber.com), for non-commercial use) Fay Rhodes, Eric Steenstra, Rob Torok and Mike Brandl ([page](https://lego.brandls.info/roboter/2010/legrob-cpc.htm)).
 - The robots, images, texts and programs come from the LEGO MINDSTORMS NXT 2.0 software and belong to The LEGO Group.
 - The MIT license of this repository does **not** cover the contents of this folder.
 

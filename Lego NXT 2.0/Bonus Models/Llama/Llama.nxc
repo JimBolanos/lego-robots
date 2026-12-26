@@ -1,0 +1,16 @@
+// Llama - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Fay Rhodes
+// NXC version of the NXT-G program on page 19 of the instructions.
+// Ports: ball shooter on A, ultrasonic sensor on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  SetSensorLowspeed(IN_4);
+  while (true)
+  {
+    Wait(1000);
+    until (SensorUS(IN_4) < 30);   // closer than 12 inches
+    OnRev(OUT_A, 100);  Wait(500);  Off(OUT_A);
+    OnFwd(OUT_A, 75);   Wait(500);  Off(OUT_A);
+  }
+}
