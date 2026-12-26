@@ -6,7 +6,7 @@
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 8 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 13 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
 <a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
@@ -182,6 +182,16 @@ The four robots of set 8547, with PDF building instructions, programs and guides
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-color-sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/README.md#bot-color-sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/README.md#bot-robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
 <td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/README.md#bot-alpha-rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/README.md#bot-alpha-rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
+</tr></table>
+
+**Bonus models** made by fans for this set. **[See the files →](Lego%20NXT%202.0/README.md#-bonus-models)**
+
+<table><tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20NXT%202.0/README.md#bot-morph"><img src="Lego%20NXT%202.0/Bonus%20Models/MORPH/MORPH.jpg" height="95" alt="M.O.R.P.H."></a><br><a href="Lego%20NXT%202.0/README.md#bot-morph"><b>M.O.R.P.H.</b></a><br><sub>A robot on tracks that moves its arms and dances</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20NXT%202.0/README.md#bot-manty"><img src="Lego%20NXT%202.0/Bonus%20Models/Manty/Manty.jpg" height="95" alt="Manty"></a><br><a href="Lego%20NXT%202.0/README.md#bot-manty"><b>Manty</b></a><br><sub>A praying mantis</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20NXT%202.0/README.md#bot-tripod"><img src="Lego%20NXT%202.0/Bonus%20Models/Tripod/Tripod.jpg" height="95" alt="Tripod"></a><br><a href="Lego%20NXT%202.0/README.md#bot-tripod"><b>Tripod</b></a><br><sub>A walking machine with three legs</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20NXT%202.0/README.md#bot-mindcuber"><img src="Lego%20NXT%202.0/Bonus%20Models/MindCuber/MindCuber.jpg" height="95" alt="MindCuber"></a><br><a href="Lego%20NXT%202.0/README.md#bot-mindcuber"><b>MindCuber</b></a><br><sub>Solves the Rubik's Cube</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20NXT%202.0/README.md#bot-cpc"><img src="Lego%20NXT%202.0/Bonus%20Models/CPC/CPC.jpg" height="95" alt="Color Programmable Car"></a><br><a href="Lego%20NXT%202.0/README.md#bot-cpc"><b>Color Programmable Car</b></a><br><sub>A car you drive by dropping colored balls into it</sub></td>
 </tr></table>
 
 <a name="nxt-10-set-8527"></a>
