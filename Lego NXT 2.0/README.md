@@ -114,7 +114,7 @@ LEGO published twelve bonus models made by fans for this set. All twelve are her
 | <a name="bot-manty"></a>**Manty** | Laurens Valk | [📘](Bonus%20Models/Manty/Manty%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/Manty/Manty.rbtx) · [📄 NXC](Bonus%20Models/Manty/Manty.nxc) (in testing) |
 | <a name="bot-tripod"></a>**Tripod** | Daniele Benedettelli | [📘](Bonus%20Models/Tripod/Tripod%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Tripod/Tripod.nxc) (compile with optimization level 0) |
 | <a name="bot-mindcuber"></a>**MindCuber** | David Gilday | [📘](Bonus%20Models/MindCuber/MindCuber%20-%20Instrucciones%20completas.pdf) | [💾 v2.0 ready to download](Bonus%20Models/MindCuber/MindCuber%20v2.0.rxe) · [📄 NXC v2.2](Bonus%20Models/MindCuber/MindCuber%20v2.2/MindCuber.nxc) |
-| <a name="bot-cpc"></a>**Color Programmable Car** | Mike Brandl | [🧱 LDD model](Bonus%20Models/CPC/CPC.lxf) · [📘 PDF, archived](https://web.archive.org/web/20141107215822/http://cache.lego.com/Media/Download/Mindstorms2BuildingInstructions/otherfiles/download034937980B5ED9EF17F5FD4E85AFA8F9/ColorProgrammableCar_PDF.pdf) | [🧩 hard floor](Bonus%20Models/CPC/CPC%20-%20hard%20floor.rbtx) · [🧩 soft floor](Bonus%20Models/CPC/CPC%20-%20soft%20floor.rbtx) · [📄 NXC hard floor](Bonus%20Models/CPC/CPC%20hard.nxc) · [📄 NXC soft floor](Bonus%20Models/CPC/CPC%20soft.nxc) (in testing) |
+| <a name="bot-cpc"></a>**Color Programmable Car** | Mike Brandl | [📘](Bonus%20Models/CPC/CPC%20-%20Instrucciones%20completas.pdf) · [🧱 LDD model](Bonus%20Models/CPC/CPC.lxf) | [🧩 hard floor](Bonus%20Models/CPC/CPC%20-%20hard%20floor.rbtx) · [🧩 soft floor](Bonus%20Models/CPC/CPC%20-%20soft%20floor.rbtx) · [📄 NXC hard floor](Bonus%20Models/CPC/CPC%20hard.nxc) · [📄 NXC soft floor](Bonus%20Models/CPC/CPC%20soft.nxc) (in testing) |
 | <a name="bot-llama"></a>**Llama** | Fay Rhodes | [📘](Bonus%20Models/Llama/Llama%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Llama/Llama.nxc) (in testing) · NXT-G blocks on page 19 of the PDF |
 | <a name="bot-lotto-bot"></a>**Lotto Bot** | Eric Steenstra | [📘](Bonus%20Models/Lotto%20Bot/Lotto%20Bot%20-%20Instrucciones%20completas.pdf) | Not found yet |
 | <a name="bot-pinball"></a>**Pinball Machine** | Rob Torok | [📘](Bonus%20Models/Pinball/Pinball%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/Pinball/Pinball.rbtx) · [📄 NXC](Bonus%20Models/Pinball/Pinball.nxc) (in testing) · [🔊 sounds](Bonus%20Models/Pinball/Sounds) |
@@ -123,7 +123,7 @@ LEGO published twelve bonus models made by fans for this set. All twelve are her
 | <a name="bot-archerfish"></a>**Archerfish** | Fay Rhodes | [📘](Bonus%20Models/Archerfish/Archerfish%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Archerfish/Archerfish.nxc) (in testing) · NXT-G blocks on page 18 of the PDF |
 | <a name="bot-nxtitzki"></a>**NXTitzki** | Matthias Paul Scholz | [📘](Bonus%20Models/NXTitzki/NXTitzki%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/NXTitzki/NXTitzki.rbt) · [📄 NXC](Bonus%20Models/NXTitzki/NXTitzki.nxc) (in testing) |
 
-The links that say *archived* lead to saved copies, because LEGO closed the server where the files were.
+The link that says *archived* leads to a saved copy, because LEGO closed the server where the file was.
 
 ## 🚀 How to use
 
