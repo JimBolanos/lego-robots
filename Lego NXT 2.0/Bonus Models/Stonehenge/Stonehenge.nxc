@@ -1,0 +1,100 @@
+// Stonehenge - bonus model for LEGO MINDSTORMS NXT 2.0 (8547), by Philippe Hurbain
+// NXC version of the NXT-G program Stonehenge.rbtx (color sorter).
+// Ports: turn on A, arm up and down on B, gripper on C, color sensor on 1.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+#define HOME   1
+#define PICK   2
+#define SENSOR 5
+
+// Position of the nine places around the arm, in degrees of motor A
+const int angle[] = {0, -5, -60, -89, -130, -152, -174, -207, -245, -300};
+
+int yellow = 3;   // next free place for a yellow ball
+int green = 6;    // next free place for a green ball
+
+// Wait until a motor stops moving
+void WaitStop(byte port, int time, int limit)
+{
+  long a, b;
+  do
+  {
+    a = MotorRotationCount(port);
+    Wait(time);
+    b = MotorRotationCount(port);
+  } while (abs(b - a) >= limit);
+}
+
+// Move to the end stop and call that place zero
+void Restore(byte port, int power)
+{
+  OnFwd(port, power);
+  WaitStop(port, 200, 2);
+  Off(port);
+  Wait(300);
+  ResetRotationCount(port);
+}
+
+void Goto(byte port, int power, long position)
+{
+  long d = position - MotorRotationCount(port);
+  if (d < 0) RotateMotor(port, -power, abs(d));
+  if (d > 0) RotateMotor(port, power, d);
+}
+
+// Arm up, turn to a place, arm down
+void MoveArm(int place)
+{
+  Goto(OUT_B, 40, -10);
+  Goto(OUT_A, 60, angle[place]);
+  Off(OUT_A);
+  Wait(500);
+  RotateMotorEx(OUT_B, -40, 30, 0, false, false);
+  WaitStop(OUT_B, 200, 2);
+}
+
+// Close the gripper until it holds the ball
+void Grip()
+{
+  OnFwd(OUT_C, 20);
+  WaitStop(OUT_C, 100, 3);
+  Off(OUT_C);
+}
+
+task main()
+{
+  int color, place;
+
+  // Color lamp test
+  SetSensorColorRed(S1);   Wait(500);
+  SetSensorColorGreen(S1); Wait(500);
+  SetSensorColorBlue(S1);  Wait(500);
+  SetSensorColorFull(S1);
+
+  Restore(OUT_B, 40);
+  Restore(OUT_C, -20);
+  Restore(OUT_A, 50);
+
+  repeat (8)
+  {
+    MoveArm(PICK);
+    Grip();
+    MoveArm(SENSOR);
+    color = Sensor(S1);
+    NumOut(12, 48, color);
+    PlayTone(440, 100);
+    Wait(100);
+
+    switch (color)
+    {
+      case INPUT_BLUECOLOR:   place = 9; break;
+      case INPUT_GREENCOLOR:  place = green;  green++;  break;
+      case INPUT_YELLOWCOLOR: place = yellow; yellow++; break;
+      case INPUT_REDCOLOR:    place = 8; break;
+      default:                place = HOME;
+    }
+    MoveArm(place);
+    Goto(OUT_C, 40, 130);   // open the gripper
+  }
+  MoveArm(HOME);
+}

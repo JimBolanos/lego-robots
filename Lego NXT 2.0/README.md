@@ -118,12 +118,10 @@ LEGO published twelve bonus models made by fans for this set. All twelve are her
 | <a name="bot-llama"></a>**Llama** | Fay Rhodes | [📘](Bonus%20Models/Llama/Llama%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Llama/Llama.nxc) (in testing) · NXT-G blocks on page 19 of the PDF |
 | <a name="bot-lotto-bot"></a>**Lotto Bot** | Eric Steenstra | [📘](Bonus%20Models/Lotto%20Bot/Lotto%20Bot%20-%20Instrucciones%20completas.pdf) | Not found yet |
 | <a name="bot-pinball"></a>**Pinball Machine** | Rob Torok | [📘](Bonus%20Models/Pinball/Pinball%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/Pinball/Pinball.rbtx) · [📄 NXC](Bonus%20Models/Pinball/Pinball.nxc) (in testing) · [🔊 sounds](Bonus%20Models/Pinball/Sounds) |
-| <a name="bot-stonehenge"></a>**Stonehenge** | Philippe Hurbain | [📘](Bonus%20Models/Stonehenge/Stonehenge%20-%20Instrucciones%20completas.pdf) | [🧩 Sorter, archived](https://web.archive.org/web/20170723015857/http://cache.lego.com/upload/contentTemplating/Mindstorms2History/otherfiles/downloadDEAAD8A28B956B69EA73E8F024EA7E7A.rbtx) |
-| <a name="bot-segway"></a>**Segway with Rider** | Dave Parker | [📘 his page](https://www.nxtprograms.com/NXT2/segway/steps.html) | [🧩 NXT-G](Bonus%20Models/Segway/Segway.rbt) · [🧩 Bluetooth](Bonus%20Models/Segway/SegwayBT.rbt) · [🧩 remote](Bonus%20Models/Segway/SegwayRemote.rbt) · [📄 NXC](Bonus%20Models/Segway/Segway.nxc) · [📄 NXC Bluetooth](Bonus%20Models/Segway/SegwayBT.nxc) · [📄 NXC remote](Bonus%20Models/Segway/SegwayRemote.nxc) (in testing) |
+| <a name="bot-stonehenge"></a>**Stonehenge** | Philippe Hurbain | [📘](Bonus%20Models/Stonehenge/Stonehenge%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/Stonehenge/Stonehenge.rbtx) · [📄 NXC](Bonus%20Models/Stonehenge/Stonehenge.nxc) (in testing) |
+| <a name="bot-segway"></a>**Segway with Rider** | Dave Parker | [📘](Bonus%20Models/Segway/Segway%20-%20Instrucciones%20completas.pdf) · [his page](https://www.nxtprograms.com/NXT2/segway/steps.html) | [🧩 NXT-G](Bonus%20Models/Segway/Segway.rbt) · [🧩 Bluetooth](Bonus%20Models/Segway/SegwayBT.rbt) · [🧩 remote](Bonus%20Models/Segway/SegwayRemote.rbt) · [📄 NXC](Bonus%20Models/Segway/Segway.nxc) · [📄 NXC Bluetooth](Bonus%20Models/Segway/SegwayBT.nxc) · [📄 NXC remote](Bonus%20Models/Segway/SegwayRemote.nxc) (in testing) |
 | <a name="bot-archerfish"></a>**Archerfish** | Fay Rhodes | [📘](Bonus%20Models/Archerfish/Archerfish%20-%20Instrucciones%20completas.pdf) | [📄 NXC](Bonus%20Models/Archerfish/Archerfish.nxc) (in testing) · NXT-G blocks on page 18 of the PDF |
 | <a name="bot-nxtitzki"></a>**NXTitzki** | Matthias Paul Scholz | [📘](Bonus%20Models/NXTitzki/NXTitzki%20-%20Instrucciones%20completas.pdf) | [🧩 NXT-G](Bonus%20Models/NXTitzki/NXTitzki.rbt) · [📄 NXC](Bonus%20Models/NXTitzki/NXTitzki.nxc) (in testing) |
-
-The link that says *archived* leads to a saved copy, because LEGO closed the server where the file was.
 
 ## 🚀 How to use
 
