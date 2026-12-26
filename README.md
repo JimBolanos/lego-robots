@@ -3,13 +3,14 @@
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
 <p align="center">
-<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="13.6%" alt="Droid Developer Kit"></a>
-<a href="#scout"><img src="assets/card-scout.png" width="13.6%" alt="Scout: 2 robots"></a>
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="13.6%" alt="RCX: 12 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="13.6%" alt="NXT: 8 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="13.6%" alt="EV3: 23 robots"></a>
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="13.6%" alt="Robot Inventor: 26 robots"></a>
-<a href="#spike-prime"><img src="assets/card-spike.png" width="13.6%" alt="SPIKE Prime: 37 lessons"></a>
+<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
+<a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 2 robots"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 8 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
+<a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="12%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
@@ -21,6 +22,7 @@
 | **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
+| **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
@@ -258,6 +260,27 @@ The four models of the Education core set (45544), with building videos and EV3 
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
+<a name="boost"></a>
+
+## LEGO BOOST Creative Toolbox (17101)
+
+The five models of the BOOST Creative Toolbox, with their complete PDF instructions. **[See every model →](Lego%20BOOST)**
+
+<table>
+<tr>
+<td align="center" valign="middle" width="33%"><a href="Lego%20BOOST"><img src="Lego%20BOOST/Portada.png" height="120" alt="BOOST Creative Toolbox 17101"></a></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST/Vernie%20the%20Robot"><img src="Lego%20BOOST/Vernie%20the%20Robot/Vernie%20the%20Robot.jpg" height="120" alt="Vernie the Robot"></a><br><a href="Lego%20BOOST/Vernie%20the%20Robot"><b>Vernie the Robot</b></a></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST/Frankie%20the%20Cat"><img src="Lego%20BOOST/Frankie%20the%20Cat/Frankie%20the%20Cat.jpg" height="120" alt="Frankie the Cat"></a><br><a href="Lego%20BOOST/Frankie%20the%20Cat"><b>Frankie the Cat</b></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST/Guitar4000"><img src="Lego%20BOOST/Guitar4000/Guitar4000.jpg" height="120" alt="Guitar4000"></a><br><a href="Lego%20BOOST/Guitar4000"><b>Guitar4000</b></a></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST/AutoBuilder"><img src="Lego%20BOOST/AutoBuilder/AutoBuilder.jpg" height="120" alt="AutoBuilder"></a><br><a href="Lego%20BOOST/AutoBuilder"><b>AutoBuilder</b></a></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST/M.T.R.%204"><img src="Lego%20BOOST/M.T.R.%204/M.T.R.%204.jpg" height="120" alt="M.T.R. 4"></a><br><a href="Lego%20BOOST/M.T.R.%204"><b>M.T.R. 4</b></a></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 <a name="robot-inventor"></a>
 
 ## LEGO MINDSTORMS Robot Inventor (51515)
@@ -362,6 +385,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego BOOST/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>
