@@ -4,6 +4,7 @@
 <a href="#-my-robots"><b>🦾 My robots</b></a> &nbsp;•&nbsp;
 <a href="#-robot-inventor-set"><b>🤖 Robot Inventor set</b></a> &nbsp;•&nbsp;
 <a href="#-community-models"><b>🌍 Community models</b></a> &nbsp;•&nbsp;
+<a href="#-nxt-20-set"><b>🐊 NXT 2.0 set</b></a> &nbsp;•&nbsp;
 <a href="#-find-by-language"><b>💻 By language</b></a> &nbsp;•&nbsp;
 <a href="#-license"><b>📄 License</b></a>
 </p>
@@ -71,12 +72,24 @@ The five robots of set 51515, with videos, building instructions and programs. *
 </tr>
 </table>
 
+## 🐊 NXT 2.0 set
+
+The four robots of set 8547, with PDF building instructions, programs and guides. **[See every stage →](Lego%20NXT%202.0)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Shooterbot"><img src="Lego%20NXT%202.0/Shooterbot/Shooterbot.png" height="95" alt="Shooterbot"></a><br><a href="Lego%20NXT%202.0/Shooterbot"><b>Shooterbot</b></a><br><sub>42 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Color%20Sorter"><img src="Lego%20NXT%202.0/Color%20Sorter/Color%20Sorter.png" height="95" alt="Color Sorter"></a><br><a href="Lego%20NXT%202.0/Color%20Sorter"><b>Color Sorter</b></a><br><sub>148 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Robogator"><img src="Lego%20NXT%202.0/Robogator/Robogator.png" height="95" alt="Robogator"></a><br><a href="Lego%20NXT%202.0/Robogator"><b>Robogator</b></a><br><sub>106 building steps</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20NXT%202.0/Alpha%20Rex"><img src="Lego%20NXT%202.0/Alpha%20Rex/Alpha%20Rex.png" height="95" alt="Alpha Rex"></a><br><a href="Lego%20NXT%202.0/Alpha%20Rex"><b>Alpha Rex</b></a><br><sub>139 building steps</sub></td>
+</tr></table>
+
 ## 💻 Find by language
 
 | Language | Hardware | Projects |
 |---|---|---|
 | **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
+| **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
 | **NQC** | RCX, Scout | No projects yet |
 | **NXC** | NXT | No projects yet |
 
@@ -84,6 +97,6 @@ The five robots of set 51515, with videos, building instructions and programs. *
 
 [MIT](LICENSE) for my own code.
 
-The `Lego Robot Inventor/` folder is not covered by this license. See its [credits](Lego%20Robot%20Inventor/README.md#-credits).
+The `Lego Robot Inventor/` and `Lego NXT 2.0/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>

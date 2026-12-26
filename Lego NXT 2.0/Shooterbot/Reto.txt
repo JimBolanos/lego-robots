@@ -1,0 +1,3 @@
+Make a ShooterBot that guards your room.
+
+Can you build and program a ShooterBot to guard your room while you are away?
