@@ -1,0 +1,5 @@
+Creature Mover 1
+
+A walking base.
+
+Pages 6 to 8 of the manual.

@@ -1,0 +1,5 @@
+Robotic Arm
+
+An arm with a claw to collect samples.
+
+Pages 32 to 39 of the manual.

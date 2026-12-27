@@ -8,6 +8,33 @@ Expansion set for the RCX: the 12 program briefs and example programs of the CD-
 
 **[🎬 Introduction video](Videos/Introduction.webm)**
 
+## Models
+
+The models of the manual. Click a picture to open its building instructions (PDF).
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Models/Creature%20Mover%201/Creature%20Mover%201%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Creature%20Mover%201/Creature%20Mover%201.png" height="160" alt="Creature Mover 1"></a><br><b>Creature Mover 1</b><br><sub>A walking base<br>📕 Pages 6–8</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Creature%20Mover%202/Creature%20Mover%202%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Creature%20Mover%202/Creature%20Mover%202.png" height="160" alt="Creature Mover 2"></a><br><b>Creature Mover 2</b><br><sub>A base with the RCX and gears for wheels<br>📕 Pages 9–11</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Creature%20Mover%203/Creature%20Mover%203%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Creature%20Mover%203/Creature%20Mover%203.png" height="160" alt="Creature Mover 3"></a><br><b>Creature Mover 3</b><br><sub>A base with two motors<br>📕 Pages 12–15</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="33%"><a href="Models/Pincer/Pincer%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Pincer/Pincer.png" height="160" alt="Pincer"></a><br><b>Pincer</b><br><sub>Jaws that open and close<br>📕 Pages 16–17</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Claw/Claw%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Claw/Claw.png" height="160" alt="Claw"></a><br><b>Claw</b><br><sub>A claw with a rubber band<br>📕 Pages 18–20</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Wagger/Wagger%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Wagger/Wagger.png" height="160" alt="Wagger"></a><br><b>Wagger</b><br><sub>A tail that swings<br>📕 Pages 21–23</sub></td>
+</tr></table>
+
+## 💡 Ideas
+
+Pictures to inspire your own robots. They are not official models and have no building instructions; start with the models above and add your own parts.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Ideas/Skorpion.png"><img src="Ideas/Skorpion.png" height="160" alt="Skorpion"></a><br><b>Skorpion</b><br><sub>Moves its claws and flicks its tail</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Bomberfly.png"><img src="Ideas/Bomberfly.png" height="160" alt="Bomberfly"></a><br><b>Bomberfly</b><br><sub>Opens its claws to drop its load</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Manozoid.png"><img src="Ideas/Manozoid.png" height="160" alt="Manozoid"></a><br><b>Manozoid</b><br><sub>The two-legged creature of the box</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="33%"><a href="Ideas/Insect%20creature.png"><img src="Ideas/Insect%20creature.png" height="160" alt="Insect creature"></a><br><b>Insect creature</b><br><sub>Six legs and two pincers</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Ball%20catcher.png"><img src="Ideas/Ball%20catcher.png" height="160" alt="Ball catcher"></a><br><b>Ball catcher</b><br><sub>Catches a ball with its jaws</sub></td>
+</tr></table>
+
 ## Challenges and programs
 
 The `.nqc` files are new programs written for this repository, not conversions of the `.prg` files. **They are in testing**: check the wiring in each file; times and light thresholds can be adjusted.

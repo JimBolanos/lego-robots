@@ -6,6 +6,32 @@ Expansion set for the RCX: the mission videos and example programs of the CD-ROM
 
 **[📕 Manual (PDF)](Manual.pdf)**
 
+## Models
+
+The models of the manual. Click a picture to open its building instructions (PDF).
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Models/Mars%20Lander/Mars%20Lander%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Mars%20Lander/Mars%20Lander.png" height="160" alt="Mars Lander"></a><br><b>Mars Lander</b><br><sub>The lander, with two ramps for the rover<br>📕 Pages 6–15</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Rover%201/Rover%201%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Rover%201/Rover%201.png" height="160" alt="Rover 1"></a><br><b>Rover 1</b><br><sub>Six wheels, the RCX lying flat<br>📕 Pages 16–21</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Rover%202/Rover%202%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Rover%202/Rover%202.png" height="160" alt="Rover 2"></a><br><b>Rover 2</b><br><sub>Four wheels, the RCX standing up<br>📕 Pages 22–27</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="33%"><a href="Models/Turntable/Turntable%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Turntable/Turntable.png" height="160" alt="Turntable"></a><br><b>Turntable</b><br><sub>The base that turns the robotic arm<br>📕 Pages 28–31</sub></td>
+<td align="center" valign="top" width="33%"><a href="Models/Robotic%20Arm/Robotic%20Arm%20-%20Instrucciones%20de%20armado.pdf"><img src="Models/Robotic%20Arm/Robotic%20Arm.png" height="160" alt="Robotic Arm"></a><br><b>Robotic Arm</b><br><sub>An arm with a claw to collect samples<br>📕 Pages 32–39</sub></td>
+</tr></table>
+
+## 💡 Ideas
+
+Pictures to inspire your own robots. They are not official models and have no building instructions; start with the models above and add your own parts.
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Ideas/Rover%20with%20antennas.png"><img src="Ideas/Rover%20with%20antennas.png" height="160" alt="Rover with antennas"></a><br><b>Rover with antennas</b><br><sub>A six-wheel rover with a gripper and two antennas</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Rover%20with%20sample%20arm.png"><img src="Ideas/Rover%20with%20sample%20arm.png" height="160" alt="Rover with sample arm"></a><br><b>Rover with sample arm</b><br><sub>A rover next to a long arm that collects samples</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Rover%20with%20solar%20panels.png"><img src="Ideas/Rover%20with%20solar%20panels.png" height="160" alt="Rover with solar panels"></a><br><b>Rover with solar panels</b><br><sub>A rover on tall legs with an arm and solar panels</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="33%"><a href="Ideas/Rover%20with%20claw.png"><img src="Ideas/Rover%20with%20claw.png" height="160" alt="Rover with claw"></a><br><b>Rover with claw</b><br><sub>Four wheels, a small claw and a camera</sub></td>
+<td align="center" valign="top" width="33%"><a href="Ideas/Rover%20with%20camera.png"><img src="Ideas/Rover%20with%20camera.png" height="160" alt="Rover with camera"></a><br><b>Rover with camera</b><br><sub>A small rover with a PC camera (not included in the set)</sub></td>
+</tr></table>
+
 ## Programs
 
 The `.nqc` files are new programs written for this repository, not conversions of the `.prg` files. **They are in testing**: check the wiring in each file; times and light thresholds can be adjusted.

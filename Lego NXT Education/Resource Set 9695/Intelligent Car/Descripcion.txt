@@ -1,0 +1,7 @@
+Intelligent Car
+
+A pickup with steering and an ultrasonic sensor in front.
+
+You build it with the NXT Education Base Set (9797) and the Education Resource Set (9695).
+
+Pages of the building instructions: 84

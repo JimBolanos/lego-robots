@@ -1,0 +1,5 @@
+Creature Mover 3
+
+A base with two motors.
+
+Pages 12 to 15 of the manual.

@@ -1,0 +1,7 @@
+Belt-driven Colour Sorter
+
+A belt that sorts bricks by color.
+
+You build it with the NXT Education Base Set (9797) and the Education Resource Set (9695).
+
+Pages of the building instructions: 90

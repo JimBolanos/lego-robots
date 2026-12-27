@@ -1,0 +1,5 @@
+Turntable
+
+The base that turns the robotic arm.
+
+Pages 28 to 31 of the manual.

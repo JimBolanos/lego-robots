@@ -1,0 +1,5 @@
+Thrower
+
+Throws the ball.
+
+Pages 18 to 19 of the manual.

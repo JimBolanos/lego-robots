@@ -1,0 +1,5 @@
+Creature Mover 2
+
+A base with the RCX and gears for wheels.
+
+Pages 9 to 11 of the manual.

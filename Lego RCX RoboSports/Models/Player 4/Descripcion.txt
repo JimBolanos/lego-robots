@@ -1,0 +1,7 @@
+Player 4
+
+A base with two motors and large gears.
+
+Pages 14 to 16 of the manual.
+
+Pages 16 and 17 of the scan are the same, so steps 6 and 7 are missing.
