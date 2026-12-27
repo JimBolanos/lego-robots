@@ -1,0 +1,5 @@
+Power Stand
+
+A stand with two motors that turns and tilts the camera.
+
+You also need the Robotics Invention System. Pages 34 to 37 of the manual.

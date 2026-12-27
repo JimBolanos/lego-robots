@@ -1,0 +1,5 @@
+S'Cargobot
+
+A slow robot on tracks that carries the camera.
+
+You also need the Robotics Invention System. LEGO shows this one only with photos, without a parts list. Pages 38 to 40 of the manual.

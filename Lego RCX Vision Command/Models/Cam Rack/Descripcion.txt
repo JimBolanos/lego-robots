@@ -1,0 +1,5 @@
+Cam Rack
+
+Puts the camera on the RCX.
+
+You also need the Robotics Invention System. Pages 30 to 32 of the manual.

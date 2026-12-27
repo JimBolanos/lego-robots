@@ -1,0 +1,5 @@
+Power Cam Rack
+
+The Cam Rack with a motor that tilts the camera.
+
+You also need the Robotics Invention System. Page 33 of the manual.

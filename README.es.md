@@ -2,12 +2,12 @@
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
 <p align="center"><img src="assets/banner.png" width="100%" alt="Robots LEGO MINDSTORMS: instrucciones de armado, programas y videos"></p>
 
-**Un archivo gratis de la historia de LEGO MINDSTORMS: 23 sets y 9 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
+**Un archivo gratis de la historia de LEGO MINDSTORMS: 24 sets y 9 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
 
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="10%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="10%" alt="Scout: 3 robots"></a>
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="10%" alt="RCX: 36 modelos"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="10%" alt="RCX: 43 modelos"></a>
 <a href="#spybotics"><img src="assets/card-spybotics.png" width="10%" alt="Spybotics: 4 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="10%" alt="NXT: 25 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="10%" alt="EV3: 44 robots"></a>
@@ -22,7 +22,7 @@
 |---|---|
 | **MicroScout** | [LEGO MINDSTORMS Star Wars Droid Developer Kit (9748)](#droid-developer-kit)<br>[LEGO MINDSTORMS Star Wars Dark Side Developer Kit (9754)](#dark-side-developer-kit) |
 | **Scout** | [LEGO MINDSTORMS Robotics Discovery Set (9735)](#scout) |
-| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Retos avanzados](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Kits Plus: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set](#rcx-expansion-sets) |
+| **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Retos avanzados](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Kits Plus: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set, Vision Command](#rcx-expansion-sets) |
 | **Spybotics** | [LEGO MINDSTORMS Spybotics (3806, 3807, 3808, 3809)](#spybotics) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527)<br>[LEGO MINDSTORMS Education NXT Resource Set (9695)](#nxt-resource-set) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[Más robots y Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[Robots de Design Engineering (45544)](#ev3-design-engineering)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set)<br>[LEGO MINDSTORMS Education EV3 Space Challenge (45570)](#ev3-space-challenge) |
@@ -39,7 +39,7 @@
 
 ## 🏆 Lo que hemos logrado
 
-- **23 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor y SPIKE Prime.
+- **24 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor y SPIKE Prime.
 - **Más de 450 PDF, 700 videos y 550 programas**, ordenados por set y por robot.
 - **Los 12 modelos bonus del NXT 2.0 juntos otra vez**, todos con instrucciones de armado. LEGO ya no los tiene en su sitio.
 - **Programas antiguos en lenguajes abiertos**: NQC para el RCX, NXC para el NXT y Pybricks para los modelos extra del EV3, EV3 Education y Robot Inventor. Las versiones nuevas dicen *in testing* (en prueba) hasta que corran en un robot real.
@@ -174,13 +174,14 @@ Los 12 retos y programas del Robotics Invention System 1.0 (9719), con instrucci
 
 ### Kits RCX Plus (expansiones)
 
-Kits de expansión del Robotics Invention System: Exploration Mars, RoboSports, Extreme Creatures y Ultimate Builders Set, con sus manuales, programas y videos.
+Kits de expansión del Robotics Invention System: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set y Vision Command, con sus manuales, programas y videos.
 
 <table><tr>
-<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Exploration%20Mars/README.md"><img src="Lego%20RCX%20Exploration%20Mars/Portada.png" height="160" alt="Exploration Mars"></a><br><a href="Lego%20RCX%20Exploration%20Mars/README.md"><b>Exploration Mars</b></a><br><sub>9736 · 5 modelos, videos y programas</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20RoboSports/README.md"><img src="Lego%20RCX%20RoboSports/Portada.png" height="160" alt="RoboSports"></a><br><a href="Lego%20RCX%20RoboSports/README.md"><b>RoboSports</b></a><br><sub>9730 · 6 modelos, 12 retos</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><img src="Lego%20RCX%20Extreme%20Creatures/Portada.png" height="160" alt="Extreme Creatures"></a><br><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><b>Extreme Creatures</b></a><br><sub>9732 · 6 modelos, 12 retos</sub></td>
-<td align="center" valign="top" width="25%"><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><img src="Lego%20RCX%20Ultimate%20Builders%20Set/Portada.png" height="160" alt="Ultimate Builders Set"></a><br><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><b>Ultimate Builders Set</b></a><br><sub>3800 · 7 proyectos, 17 módulos</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20RCX%20Exploration%20Mars/README.md"><img src="Lego%20RCX%20Exploration%20Mars/Portada.png" height="160" alt="Exploration Mars"></a><br><a href="Lego%20RCX%20Exploration%20Mars/README.md"><b>Exploration Mars</b></a><br><sub>9736 · 5 modelos, videos y programas</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20RCX%20RoboSports/README.md"><img src="Lego%20RCX%20RoboSports/Portada.png" height="160" alt="RoboSports"></a><br><a href="Lego%20RCX%20RoboSports/README.md"><b>RoboSports</b></a><br><sub>9730 · 6 modelos, 12 retos</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><img src="Lego%20RCX%20Extreme%20Creatures/Portada.png" height="160" alt="Extreme Creatures"></a><br><a href="Lego%20RCX%20Extreme%20Creatures/README.md"><b>Extreme Creatures</b></a><br><sub>9732 · 6 modelos, 12 retos</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><img src="Lego%20RCX%20Ultimate%20Builders%20Set/Portada.png" height="160" alt="Ultimate Builders Set"></a><br><a href="Lego%20RCX%20Ultimate%20Builders%20Set/README.md"><b>Ultimate Builders Set</b></a><br><sub>3800 · 7 proyectos, 17 módulos</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20RCX%20Vision%20Command/README.md"><img src="Lego%20RCX%20Vision%20Command/Portada.png" height="160" alt="Vision Command"></a><br><a href="Lego%20RCX%20Vision%20Command/README.md"><b>Vision Command</b></a><br><sub>9731 · Cámara, 7 modelos</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Volver arriba</a></p>
