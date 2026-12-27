@@ -32,6 +32,8 @@ La app necesita internet: lee el contenido de este repositorio, así que lo que 
 | **Sobre mí** | El autor y sus enlaces |
 | **Descargar este set** | Guarda un set completo. Solo en Chrome o Edge, así que no en la app de Mac |
 
+**Actualizaciones:** la versión está abajo a la derecha, con una nota si está actualizada. Si hay una más nueva, un aviso arriba a la izquierda abre la página de descarga. En **Sobre mí** hay un botón para comprobarlo otra vez. No se instala nada por su cuenta.
+
 **Reproductor:** video anterior y siguiente, saltos de 5 segundos, reproducir y pausar, velocidad 0,5×, 1× o 1,5×, y pantalla completa. Teclas: espacio, ← →, Esc para cerrar.
 
 **Programas:** los `.nqc` y `.nxc` se copian o descargan y se abren en BrickCode Studio. Los `.py` de Pybricks van a [code.pybricks.com](https://code.pybricks.com). Los marcados *En pruebas* no se han ejecutado en un robot.
