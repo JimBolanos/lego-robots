@@ -32,6 +32,8 @@ The app needs an internet connection: it reads its content from this repository,
 | **About me** | About the author and links |
 | **Download this set** | Saves a whole set. Only in Chrome or Edge, so not in the Mac app |
 
+**Updates:** the version is at the bottom right, with a note if it is up to date. If there is a newer one, a notice at the top left opens the download page. **About me** has a button to check again. Nothing is installed by itself.
+
 **Video player:** previous and next video, jump 5 seconds, play and pause, speed 0.5×, 1× or 1.5×, and full screen. Keys: space, ← →, Esc to close.
 
 **Programs:** `.nqc` and `.nxc` files can be copied or downloaded and then opened in BrickCode Studio. Pybricks `.py` files go to [code.pybricks.com](https://code.pybricks.com). Programs marked *In testing* have not been run on a robot.
