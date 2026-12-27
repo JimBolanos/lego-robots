@@ -1,0 +1,33 @@
+// Two touch sensors (program 2 of the RCX) - RCX 1.0 (9719)
+// NQC version of LEGO's .prg program, made from its blocks and from the
+// description of the User guide.
+// Wiring: motors on A and C, touch sensors on 1 and 3.
+// STATUS: IN TESTING. Not yet run on a real RCX.
+
+// Each touch sensor stops its motor while it is pressed.
+
+task watch_c()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Off(OUT_C);
+    until (SENSOR_3 == 0);
+    On(OUT_C);
+  }
+}
+
+task main()
+{
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  OnFwd(OUT_A + OUT_C);
+  start watch_c;
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Off(OUT_A);
+    until (SENSOR_1 == 0);
+    On(OUT_A);
+  }
+}

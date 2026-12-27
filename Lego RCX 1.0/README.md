@@ -70,11 +70,13 @@ The `.nqc` files are new programs written from the goals of each challenge, not 
 
 ### Basic example programs
 
-- [Constant power](Programas%20basicos/1%20-%20Constant%20power.prg)
-- [Two touch sensors](Programas%20basicos/2%20-%20Two%20touch%20sensors.prg)
-- [Light sensor monitor](Programas%20basicos/3%20-%20Light%20sensor%20monitor.prg)
-- [Wandering model](Programas%20basicos/4%20-%20Wandering%20model.prg)
-- [Bumper car model](Programas%20basicos/5%20-%20Bumper%20car%20model.prg)
+The 5 programs built into the RCX, as LEGO's `.prg` files (💾) and in NQC (📄). The NQC versions follow the blocks of the `.prg` files and the description of the [User guide](Extras/User%20guide.pdf). **They are in testing.**
+
+- Constant power: [💾](Programas%20basicos/1%20-%20Constant%20power.prg) [📄](Programas%20basicos/1%20-%20Constant%20power.nqc)
+- Two touch sensors: [💾](Programas%20basicos/2%20-%20Two%20touch%20sensors.prg) [📄](Programas%20basicos/2%20-%20Two%20touch%20sensors.nqc)
+- Light sensor monitor: [💾](Programas%20basicos/3%20-%20Light%20sensor%20monitor.prg) [📄](Programas%20basicos/3%20-%20Light%20sensor%20monitor.nqc)
+- Wandering model: [💾](Programas%20basicos/4%20-%20Wandering%20model.prg) [📄](Programas%20basicos/4%20-%20Wandering%20model.nqc)
+- Bumper car model: [💾](Programas%20basicos/5%20-%20Bumper%20car%20model.prg) [📄](Programas%20basicos/5%20-%20Bumper%20car%20model.nqc)
 
 ## Extras
 

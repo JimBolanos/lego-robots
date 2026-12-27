@@ -1,0 +1,19 @@
+// Wandering model (program 4 of the RCX) - RCX 1.0 (9719)
+// NQC version of LEGO's .prg program, made from its blocks and from the
+// description of the User guide.
+// Wiring: motors on A and C.
+// STATUS: IN TESTING. Not yet run on a real RCX.
+
+task main()
+{
+  OnFwd(OUT_A + OUT_C);
+  repeat (5)
+  {
+    Toggle(OUT_A + OUT_C);  // reverse both motors
+    Wait(Random(300));      // from 0 to 3 seconds
+    Toggle(OUT_A);          // turn
+    Wait(Random(300));
+    Toggle(OUT_A);
+  }
+  Off(OUT_A + OUT_C);
+}

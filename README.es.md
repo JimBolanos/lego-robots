@@ -42,7 +42,7 @@
 - **24 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor y SPIKE Prime.
 - **Más de 450 PDF, 700 videos y 700 programas**, ordenados por set y por robot.
 - **Los 12 modelos bonus del NXT 2.0 juntos otra vez**, todos con instrucciones de armado. LEGO ya no los tiene en su sitio.
-- **Programas antiguos en lenguajes abiertos**: NQC para el RCX, NXC para el NXT y Pybricks para los modelos extra del EV3, EV3 Education y Robot Inventor. Las versiones nuevas dicen *in testing* (en prueba) hasta que corran en un robot real.
+- **Programas antiguos en lenguajes abiertos**: NQC para el RCX, NXC para el NXT y Pybricks para el EV3 Home, EV3 Education y Robot Inventor. Las versiones nuevas dicen *in testing* (en prueba) hasta que corran en un robot real.
 - **Una app gratis** para Mac, Windows y Linux para recorrerlo todo, en inglés y español.
 
 Los robots pertenecen a LEGO y a los fans que los diseñaron. La página de cada set les da el crédito.
@@ -504,7 +504,7 @@ Las 37 lecciones del set LEGO Education SPIKE Prime (45678), con videos de armad
 
 | Lenguaje | Equipo | Proyectos |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [Modelos extra del EV3 (en pruebas)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lecciones y misiones (en pruebas)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Programas de Robot Inventor (en pruebas)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 Home: todos los programas (en pruebas)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lecciones y misiones (en pruebas)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Programas de Robot Inventor (en pruebas)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Bloques de texto y Python** | Robot Inventor | [Robots del set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Modelos de la comunidad](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (bloques de texto) | SPIKE Prime | [Lecciones del set SPIKE Prime](Lego%20SPIKE%20Prime) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots del set EV3 Home](Lego%20EV3%20Home) · [EV3 Education: Design Engineering, Expansion Set, Space Challenge](Lego%20EV3%20Education/README.md) |

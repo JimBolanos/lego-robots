@@ -1,0 +1,21 @@
+// Bumper car model (program 5 of the RCX) - RCX 1.0 (9719)
+// NQC version of LEGO's .prg program, made from its blocks and from the
+// description of the User guide.
+// Wiring: motors on A and C, touch sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX.
+
+task main()
+{
+  SetSensor(SENSOR_2, SENSOR_TOUCH);
+  OnFwd(OUT_A + OUT_C);
+  while (true)
+  {
+    until (SENSOR_2 == 1);
+    Toggle(OUT_A + OUT_C);  // go back
+    Wait(100);
+    Toggle(OUT_A);          // turn
+    Wait(50);
+    Toggle(OUT_C);          // forward again
+    until (SENSOR_2 == 0);
+  }
+}
