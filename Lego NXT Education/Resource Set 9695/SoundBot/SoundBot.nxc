@@ -1,0 +1,114 @@
+// SoundBot (complete) - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in SoundBot.rbt.
+// Ports: volume knob on motor B, tone knob on motor C,
+// touch sensor on 1, sound sensor on 2, ultrasonic sensor on 4.
+// Sound files needed on the brick: ! Beats 03.rso, ! Applause.rso and ! Fanfare.rso (they come with NXT-G).
+// Turn on the tones with motor C, then move your hand in front of the ultrasonic sensor.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+int volume = 50;       // 0 to 100
+bool tones = false;
+
+// One tone for each 5 cm
+int notes[] = {880, 892, 988, 1174, 1318, 740, 831};
+
+// Play a sound file and wait for its end
+inline void Play(string file)
+{
+  PlayFileEx(file, volume / 25, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Music when nothing is near
+task Beats()
+{
+  while (true)
+  {
+    if (SensorUS(S4) > 35) Play("! Beats 03.rso");
+    Wait(20);
+  }
+}
+
+task Touch()
+{
+  while (true)
+  {
+    until (SENSOR_1);
+    Play("! Applause.rso");
+  }
+}
+
+task Noise()
+{
+  while (true)
+  {
+    until (Sensor(S2) >= 100);
+    Play("! Fanfare.rso");
+  }
+}
+
+// The distance of your hand chooses the tone
+task Tones()
+{
+  int band, distance;
+  while (true)
+  {
+    distance = SensorUS(S4);
+    if (tones && distance <= 35)
+    {
+      band = distance / 5;
+      if (band > 6) band = 6;
+      PlayToneEx(notes[band], 300, volume / 25, false);
+      Wait(300);
+    }
+    Wait(20);
+  }
+}
+
+// Turn motor C to switch the tones on or off
+task ToneKnob()
+{
+  while (true)
+  {
+    if (abs(MotorRotationCount(OUT_C)) > 90)
+    {
+      ResetRotationCount(OUT_C);
+      tones = !tones;
+    }
+    TextOut(60, LCD_LINE4, "Tone");
+    if (tones) TextOut(60, LCD_LINE6, "- On-");
+    else TextOut(60, LCD_LINE6, "-Off-");
+    Wait(20);
+  }
+}
+
+// Turn motor B to change the volume
+task VolumeKnob()
+{
+  long angle;
+  while (true)
+  {
+    angle = MotorRotationCount(OUT_B);
+    if (abs(angle) > 10)
+    {
+      ResetRotationCount(OUT_B);
+      if (angle > 0 && volume < 90) volume += 10;
+      if (angle < 0 && volume > 10) volume -= 10;
+    }
+    Wait(100);
+    TextOut(8, LCD_LINE4, "Volume");
+    NumOut(15, LCD_LINE6, volume);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  SetSensorLowspeed(S4);
+  ClearScreen();
+  TextOut(8, LCD_LINE1, "Mindstorms NXT");
+  TextOut(15, LCD_LINE2, "Sound box !");
+  Precedes(Beats, Touch, Noise, Tones, ToneKnob, VolumeKnob);
+}

@@ -511,7 +511,7 @@ Las 37 lecciones del set LEGO Education SPIKE Prime (45678), con videos de armad
 | **EV3 Classroom** (bloques de texto) | EV3 | [Robots del set EV3 Education](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots del set NXT 2.0](Lego%20NXT%202.0) · [NXT Education 9695](Lego%20NXT%20Education) |
 | **NQC** | RCX, Scout | [Programas RIS 2.0](Lego%20RCX%202.0) · [Retos RIS 1.0](Lego%20RCX%201.0#challenges-and-programs) · [Kits RCX Plus](#rcx-expansion-sets) · [Scout Robotics Discovery Set](Lego%20Scout%20Robotics%20Discovery%20Set) |
-| **NXC** | NXT | [Programas NXT 2.0 (en pruebas)](Lego%20NXT%202.0) |
+| **NXC** | NXT | [Programas NXT 2.0 (en pruebas)](Lego%20NXT%202.0) · [Programas NXT Education (en pruebas)](Lego%20NXT%20Education) |
 
 ¿Quieres escribir los tuyos? Prueba [BrickCode Studio](https://github.com/JimBolanos/brickcode-studio-win11), mi editor para el RCX, NXT, EV3 y los hubs Powered Up.
 

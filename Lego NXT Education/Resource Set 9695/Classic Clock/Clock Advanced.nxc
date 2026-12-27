@@ -1,0 +1,120 @@
+// Classic Clock (advanced) - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in Classic Clock - Advanced.rbt.
+// Ports: hands on A, cuckoo on B.
+// Sound file needed on the brick: You're Good.rso (it comes with NXT-G).
+// Put the hands at 12:00 first. Set the time with the left and right buttons:
+// first the minutes, then the hours. Press the orange button after each one.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+int seconds = 0, minutes = 0, hours = 0;
+bool colonHidden = false, clockSet = false, oneHour = false;
+
+// Count the time and move the hands every 15 seconds
+task Clock()
+{
+  until (clockSet);
+  while (true)
+  {
+    Wait(13960);
+    seconds += 15;
+    if (seconds > 59)
+    {
+      seconds = 0;
+      minutes++;
+      if (minutes > 59)
+      {
+        minutes = 0;
+        oneHour = true;
+        hours++;
+        if (hours > 23) hours = 0;
+      }
+    }
+    RotateMotor(OUT_A, 10, 90);
+  }
+}
+
+// Show the time
+task Display()
+{
+  while (true)
+  {
+    ClearScreen();
+    TextOut(17, LCD_LINE2, "NXT CLOCK !");
+    NumOut(62, LCD_LINE6, seconds);
+    if (!colonHidden) TextOut(55, LCD_LINE6, ":");
+    NumOut(42, LCD_LINE6, minutes);
+    TextOut(35, LCD_LINE6, ":");
+    NumOut(22, LCD_LINE6, hours);
+    Wait(100);
+  }
+}
+
+// Blink the colon
+task Blink()
+{
+  until (clockSet);
+  while (true)
+  {
+    colonHidden = true;
+    Wait(1000);
+    colonHidden = false;
+    Wait(1000);
+  }
+}
+
+// Every hour, show the cuckoo and count the hours with sounds
+task Cuckoo()
+{
+  int count;
+  while (true)
+  {
+    until (oneHour);
+    RotateMotor(OUT_B, 40, 562);
+    count = hours;
+    if (count > 12) count -= 12;
+    if (count == 0) count = 12;
+    repeat (count)
+    {
+      PlayFileEx("You're Good.rso", 4, false);
+      Wait(50);
+      until (SoundState() == SOUND_STATE_IDLE);
+      Wait(200);
+    }
+    RotateMotor(OUT_B, 40, -562);
+    oneHour = false;
+  }
+}
+
+// Set the time with the buttons, then move the hands to it
+task SetClock()
+{
+  do
+  {
+    if (ButtonPressed(BTNRIGHT, false)) minutes++;
+    if (minutes > 59) minutes = 0;
+    if (ButtonPressed(BTNLEFT, false)) minutes--;
+    if (minutes < 0) minutes = 59;
+    Wait(500);
+  } while (!ButtonPressed(BTNCENTER, false));
+  Wait(1000);
+  do
+  {
+    if (ButtonPressed(BTNRIGHT, false)) hours++;
+    if (hours > 23) hours = 0;
+    if (ButtonPressed(BTNLEFT, false)) hours--;
+    if (hours < 0) hours = 23;
+    Wait(500);
+  } while (!ButtonPressed(BTNCENTER, false));
+  Wait(1000);
+
+  long angle = hours;
+  if (angle > 11) angle -= 12;
+  angle = (angle * 60 + minutes) * 360;
+  if (angle > 0) RotateMotor(OUT_A, 100, angle);
+  clockSet = true;
+}
+
+task main()
+{
+  Precedes(Clock, Display, Blink, Cuckoo, SetClock);
+}

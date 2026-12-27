@@ -1,0 +1,24 @@
+// Classic Clock (simple) - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in Classic Clock - Simple.rbt.
+// Ports: hands on A, cuckoo on B.
+// Sound file needed on the brick: Cuckoo3.rso (it comes with NXT-G).
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  while (true)
+  {
+    // Move the hands for about 15 minutes
+    repeat (60)
+    {
+      RotateMotor(OUT_A, 15, 90);
+      Wait(14200);
+    }
+    // Show the cuckoo
+    RotateMotor(OUT_B, 50, 540);
+    PlayFileEx("Cuckoo3.rso", 4, false);
+    Wait(50);
+    until (SoundState() == SOUND_STATE_IDLE);
+    RotateMotor(OUT_B, 50, 540);
+  }
+}

@@ -1,0 +1,59 @@
+// SoundBot (simple) - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in SoundBot - Simple.rbt.
+// Ports: volume knob on motor B, touch sensor on 1, sound sensor on 2, ultrasonic sensor on 4.
+// Sound files needed on the brick: ! Beats 03.rso and ! Applause.rso (they come with NXT-G).
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Play a sound file and wait for its end
+inline void Play(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+task Beats()
+{
+  while (true) Play("! Beats 03.rso", 3);
+}
+
+task Touch()
+{
+  while (true)
+  {
+    until (SENSOR_1);
+    Play("! Applause.rso", 3);
+    Wait(300);
+  }
+}
+
+task Noise()
+{
+  while (true)
+  {
+    until (Sensor(S2) >= 76);
+    Play("! Applause.rso", 3);
+  }
+}
+
+// The angle of motor B sets the volume of this sound
+task Near()
+{
+  long volume;
+  while (true)
+  {
+    volume = abs(MotorRotationCount(OUT_B));
+    if (volume > 100) volume = 100;
+    until (SensorUS(S4) < 35);
+    Play("! Applause.rso", volume / 25);
+    Wait(100);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  SetSensorLowspeed(S4);
+  Precedes(Beats, Touch, Noise, Near);
+}

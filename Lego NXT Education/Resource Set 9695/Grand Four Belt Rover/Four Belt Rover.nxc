@@ -1,0 +1,41 @@
+// Grand Four Belt Rover - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in Grand Four Belt Rover.rbt.
+// Ports: tracks on A and C, lift on B, touch sensor on 1, ultrasonic sensor on 4.
+// Press the touch sensor to start. Press it again to move the lift.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Drive, and turn away from obstacles
+task Drive()
+{
+  while (true)
+  {
+    if (SensorUS(S4) < 10)
+    {
+      Off(OUT_ABC);
+      OnFwdSync(OUT_AC, 100, -100);
+      Wait(3000);
+      Off(OUT_AC);
+    }
+    else OnRevSync(OUT_AC, 100, 0);
+    Wait(20);
+  }
+}
+
+// Move the lift when the touch sensor is pressed
+task Lift()
+{
+  Wait(1000);
+  while (true)
+  {
+    if (SENSOR_1) RotateMotor(OUT_B, 100, -3600);
+    Wait(20);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorLowspeed(S4);
+  until (SENSOR_1);
+  Precedes(Drive, Lift);
+}

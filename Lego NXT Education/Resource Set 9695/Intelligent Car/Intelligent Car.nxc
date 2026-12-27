@@ -1,0 +1,73 @@
+// Intelligent Car - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in Intelligent Car.rbt.
+// Ports: drive on B, steering on C, touch sensor on 2, light sensor on 3, ultrasonic sensor on 4.
+// Sound file needed on the brick: Ahnoo.rso (it comes with NXT-G).
+// Press the touch sensor to start.
+// Change: the two tasks take turns with the steering motor.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+mutex steering;
+
+// Back up for 5 seconds with the wheels turned to one side (side: 1 or -1)
+void BackUp(int side)
+{
+  long first = MotorRotationCount(OUT_C);
+  long end = CurrentTick() + 5000;
+  if (side > 0) OnFwd(OUT_C, 100);
+  else OnRev(OUT_C, 100);
+  OnRev(OUT_B, 45);
+  while (CurrentTick() < end)
+  {
+    if (abs(MotorRotationCount(OUT_C) - first) >= 720) Float(OUT_C);
+  }
+  Float(OUT_C);
+  RotateMotor(OUT_C, 100, -468 * side);
+  Off(OUT_B);
+}
+
+// Stop and back up when something is near
+task Avoid()
+{
+  while (true)
+  {
+    until (SensorUS(S4) < 20);
+    Acquire(steering);
+    Off(OUT_B);
+    PlayFileEx("Ahnoo.rso", 2, false);
+    Wait(50);
+    until (SoundState() == SOUND_STATE_IDLE);
+    if (Random(101) < 50) BackUp(-1);
+    else BackUp(1);
+    OnFwd(OUT_B, 75);
+    Release(steering);
+  }
+}
+
+// Swerve when it is dark
+task Dark()
+{
+  int side;
+  while (true)
+  {
+    if (Sensor(S3) < 15)
+    {
+      if (Random(101) < 50) side = -360;
+      else side = 360;
+      Acquire(steering);
+      RotateMotor(OUT_C, 100, side);
+      RotateMotor(OUT_C, 100, -side);
+      Release(steering);
+    }
+    Wait(20);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S2);
+  SetSensorLight(S3);
+  SetSensorLowspeed(S4);
+  until (SENSOR_2);
+  OnFwd(OUT_B, 75);
+  Precedes(Avoid, Dark);
+}

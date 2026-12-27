@@ -1,0 +1,36 @@
+// Belt-driven Colour Sorter - LEGO MINDSTORMS Education NXT Resource Set (9695)
+// NXC version of the NXT-G program in Belt-driven Colour Sorter.rbt.
+// Ports: brick feeder on A, turntable on B, belt on C, color sensor on 1.
+// Sound files needed on the brick: Black, Blue, Green, Yellow, Red and White (.rso, they come with NXT-G).
+// As in the original, it works as with a black brick when there is no brick.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Say the color, feed one brick and send it to its place
+void Sort(string file, int angle)
+{
+  PlayFileEx(file, 3, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+  RotateMotor(OUT_A, 75, -360);
+  if (angle != 0) RotateMotor(OUT_B, 75, angle);
+  RotateMotor(OUT_C, 100, -1440);
+  if (angle != 0) RotateMotor(OUT_B, 75, -angle);
+}
+
+task main()
+{
+  SetSensorColorFull(S1);
+  Wait(500);
+  while (true)
+  {
+    switch (Sensor(S1))
+    {
+      case INPUT_BLUECOLOR:   Sort("Blue.rso", 360);   break;
+      case INPUT_GREENCOLOR:  Sort("Green.rso", 360);  break;
+      case INPUT_YELLOWCOLOR: Sort("Yellow.rso", 0);   break;
+      case INPUT_REDCOLOR:    Sort("Red.rso", 540);    break;
+      case INPUT_WHITECOLOR:  Sort("White.rso", -360); break;
+      default:                Sort("Black.rso", 180);  break;
+    }
+  }
+}
