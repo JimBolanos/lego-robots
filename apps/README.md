@@ -10,6 +10,8 @@ This whole archive as an app, with its own video player.
 | **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [How to install](Windows/README.md) |
 | **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [How to install](Linux/README.md) |
 
+> **On a Mac**, macOS asks for permission the first time: allow the app in **System Settings → Privacy & Security → Open Anyway**. [Steps](Mac/README.md#allow-it-in-privacy--security)
+
 > The home screen and the list of robots are read from this repository when the app starts, so new robots appear without a new version. The home screen comes from [`assets/home.json`](../assets/home.json).
 
 ## How to browse
