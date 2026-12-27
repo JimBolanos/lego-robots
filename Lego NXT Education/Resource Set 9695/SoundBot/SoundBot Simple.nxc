@@ -44,7 +44,7 @@ task Near()
   {
     volume = abs(MotorRotationCount(OUT_B));
     if (volume > 100) volume = 100;
-    until (SensorUS(S4) < 35);
+    until (SensorUS(S4) < 89);    // 35 inches
     Play("! Applause.rso", volume / 25);
     Wait(100);
   }

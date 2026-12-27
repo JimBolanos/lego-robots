@@ -1,0 +1,42 @@
+// Alpha Rex 5 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: light sensor on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+task main()
+{
+  SetSensorType(S3, SENSOR_TYPE_LIGHT_INACTIVE);     // lamp off
+  SetSensorMode(S3, SENSOR_MODE_PERCENT);
+  ResetSensor(S3);
+  while (true)
+  {
+    if (Sensor(S3) > 20)                             // day
+    {
+      say("Goodmorning.rso", 3);
+      ClearScreen();
+      GraphicOut(24, 4, "Smile 01.ric");
+      until (Sensor(S3) < 20);
+    }
+    else                                             // night
+    {
+      say("Good.rso", 3);
+      say("Night.rso", 3);
+      ClearScreen();
+      GraphicOut(12, 8, "Zzzz.ric");
+      do
+      {
+        say("Snore.rso", 3);
+      } while (Sensor(S3) <= 20);
+    }
+  }
+}

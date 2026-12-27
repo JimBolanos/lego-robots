@@ -1,0 +1,76 @@
+// Alpha Rex Full - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version of the NXT-G program in Alpha Rex Full.rbt (Humanoid, LEGO Education).
+// Ports: arms on A, legs on B and C, touch sensor on 1, sound sensor on 2,
+// light sensor on 3, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+inline void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Shows a beating heart for ever.
+task heart()
+{
+  while (true)
+  {
+    ClearScreen();
+    GraphicOut(14, 2, "Heart 01.ric");
+    Wait(500);
+    ClearScreen();
+    GraphicOut(19, 6, "Heart 02.ric");
+    Wait(500);
+  }
+}
+
+// Shake its hand and it dances for 10 seconds.
+task dance()
+{
+  long end;
+  while (true)
+  {
+    until (SENSOR_1);
+    say("Play.rso", 3);
+    say("Music.rso", 4);
+    end = CurrentTick() + 10000;
+    while (CurrentTick() < end)
+    {
+      OnFwd(OUT_C, 75);
+      if (Sensor(S2) > 20) OnFwd(OUT_A, 52);
+      else Off(OUT_A);
+    }
+    Off(OUT_AC);
+  }
+}
+
+// In the light it says hello and walks. In the dark it snores.
+task look()
+{
+  while (true)
+  {
+    if (Sensor(S3) >= 50)
+    {
+      if (SensorUS(S4) < 8)                          // 3 inches
+      {
+        say("Hello.rso", 3);
+        RotateMotorEx(OUT_BC, 100, 2880, 0, true, true);
+      }
+    }
+    else say("Snore.rso", 3);
+    Wait(20);
+  }
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  SetSensorLight(S3);
+  SetSensorLowspeed(S4);
+  Precedes(heart, dance, look);
+}

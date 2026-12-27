@@ -1,0 +1,27 @@
+// Spike 4 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: tail on A, legs on B and C, touch sensor on 1, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorLowspeed(S4);
+  while (true)
+  {
+    if (SensorUS(S4) > 76) OnFwdSync(OUT_BC, 75, 0); // 30 inches: walk
+    else if (SensorUS(S4) > 15)                      // 6 inches: go back
+    {
+      OnRevSync(OUT_BC, 100, 0);
+      Wait(1000);
+      Off(OUT_BC);
+    }
+    else                                             // very near: sting
+    {
+      Off(OUT_BC);
+      OnFwd(OUT_A, 100);
+      until (SENSOR_1);
+      OnRev(OUT_A, 100);  Wait(500);  Off(OUT_A);
+    }
+  }
+}

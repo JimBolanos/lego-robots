@@ -1,0 +1,18 @@
+// TriBot 2 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: wheels on B and C, touch sensor on 1.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Moves motors B and C together. A negative power goes backwards.
+void drive(int power, long angle)
+{
+  RotateMotorEx(OUT_BC, power, angle, 0, true, true);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  OnFwdSync(OUT_BC, 75, 0);
+  until (SENSOR_1);
+  drive(-100, 828);
+}

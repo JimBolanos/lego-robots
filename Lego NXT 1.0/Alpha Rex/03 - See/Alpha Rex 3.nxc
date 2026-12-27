@@ -1,0 +1,42 @@
+// Alpha Rex 3 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: legs on B and C, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Shows a beating heart for ever.
+task heart()
+{
+  while (true)
+  {
+    ClearScreen();
+    GraphicOut(12, 2, "Heart 01.ric");
+    Wait(500);
+    ClearScreen();
+    GraphicOut(19, 5, "Heart 02.ric");
+    Wait(500);
+  }
+}
+
+task main()
+{
+  SetSensorLowspeed(S4);
+  start heart;
+  while (true)
+  {
+    until (SensorUS(S4) < 38);                       // 15 inches
+    say("Hello.rso", 3);
+    until (SensorUS(S4) > 38);
+    say("Goodbye.rso", 3);
+    RotateMotor(OUT_B, 100, 2880);                   // turn
+  }
+}

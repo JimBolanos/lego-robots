@@ -1,0 +1,14 @@
+// RoboArm 1 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: arm up and down on B, turn on C.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+task main()
+{
+  RotateMotor(OUT_B, -100, 3960);
+  RotateMotor(OUT_C, 100, 10800);
+  RotateMotor(OUT_B, -100, 5040);
+  RotateMotor(OUT_B, 100, 5040);
+  RotateMotor(OUT_C, -100, 10800);
+  RotateMotor(OUT_B, 100, 3960);
+}

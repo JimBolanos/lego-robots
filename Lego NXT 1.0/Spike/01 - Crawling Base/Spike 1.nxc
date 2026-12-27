@@ -1,0 +1,16 @@
+// Spike 1 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: legs on B and C.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Moves motors B and C together. A negative power goes backwards.
+void drive(int power, long angle)
+{
+  RotateMotorEx(OUT_BC, power, angle, 0, true, true);
+}
+
+task main()
+{
+  drive(75, 3600);
+  drive(-75, 3600);
+}

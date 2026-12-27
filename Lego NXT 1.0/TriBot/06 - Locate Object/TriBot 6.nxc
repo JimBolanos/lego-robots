@@ -1,0 +1,31 @@
+// TriBot 6 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: grabber on A, wheels on B and C, touch sensor on 1, sound sensor on 2, light sensor on 3, ultrasonic on 4.
+// STATUS: IN TESTING. Not yet run on a robot.
+
+// Moves motors B and C together. A negative power goes backwards.
+void drive(int power, long angle)
+{
+  RotateMotorEx(OUT_BC, power, angle, 0, true, true);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  SetSensorLight(S3);
+  SetSensorLowspeed(S4);
+  until (SensorUS(S4) < 51);                         // 20 inches
+  OnFwdSync(OUT_BC, 75, 0);
+  until (SENSOR_1);
+  Off(OUT_BC);
+  until (Sensor(S2) > 50);                           // clap your hands
+  OnRev(OUT_A, 100);  Wait(500);  Off(OUT_A);        // close the grabber
+  drive(-100, 180);
+  RotateMotor(OUT_C, -100, 370);                     // turn around
+  RotateMotor(OUT_B, 100, 370);
+  OnFwdSync(OUT_BC, 75, 0);
+  until (Sensor(S3) < 40);                           // black line
+  Off(OUT_BC);
+  OnFwd(OUT_A, 30);  Wait(500);  Off(OUT_A);         // open the grabber
+}

@@ -1,0 +1,45 @@
+// Alpha Rex 4 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: arms on A, legs on B and C, touch sensor on 1, sound sensor on 2.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) and picture (.ric) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Shows a beating heart until the touch sensor is pressed.
+task heart()
+{
+  do
+  {
+    ClearScreen();
+    GraphicOut(12, 2, "Heart 01.ric");
+    Wait(500);
+    ClearScreen();
+    GraphicOut(19, 5, "Heart 02.ric");
+    Wait(500);
+  } while (!SENSOR_1);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  start heart;
+  until (SENSOR_1);                                  // shake its hand
+  say("Play.rso", 4);
+  say("Music.rso", 4);
+  OnFwd(OUT_C, 75);
+  do                                                 // dance to the music
+  {
+    if (Sensor(S2) > 25) OnFwd(OUT_A, 50);
+    else Off(OUT_A);
+  } while (!SENSOR_1);
+  Off(OUT_AC);
+}

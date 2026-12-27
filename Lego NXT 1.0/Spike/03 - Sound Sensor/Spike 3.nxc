@@ -1,0 +1,33 @@
+// Spike 3 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: tail on A, legs on B and C, touch sensor on 1, sound sensor on 2.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Moves motors B and C together. A negative power goes backwards.
+void drive(int power, long angle)
+{
+  RotateMotorEx(OUT_BC, power, angle, 0, true, true);
+}
+
+task main()
+{
+  SetSensorTouch(S1);
+  SetSensorSound(S2);
+  until (Sensor(S2) > 90);                           // clap your hands
+  drive(75, 3600);
+  OnFwd(OUT_A, 100);                                 // sting with the tail
+  until (SENSOR_1);
+  say("Ooof.rso", 3);
+  OnRev(OUT_A, 75);  Wait(1000);  Off(OUT_A);
+  drive(-75, 3600);
+}

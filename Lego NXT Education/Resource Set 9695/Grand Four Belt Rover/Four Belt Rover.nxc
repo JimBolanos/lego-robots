@@ -9,7 +9,7 @@ task Drive()
 {
   while (true)
   {
-    if (SensorUS(S4) < 10)
+    if (SensorUS(S4) < 25)          // 10 inches
     {
       Off(OUT_ABC);
       OnFwdSync(OUT_AC, 100, -100);

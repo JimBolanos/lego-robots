@@ -1,0 +1,43 @@
+// RoboArm 3 - LEGO MINDSTORMS NXT 1.0 (8527)
+// NXC version made block by block from the NXT-G programming guide.
+// Ports: hand on A, arm up and down on B, turn on C, light sensor on 3.
+// STATUS: IN TESTING. Not yet run on a robot.
+// The sound (.rso) files come with the NXT 1.0 software:
+// copy them to the brick before running the program.
+
+// Plays a sound file and waits until it ends.
+void say(string file, int volume)
+{
+  PlayFileEx(file, volume, false);
+  Wait(50);
+  until (SoundState() == SOUND_STATE_IDLE);
+}
+
+// Opens or closes the hand for half a second.
+void hand(int power)
+{
+  OnFwd(OUT_A, power);
+  Wait(500);
+  Off(OUT_A);
+}
+
+task main()
+{
+  SetSensorLight(S3);
+  hand(-75);
+  RotateMotor(OUT_B, -100, 3960);
+  hand(75);
+  if (Sensor(S3) > 45)                               // red ball
+  {
+    say("Red.rso", 3);
+    RotateMotor(OUT_C, 100, 5400);
+    hand(-75);
+    RotateMotor(OUT_C, -100, 5400);
+  }
+  else                                               // blue ball
+  {
+    say("Blue.rso", 3);
+    hand(-75);
+  }
+  RotateMotor(OUT_B, 100, 3960);
+}
