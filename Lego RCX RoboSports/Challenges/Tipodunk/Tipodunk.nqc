@@ -1,38 +1,61 @@
 // Tipodunk - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, shooter on B, touch sensor bumper on 1, light sensor on 2 facing down.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensor on 1, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define EYE     SENSOR_2
-#define CHANGE  6
+int count = 0;
 
-int floorLight;
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Rev(OUT_A + OUT_B);
+    Wait(80);
+    Fwd(OUT_A);
+    Wait(Random(100));
+    Fwd(OUT_B);
+    until (SENSOR_1 == 0);
+  }
+}
+
+task light_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 >= 42 && SENSOR_2 <= 48);
+    count += 1;
+    until (SENSOR_2 < 42 || SENSOR_2 > 48);
+  }
+}
+
+task count_1()
+{
+  while (true)
+  {
+    until (count == 1);
+    Wait(40);
+    Off(OUT_A + OUT_B);
+    PlaySound(SOUND_DOWN);
+    OnFor(OUT_C, 100);
+    Toggle(OUT_C);
+    PlaySound(SOUND_FAST_UP);
+    OnFor(OUT_C, 100);
+    until (count != 1);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  floorLight = EYE;         // start away from the goal line
-  OnFwd(DRIVE);
-  while (EYE > floorLight - CHANGE)     // until the dark goal line
-  {
-    if (TOUCH == 1)
-    {
-      OnRev(DRIVE);
-      Wait(80);
-      OnFwd(OUT_A);         // turn away
-      Wait(50);
-      OnFwd(DRIVE);
-    }
-  }
-  Off(DRIVE);
-  OnFwd(OUT_B);             // shoot
-  Wait(60);
-  OnRev(OUT_B);
-  Wait(60);
-  Off(OUT_B);
+  count = 0;
+  SetPower(OUT_A + OUT_B + OUT_C, 3);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  On(OUT_A + OUT_B);
+  start touch_1;
+  start light_2;
+  start count_1;
 }

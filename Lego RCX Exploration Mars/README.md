@@ -34,7 +34,7 @@ Pictures to inspire your own robots. They are not official models and have no bu
 
 ## Programs
 
-The `.nqc` files are new programs written for this repository, not conversions of the `.prg` files. **They are in testing**: check the wiring in each file; times and light thresholds can be adjusted.
+The `.nqc` files are NQC versions of the `.prg` files, made from their blocks: same ports, times and power. **They are in testing**: they compile and were checked in a simple simulator, but not yet on a real RCX. Check the wiring in each file.
 
 - [💾 Steer1.prg](Programs/Steer1.prg) &nbsp;•&nbsp; [📄 Steer1.nqc](Programs/Steer1.nqc)
 - [💾 RobotArm.prg](Programs/RobotArm.prg) &nbsp;•&nbsp; [📄 RobotArm.nqc](Programs/RobotArm.nqc)

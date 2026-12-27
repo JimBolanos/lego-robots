@@ -1,29 +1,29 @@
 // Catch'ndunk - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, shooter on B, light sensor on 2 looking into the basket.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, light sensor on 1.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define EYE     SENSOR_2
-#define CHANGE  4
-#define TRAVEL  100     // distance to the shooting spot
-
-int empty;
+task light_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 >= 36);
+    OnFor(OUT_C, 100);
+    Wait(100);
+    OnFor(OUT_B, 60);
+    Toggle(OUT_B + OUT_C);
+    OnFor(OUT_B + OUT_C, 100);
+    Toggle(OUT_B + OUT_C);
+    until (SENSOR_1 < 36);
+  }
+}
 
 task main()
 {
-  SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  empty = EYE;              // light with no ball
-  until (EYE > empty + CHANGE || EYE < empty - CHANGE);
-  PlaySound(SOUND_DOUBLE_BEEP);
-  OnFwd(DRIVE);
-  Wait(TRAVEL);
-  Off(DRIVE);
-  OnFwd(OUT_B);             // shoot
-  Wait(60);
-  OnRev(OUT_B);
-  Wait(60);
-  Off(OUT_B);
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  Fwd(OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 7);
+  start light_1;
 }

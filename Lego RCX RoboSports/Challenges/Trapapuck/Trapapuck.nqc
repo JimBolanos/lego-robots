@@ -1,39 +1,84 @@
 // Trapapuck - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, trap on B (it also flips the sensor down), light sensor on 2.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 2 and 3, light sensor on 1.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define EYE     SENSOR_2
-#define CHANGE  5
+int count = 0;
 
-int reading;
+task count_0()
+{
+  while (true)
+  {
+    until (count == 0);
+    until (SENSOR_1 <= 42);
+    Wait(50);
+    PlaySound(SOUND_CLICK);
+    Fwd(OUT_B);
+    OnFor(OUT_B, 50);
+    count += 1;
+    until (count != 0);
+  }
+}
+
+task count_1()
+{
+  while (true)
+  {
+    until (count == 1);
+    until (SENSOR_1 >= 42 && SENSOR_1 <= 48);
+    Rev(OUT_B);
+    OnFor(OUT_B, 50);
+    Rev(OUT_A + OUT_C);
+    Wait(100);
+    Off(OUT_A + OUT_C);
+    count += 1;
+    until (count != 1);
+  }
+}
+
+task touch_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 == 1);
+    Rev(OUT_A + OUT_C);
+    Wait(100);
+    Fwd(OUT_C);
+    Wait(Random(100));
+    Fwd(OUT_A);
+    until (SENSOR_2 == 0);
+  }
+}
+
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Rev(OUT_A + OUT_C);
+    Wait(100);
+    Fwd(OUT_A);
+    Wait(Random(100));
+    Fwd(OUT_C);
+    until (SENSOR_3 == 0);
+  }
+}
 
 task main()
 {
-  SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  reading = EYE;
-  OnFwd(OUT_A);             // turn until the puck shows up
-  OnRev(OUT_C);
-  until (EYE > reading + CHANGE || EYE < reading - CHANGE);
-  OnFwd(DRIVE);
-  Wait(80);
-  Off(DRIVE);
-  OnFwd(OUT_B);             // close the trap, sensor goes down
-  Wait(60);
-  Off(OUT_B);
-  Wait(100);
-  reading = EYE;            // the floor
-  OnFwd(DRIVE);
-  until (EYE < reading - CHANGE);       // goal zone
-  Wait(80);
-  Off(DRIVE);
-  OnRev(OUT_B);             // open and leave the puck
-  Wait(60);
-  Off(OUT_B);
-  OnRev(DRIVE);
-  Wait(150);
-  Off(DRIVE);
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  SetSensor(SENSOR_2, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  count = 0;
+  Fwd(OUT_A + OUT_C);
+  Rev(OUT_B);
+  SetPower(OUT_A + OUT_B + OUT_C, 7);
+  OnFor(OUT_B, 50);
+  On(OUT_A + OUT_C);
+  start count_0;
+  start count_1;
+  start touch_2;
+  start touch_3;
 }

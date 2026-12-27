@@ -1,22 +1,24 @@
 // Steer1 - Exploration Mars (9736)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: left motor on A, right motor on C, touch sensors on 1 and 3.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define TOUCH   SENSOR_1
-#define TOUCH2  SENSOR_3
-
-// Skid steering: each side follows its own sensor.
 task main()
 {
-  SetSensor(SENSOR_1, SENSOR_TOUCH);
-  SetSensor(SENSOR_3, SENSOR_TOUCH);
-  while (true)
-  {
-    if (TOUCH == 1) OnRev(OUT_A);
-    else OnFwd(OUT_A);
-    if (TOUCH2 == 1) OnRev(OUT_C);
-    else OnFwd(OUT_C);
-  }
+  Fwd(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 5);
+  OnFor(OUT_A + OUT_C, 300);
+  Fwd(OUT_C);
+  Rev(OUT_A);
+  OnFor(OUT_A + OUT_C, 100);
+  Fwd(OUT_A);
+  Rev(OUT_C);
+  OnFor(OUT_A + OUT_C, 200);
+  Fwd(OUT_C);
+  Rev(OUT_A);
+  OnFor(OUT_A + OUT_C, 100);
+  Fwd(OUT_A + OUT_C);
+  OnFor(OUT_A + OUT_C, 200);
+  PlaySound(SOUND_DOWN);
 }

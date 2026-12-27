@@ -1,26 +1,47 @@
 // Gutgrabber - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, intake on B, touch sensor bumper on 1.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 3.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Fwd(OUT_A + OUT_C);
+    Wait(Random(100));
+    Rev(OUT_C);
+    Wait(50);
+    Wait(Random(50));
+    Rev(OUT_A);
+    until (SENSOR_1 == 0);
+  }
+}
+
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Fwd(OUT_A + OUT_C);
+    Wait(Random(100));
+    Rev(OUT_A);
+    Wait(50);
+    Wait(Random(50));
+    Rev(OUT_C);
+    until (SENSOR_3 == 0);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
-  OnFwd(OUT_B);             // the intake keeps running
-  while (true)
-  {
-    OnFwd(DRIVE);
-    if (TOUCH == 1)
-    {
-      OnRev(DRIVE);
-      Wait(80);
-      OnFwd(OUT_A);         // new direction
-      OnRev(OUT_C);
-      Wait(30 + Random(80));
-    }
-  }
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Fwd(OUT_B);
+  Rev(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_A + OUT_B + OUT_C);
+  start touch_1;
+  start touch_3;
 }

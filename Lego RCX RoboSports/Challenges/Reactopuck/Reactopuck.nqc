@@ -1,24 +1,27 @@
 // Reactopuck - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, stick on B, light sensor on 2 looking forward.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, light sensor on 1.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define EYE     SENSOR_2
-#define CHANGE  5
-
-int clear;
+task light_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 <= 40);
+    Off(OUT_A);
+    OnFor(OUT_C, 100);
+    until (SENSOR_1 > 40);
+  }
+}
 
 task main()
 {
-  SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  clear = EYE;              // nothing in front
-  OnFwd(DRIVE);
-  until (EYE > clear + CHANGE || EYE < clear - CHANGE);
-  Off(DRIVE);
-  OnFwd(OUT_B);             // spin the stick
-  Wait(150);
-  Off(OUT_B);
+  SetSensor(SENSOR_1, SENSOR_LIGHT);
+  Fwd(OUT_A + OUT_C);
+  SetPower(OUT_A, 3);
+  SetPower(OUT_C, 7);
+  On(OUT_A);
+  start light_1;
 }

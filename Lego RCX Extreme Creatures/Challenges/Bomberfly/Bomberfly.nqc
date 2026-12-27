@@ -1,31 +1,37 @@
 // Bomberfly - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C (A and C together), claws on B, two hand-held touch sensors on long wires on 1 and 3.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 3.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define TOUCH2  SENSOR_3
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    On(OUT_A);
+    until (SENSOR_1 == 0);
+    Off(OUT_A);
+  }
+}
+
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    On(OUT_C);
+    until (SENSOR_3 == 0);
+    Off(OUT_C);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_3, SENSOR_TOUCH);
-  while (true)
-  {
-    if (TOUCH == 1)         // sensor 1: roll forward while pressed
-      OnFwd(DRIVE);
-    else
-      Off(DRIVE);
-
-    if (TOUCH2 == 1)        // sensor 3: open the claws
-    {
-      OnFwd(OUT_B);
-      Wait(50);
-      OnRev(OUT_B);
-      Wait(50);
-      Off(OUT_B);
-    }
-  }
+  Fwd(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 3);
+  start touch_1;
+  start touch_3;
 }

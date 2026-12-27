@@ -36,7 +36,7 @@ Pictures to inspire your own robots. They are not official models and have no bu
 
 ## Challenges and programs
 
-The `.nqc` files are new programs written for this repository, not conversions of the `.prg` files. **They are in testing**: check the wiring in each file; times and light thresholds can be adjusted.
+The `.nqc` files are NQC versions of the `.prg` files, made from their blocks: same ports, times, power and light values. **They are in testing**: they compile and were checked in a simple simulator, but not yet on a real RCX. Check the wiring in each file; adjust the light values to your room.
 
 The `.prg` files are the original example programs of the CD-ROM, for the LEGO RCX Code software.
 

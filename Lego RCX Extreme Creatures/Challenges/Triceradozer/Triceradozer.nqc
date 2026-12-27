@@ -1,40 +1,66 @@
 // Triceradozer - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, touch sensor on 1, light sensor on 2 facing down.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, touch sensors on 1 and 3, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define EYE     SENSOR_2
-#define CHANGE  7
+task light_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 <= 38);
+    Fwd(OUT_C);
+    Rev(OUT_A);
+    Wait(50);
+    Fwd(OUT_A);
+    Wait(30);
+    Wait(Random(170));
+    Rev(OUT_C);
+    until (SENSOR_2 > 38);
+  }
+}
 
-int floorLight;
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Fwd(OUT_C);
+    Rev(OUT_A);
+    Wait(50);
+    Fwd(OUT_A);
+    Wait(20);
+    Rev(OUT_C);
+    until (SENSOR_3 == 0);
+  }
+}
+
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Fwd(OUT_C);
+    Rev(OUT_A);
+    Wait(50);
+    Rev(OUT_C);
+    Wait(20);
+    Fwd(OUT_A);
+    until (SENSOR_1 == 0);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  floorLight = EYE;
-  while (true)
-  {
-    OnFwd(DRIVE);
-    if (TOUCH == 1)         // object: turn and push it
-    {
-      OnFwd(OUT_A);
-      OnRev(OUT_C);
-      Wait(30);
-      OnFwd(DRIVE);
-      Wait(150);
-    }
-    if (EYE > floorLight + CHANGE || EYE < floorLight - CHANGE)   // edge
-    {
-      OnRev(DRIVE);
-      Wait(80);
-      OnFwd(OUT_A);
-      OnRev(OUT_C);
-      Wait(70);
-    }
-  }
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Fwd(OUT_A);
+  Rev(OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_A + OUT_C);
+  start light_2;
+  start touch_3;
+  start touch_1;
 }

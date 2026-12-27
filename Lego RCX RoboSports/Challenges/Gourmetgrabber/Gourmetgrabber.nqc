@@ -1,43 +1,75 @@
 // Gourmetgrabber - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, mouth on B, light sensor on 2 at the mouth.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 3, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define EYE     SENSOR_2
-#define WANTED  50      // reading of the chosen ball
-#define MARGIN  4
-#define CHANGE  5
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Rev(OUT_A + OUT_C);
+    Wait(80);
+    Wait(Random(50));
+    Fwd(OUT_A);
+    Wait(Random(100));
+    Fwd(OUT_C);
+    until (SENSOR_1 == 0);
+  }
+}
 
-int empty;
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Rev(OUT_A + OUT_C);
+    Wait(80);
+    Wait(Random(50));
+    Fwd(OUT_C);
+    Wait(Random(100));
+    Fwd(OUT_A);
+    until (SENSOR_3 == 0);
+  }
+}
+
+task light_2_dark()
+{
+  while (true)
+  {
+    until (SENSOR_2 <= 35);
+    PlaySound(SOUND_LOW_BEEP);
+    Rev(OUT_A + OUT_B + OUT_C);
+    Wait(100);
+    Fwd(OUT_A + OUT_B);
+    Wait(Random(100));
+    Fwd(OUT_C);
+    until (SENSOR_2 > 35);
+  }
+}
+
+task light_2_bright()
+{
+  while (true)
+  {
+    until (SENSOR_2 >= 48);
+    PlaySound(SOUND_DOUBLE_BEEP);
+    until (SENSOR_2 < 48);
+  }
+}
 
 task main()
 {
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  empty = EYE;
-  while (true)
-  {
-    OnFwd(DRIVE);
-    until (EYE > empty + CHANGE || EYE < empty - CHANGE);
-    Off(DRIVE);
-    Wait(50);
-    if (EYE >= WANTED - MARGIN && EYE <= WANTED + MARGIN)
-    {
-      PlaySound(SOUND_UP);
-      OnFwd(OUT_B);         // swallow and store
-    }
-    else
-    {
-      PlaySound(SOUND_DOWN);
-      OnRev(OUT_B);         // spit it out
-    }
-    Wait(100);
-    Off(OUT_B);
-    OnRev(DRIVE);
-    Wait(60);
-    OnFwd(OUT_A);
-    Wait(60);
-  }
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Fwd(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_C, 3);
+  On(OUT_A + OUT_B + OUT_C);
+  start touch_1;
+  start touch_3;
+  start light_2_dark;
+  start light_2_bright;
 }

@@ -1,52 +1,72 @@
 // Highgrabber - RoboSports (9730)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, grabber on B, high touch sensor on 1, low touch sensor on 3, light sensor on 2.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 2, light sensor on 3.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define TOUCH2  SENSOR_3
-#define EYE     SENSOR_2
-#define DANGER  40      // darker than this is dangerous
+int count = 0;
+
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Fwd(OUT_A + OUT_B);
+    Wait(70);
+    Rev(OUT_A);
+    Wait(Random(100));
+    Rev(OUT_B);
+    until (SENSOR_1 == 0);
+  }
+}
+
+task touch_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 == 1);
+    count += 1;
+    until (SENSOR_2 == 0);
+  }
+}
+
+task count_1()
+{
+  while (true)
+  {
+    until (count == 1);
+    Off(OUT_A + OUT_B);
+    if (SENSOR_3 <= 40)
+    {
+      PlaySound(SOUND_DOUBLE_BEEP);
+      OnFor(OUT_C, 50);
+    }
+    else
+    {
+      Fwd(OUT_A + OUT_B);
+      On(OUT_A + OUT_B);
+      Wait(80);
+      Rev(OUT_A);
+      Wait(40);
+      Rev(OUT_B);
+      count = 0;
+    }
+    until (count != 1);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
-  SetSensor(SENSOR_2, SENSOR_LIGHT);
-  SetSensor(SENSOR_3, SENSOR_TOUCH);
-  OnFwd(DRIVE);
-  while (true)
-  {
-    if (TOUCH2 == 1)        // low wall
-    {
-      OnRev(DRIVE);
-      Wait(80);
-      OnFwd(OUT_A);
-      Wait(60);
-      OnFwd(DRIVE);
-    }
-    if (TOUCH == 1)         // high tower
-    {
-      Off(DRIVE);
-      Wait(50);
-      if (EYE < DANGER)
-      {
-        PlaySound(SOUND_LOW_BEEP);
-        OnRev(DRIVE);
-        Wait(80);
-        OnFwd(OUT_A);
-        Wait(80);
-        OnFwd(DRIVE);
-      }
-      else
-      {
-        OnFwd(OUT_B);       // take the ball
-        Wait(70);
-        Off(OUT_B);
-        PlaySound(SOUND_DOUBLE_BEEP);
-        StopAllTasks();
-      }
-    }
-  }
+  SetSensor(SENSOR_2, SENSOR_TOUCH);
+  SetSensor(SENSOR_3, SENSOR_LIGHT);
+  count = 0;
+  Rev(OUT_A + OUT_B + OUT_C);
+  SetPower(OUT_A + OUT_B, 3);
+  SetPower(OUT_C, 1);
+  On(OUT_A + OUT_B);
+  start touch_1;
+  start touch_2;
+  start count_1;
 }

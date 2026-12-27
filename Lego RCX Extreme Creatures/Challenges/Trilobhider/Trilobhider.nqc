@@ -1,34 +1,36 @@
 // Trilobhider - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, scoop on B, light sensor on 2 on its back.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define EYE     SENSOR_2
-#define CHANGE  6
-
-int open;
+task light_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 >= 48);
+    while (SENSOR_2 >= 48)
+    {
+      OnFor(OUT_C, 70);
+      OnFor(OUT_A, 40);
+      Rev(OUT_A);
+      OnFor(OUT_A, 10);
+      Fwd(OUT_A);
+      Rev(OUT_C);
+      OnFor(OUT_C, 100);
+      Fwd(OUT_C);
+    }
+    until (SENSOR_2 <= 47);
+    Off(OUT_A + OUT_C);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  open = EYE;               // back uncovered
-  while (true)
-  {
-    OnFwd(OUT_B);           // scoop
-    while (EYE > open - CHANGE)         // move until it is covered
-    {
-      OnFwd(DRIVE);
-      Wait(50 + Random(100));
-      OnFwd(OUT_A);
-      OnRev(OUT_C);
-      Wait(20 + Random(80));
-    }
-    Off(OUT_A + OUT_B + OUT_C);
-    PlaySound(SOUND_DOWN);
-    until (EYE >= open - 2);            // the trash was removed
-    Wait(100);
-  }
+  Fwd(OUT_A + OUT_C);
+  SetPower(OUT_A, 4);
+  SetPower(OUT_C, 7);
+  start light_2;
 }

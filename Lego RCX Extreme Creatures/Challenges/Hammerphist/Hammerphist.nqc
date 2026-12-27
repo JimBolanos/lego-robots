@@ -1,39 +1,42 @@
 // Hammerphist - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, hammer on B, touch sensor on 1, light sensor on 2 looking forward.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, touch sensor on 1, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define EYE     SENSOR_2
-#define CHANGE  5
+sub hammer()
+{
+  if (SENSOR_1 == 1)
+  {
+    Off(OUT_C);
+    OnFor(OUT_A, 500);
+    Toggle(OUT_C);
+    OnFor(OUT_C, 250);
+    Toggle(OUT_C);
+  }
+}
 
-int clear;
+task light_2()
+{
+  while (true)
+  {
+    until (SENSOR_2 <= 41);
+    On(OUT_C);
+    until (SENSOR_2 > 41);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  clear = EYE;
-  until (EYE > clear + CHANGE || EYE < clear - CHANGE);
-  ClearTimer(0);
-  OnFwd(DRIVE);             // race to it
-  until (TOUCH == 1);
-  int ticks = Timer(0);     // how long the trip took
-  Off(DRIVE);
-  ClearTimer(1);
-  while (Timer(1) < 50)     // hammer for 5 seconds
+  SetPower(OUT_C, 7);
+  SetPower(OUT_A, 3);
+  Fwd(OUT_A + OUT_C);
+  start light_2;
+  while (true)
   {
-    OnFwd(OUT_B);
-    Wait(20);
-    OnRev(OUT_B);
-    Wait(20);
+    hammer();
   }
-  Off(OUT_B);
-  ClearTimer(0);
-  OnRev(DRIVE);             // back to the start
-  until (Timer(0) >= ticks);
-  Off(DRIVE);
 }

@@ -1,23 +1,39 @@
 // Glyptotank - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, hand-held touch sensor on 1, light sensor on 2 facing down.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 3, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// Adjust the light values (0 to 100) to your room.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define EYE     SENSOR_2
-#define CHANGE  7
-
-int floorLight;
-
-task warn()
+task light_2()
 {
   while (true)
   {
-    until (EYE < floorLight - CHANGE);  // black line
-    PlaySound(SOUND_LOW_BEEP);
-    Wait(100);
+    until (SENSOR_2 <= 41);
+    PlaySound(SOUND_DOWN);
+    until (SENSOR_2 > 41);
+  }
+}
+
+task touch_1()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Off(OUT_C);
+    until (SENSOR_1 == 0);
+    On(OUT_C);
+  }
+}
+
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    Off(OUT_A);
+    until (SENSOR_3 == 0);
+    On(OUT_A);
   }
 }
 
@@ -25,22 +41,12 @@ task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_2, SENSOR_LIGHT);
-  Wait(100);
-  floorLight = EYE;
-  until (TOUCH == 1);       // start from the sensor held 3 feet away
-  start warn;
-  OnFwd(DRIVE);
-  Wait(150);
-  OnRev(DRIVE);
-  Wait(150);
-  repeat (3)                // side to side
-  {
-    OnFwd(OUT_A);
-    OnRev(OUT_C);
-    Wait(50);
-    OnRev(OUT_A);
-    OnFwd(OUT_C);
-    Wait(50);
-  }
-  Off(DRIVE);
+  SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Fwd(OUT_A);
+  Rev(OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 7);
+  On(OUT_A + OUT_C);
+  start light_2;
+  start touch_1;
+  start touch_3;
 }

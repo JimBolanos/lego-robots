@@ -1,35 +1,55 @@
 // Touchmole - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: drive motors on A and C, left bumper on 1, right bumper on 3.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A, B and C, touch sensors on 1 and 3.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// It reacts when a touch sensor is released: keep them pressed at rest.
 
-#define DRIVE   OUT_A + OUT_C
-#define TOUCH   SENSOR_1
-#define TOUCH2  SENSOR_3
+sub touch_left()
+{
+  if (SENSOR_1 == 1)
+  {
+    On(OUT_A + OUT_C);
+  }
+  else
+  {
+    Off(OUT_A + OUT_C);
+    PlaySound(SOUND_DOUBLE_BEEP);
+    OnFor(OUT_B, Random(100));
+    Toggle(OUT_C);
+    OnFor(OUT_A + OUT_C, 70);
+    Toggle(OUT_C);
+  }
+}
+
+sub touch_right()
+{
+  if (SENSOR_3 == 1)
+  {
+    On(OUT_A + OUT_C);
+  }
+  else
+  {
+    Off(OUT_A + OUT_C);
+    PlaySound(SOUND_DOWN);
+    OnFor(OUT_B, Random(100));
+    Toggle(OUT_A);
+    OnFor(OUT_A + OUT_C, 70);
+    Toggle(OUT_A);
+  }
+}
 
 task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_3, SENSOR_TOUCH);
+  Fwd(OUT_A);
+  Rev(OUT_C);
+  SetPower(OUT_A + OUT_B + OUT_C, 7);
+  On(OUT_A + OUT_C);
   while (true)
   {
-    OnFwd(DRIVE);
-    if (TOUCH2 == 1)        // bumped on the right: turn left
-    {
-      OnRev(DRIVE);
-      Wait(60);
-      OnRev(OUT_A);
-      OnFwd(OUT_C);
-      Wait(50);
-    }
-    if (TOUCH == 1)         // bumped on the left: turn right
-    {
-      OnRev(DRIVE);
-      Wait(60);
-      OnFwd(OUT_A);
-      OnRev(OUT_C);
-      Wait(50);
-    }
+    touch_left();
+    touch_right();
   }
 }

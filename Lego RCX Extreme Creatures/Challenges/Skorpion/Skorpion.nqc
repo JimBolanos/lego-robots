@@ -1,25 +1,36 @@
 // Skorpion - Extreme Creatures (9732)
-// New NQC program written for this repository from the goals of the
-// CD-ROM program. It is NOT a conversion of LEGO's .prg file.
-// Wiring: claws on A, tail on C, head touch sensor on 1, back touch sensor on 3.
-// STATUS: IN TESTING. Times and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, touch sensors on 1 and 3.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
+// It reacts when a touch sensor is released: keep them pressed at rest.
 
-#define TOUCH   SENSOR_1
-#define TOUCH2  SENSOR_3
-
-task claws()
+task touch_1()
 {
   while (true)
   {
-    until (TOUCH == 1);
-    repeat (3)
+    until (SENSOR_1 == 1);
+    until (SENSOR_1 == 0);
+    repeat (2)
     {
-      OnFwd(OUT_A);
-      Wait(25);
-      OnRev(OUT_A);
-      Wait(25);
+      PlaySound(SOUND_CLICK);
+      OnFor(OUT_A, 50);
+      Fwd(OUT_A);
+      OnFor(OUT_A, 50);
+      Rev(OUT_A);
     }
-    Off(OUT_A);
+  }
+}
+
+task touch_3()
+{
+  while (true)
+  {
+    until (SENSOR_3 == 1);
+    until (SENSOR_3 == 0);
+    OnFor(OUT_C, 30);
+    Wait(30);
+    OnFor(OUT_C, 30);
   }
 }
 
@@ -27,14 +38,8 @@ task main()
 {
   SetSensor(SENSOR_1, SENSOR_TOUCH);
   SetSensor(SENSOR_3, SENSOR_TOUCH);
-  start claws;              // both actions can happen at once
-  while (true)
-  {
-    until (TOUCH2 == 1);
-    OnFwd(OUT_C);           // flick the tail
-    Wait(30);
-    OnRev(OUT_C);
-    Wait(30);
-    Off(OUT_C);
-  }
+  Rev(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 1);
+  start touch_1;
+  start touch_3;
 }
