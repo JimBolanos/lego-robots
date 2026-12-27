@@ -1,0 +1,7 @@
+Elephant
+
+The Elephant can walk, raise its trunk, pick up objects and roar like a real elephant. You control it with the buttons of the EV3 Brick. It uses the Color Sensor and the Touch Sensor to control its movements.
+
+To build it you need one EV3 Core Set (45544) and one Expansion Set (45560).
+
+Pages of the building instructions: 251

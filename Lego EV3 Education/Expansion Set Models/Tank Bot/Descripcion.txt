@@ -1,0 +1,7 @@
+Tank Bot
+
+A powerful vehicle that uses two tank treads to provide super grip. It uses the Gyro Sensor to control its movements.
+
+To build it you need one EV3 Core Set (45544) and one Expansion Set (45560).
+
+Pages of the building instructions: 73

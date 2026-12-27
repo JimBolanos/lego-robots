@@ -1,0 +1,7 @@
+Remote Control
+
+A multifunctional hand controller that, via Bluetooth, can control your EV3 models. Use it to control Znap or your own designs. It uses two motors, one Gyro Sensor and one Touch Sensor as input.
+
+To build it you need one EV3 Core Set (45544) and one Expansion Set (45560). To use it with Znap you also need to build Znap, with its own EV3 Brick.
+
+Pages of the building instructions: 76

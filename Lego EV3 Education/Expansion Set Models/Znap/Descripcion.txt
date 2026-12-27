@@ -1,0 +1,7 @@
+Znap
+
+A little cute moving and grumpy monster. Be careful and keep your distance! Znap uses its Ultrasonic Sensor to see objects that come close to it.
+
+To build it you need one EV3 Core Set (45544) and one Expansion Set (45560).
+
+Pages of the building instructions: 174

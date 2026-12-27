@@ -2,14 +2,14 @@
 <p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
-**A free archive of LEGO MINDSTORMS history: 16 sets and 8 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
+**A free archive of LEGO MINDSTORMS history: 17 sets and 8 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
 
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 20 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 23 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 29 robots"></a>
 <a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="12%" alt="SPIKE Prime: 37 lessons"></a>
@@ -23,7 +23,7 @@
 | **Scout** | [LEGO MINDSTORMS Robotics Discovery Set (9735)](#scout) |
 | **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
-| **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set) |
+| **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set) |
 | **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
@@ -35,10 +35,10 @@
 
 ## 🏆 What we have achieved
 
-- **16 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
+- **17 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
 - **More than 350 PDFs, 650 videos and 500 programs**, sorted by set and by robot.
 - **The 12 bonus models of NXT 2.0 together again**, all with building instructions. LEGO no longer has them on its site.
-- **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 bonus models and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
+- **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 bonus models, the EV3 Expansion Set and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
 - **A free app** for Mac, Windows and Linux to browse everything, in English and Spanish.
 
 The robots belong to LEGO and to the fans who designed them. Each set page gives them credit.
@@ -292,6 +292,22 @@ The four models of the Education core set (45544), with building videos and EV3 
 <td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" height="95" alt="Robot Arm H25"></a><br><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
 </tr></table>
 
+<a name="ev3-expansion-set"></a>
+
+### LEGO MINDSTORMS Education EV3 Expansion Set (45560)
+
+The six models of the Expansion Set (45560), with PDF building instructions, the original EV3 Lab programs, [Pybricks versions](Lego%20EV3%20Education/README.md#-pybricks-versions-test) in testing and videos. **[See the files →](Lego%20EV3%20Education/README.md#-expansion-set-robots)**
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Tank%20Bot/Tank%20Bot.png" height="95" alt="Tank Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><b>Tank Bot</b></a><br><sub>Two tank treads for super grip, and it draws shapes on the floor</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-znap"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Znap/Znap.png" height="95" alt="Znap"></a><br><a href="Lego%20EV3%20Education/README.md#bot-znap"><b>Znap</b></a><br><sub>A grumpy little monster: keep your distance or it bites</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Stair%20Climber/Stair%20Climber.png" height="95" alt="Stair Climber"></a><br><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><b>Stair Climber</b></a><br><sub>Climbs the stairs, as many steps as you tell it</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-elephant"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Elephant/Elephant.png" height="95" alt="Elephant"></a><br><a href="Lego%20EV3%20Education/README.md#bot-elephant"><b>Elephant</b></a><br><sub>Walks, roars and picks up objects with its trunk</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Remote%20Control/Remote%20Control.png" height="95" alt="Remote Control"></a><br><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><b>Remote Control</b></a><br><sub>Moves Znap, or your own robots, over Bluetooth</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Spinner%20Factory/Spinner%20Factory.png" height="95" alt="Spinner Factory"></a><br><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><b>Spinner Factory</b></a><br><sub>Builds the spinning top that you choose and launches it</sub></td>
+</tr></table>
+
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
 <a name="boost"></a>
@@ -402,10 +418,10 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 
 | Language | Hardware | Projects |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 bonus models (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 bonus models (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Expansion Set (test)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (word blocks) | SPIKE Prime | [Lessons of the SPIKE Prime set](Lego%20SPIKE%20Prime) |
-| **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) |
+| **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) · [EV3 Expansion Set](Lego%20EV3%20Education/README.md#-expansion-set-robots) |
 | **EV3 Classroom** (word blocks) | EV3 | [Robots of the EV3 Education set](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
 | **NQC** | RCX, Scout | [RIS 2.0 programs](Lego%20RCX%202.0) · [RIS 1.0 challenges](Lego%20RCX%201.0#challenges-and-programs) · [RCX Plus kits](#rcx-expansion-sets) · [Scout Robotics Discovery Set](Lego%20Scout%20Robotics%20Discovery%20Set) |

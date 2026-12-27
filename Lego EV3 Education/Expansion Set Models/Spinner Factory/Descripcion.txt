@@ -1,0 +1,7 @@
+Spinner Factory
+
+A real production line that allows you to control the design sequence and launch of your spinning top. It uses six motors, one Touch Sensor and two Color Sensors to control its movements.
+
+To build it you need two EV3 Core Sets (45544) and one Expansion Set (45560). The model needs two EV3 Bricks.
+
+Pages of the building instructions: 480

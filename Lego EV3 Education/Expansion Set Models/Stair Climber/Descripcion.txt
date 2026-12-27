@@ -1,0 +1,7 @@
+Stair Climber
+
+A stair climbing vehicle that can climb most kinds of stairs. It uses the Gyro Sensor, the Touch Sensor and motors to control its movements.
+
+To build it you need one EV3 Core Set (45544) and one Expansion Set (45560).
+
+Pages of the building instructions: 163
