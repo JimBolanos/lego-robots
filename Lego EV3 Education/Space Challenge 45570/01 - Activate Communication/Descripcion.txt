@@ -1,0 +1,6 @@
+Mission 1: Activate Communication
+
+Raise the satellite dish.
+
+You need the EV3 Core Set (45544) and the Space Challenge set (45570).
+Build the Communication Station for the mat, and the Space Driving Base with its module for the robot.

@@ -1,0 +1,6 @@
+Mission 2: Assemble Your Crew
+
+Bring the flight commander to the base.
+
+You need the EV3 Core Set (45544) and the Space Challenge set (45570).
+Build the Flight Crew for the mat, and the Space Driving Base with its module for the robot.

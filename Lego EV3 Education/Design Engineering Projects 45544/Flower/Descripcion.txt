@@ -1,0 +1,7 @@
+Flower
+
+Opens with light and reacts to touch.
+
+Sample solution of the Design Engineering project "Make It Smarter: And Adaptable". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 61

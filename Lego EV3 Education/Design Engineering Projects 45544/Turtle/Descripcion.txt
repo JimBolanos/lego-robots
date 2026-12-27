@@ -1,0 +1,7 @@
+Turtle
+
+Sleeps, and wakes up when you turn it.
+
+Sample solution of the Design Engineering project "Make It Smarter: With A Sensor". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 37

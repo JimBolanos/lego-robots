@@ -1,0 +1,7 @@
+Pen Arm
+
+An arm that draws with a pen.
+
+Sample solution of the Design Engineering project "Make A System: That Manufactures". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 93

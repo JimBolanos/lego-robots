@@ -1,0 +1,7 @@
+Anglerfish
+
+Swim it with your hands and feed it.
+
+Sample solution of the Design Engineering project "Make It Smarter: And Healthier". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 87

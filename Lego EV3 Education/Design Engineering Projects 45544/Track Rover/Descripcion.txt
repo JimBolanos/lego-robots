@@ -1,0 +1,7 @@
+Track Rover
+
+Follows a line and says the colors that it sees.
+
+Sample solution of the Design Engineering project "Make A System: That Communicates". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 36

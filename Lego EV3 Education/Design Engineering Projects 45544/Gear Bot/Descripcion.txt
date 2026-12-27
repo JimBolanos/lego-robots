@@ -1,0 +1,7 @@
+Gear Bot
+
+Its gears give it force to climb a ramp.
+
+Sample solution of the Design Engineering project "Make It Move: Up An Incline". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 42

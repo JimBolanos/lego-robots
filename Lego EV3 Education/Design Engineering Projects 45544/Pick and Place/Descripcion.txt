@@ -1,0 +1,7 @@
+Pick and Place
+
+An arm that takes a cube to another place.
+
+Sample solution of the Design Engineering project "Make A System: That Picks and Places". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 66

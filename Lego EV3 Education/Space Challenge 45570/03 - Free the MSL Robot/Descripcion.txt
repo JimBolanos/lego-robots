@@ -1,0 +1,6 @@
+Mission 3: Free the MSL Robot
+
+Take the MSL robot out of the crater.
+
+You need the EV3 Core Set (45544) and the Space Challenge set (45570).
+Build the Crater and MSL for the mat, and the Space Driving Base with its module for the robot.

@@ -1,0 +1,7 @@
+Insect
+
+Walks, and reacts when something comes close.
+
+Sample solution of the Design Engineering project "Make It Smarter: And Faster". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 80

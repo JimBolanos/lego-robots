@@ -2,14 +2,14 @@
 <p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center"><img src="assets/banner.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
-**A free archive of LEGO MINDSTORMS history: 17 sets and 8 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
+**A free archive of LEGO MINDSTORMS history: 18 sets and 8 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
 
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="12%" alt="Droid Developer Kit"></a>
 <a href="#scout"><img src="assets/card-scout.png" width="12%" alt="Scout: 3 robots"></a>
 <a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="12%" alt="RCX: 12 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="12%" alt="NXT: 20 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 29 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="12%" alt="EV3: 44 robots"></a>
 <a href="#boost"><img src="assets/card-boost.png" width="12%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="12%" alt="Robot Inventor: 26 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="12%" alt="SPIKE Prime: 37 lessons"></a>
@@ -23,7 +23,7 @@
 | **Scout** | [LEGO MINDSTORMS Robotics Discovery Set (9735)](#scout) |
 | **RCX** | [LEGO MINDSTORMS Robotics Invention System 2.0 (3804)](#rcx-20-set-3804) · [Pro challenges](#rcx-pro-challenges)<br>[LEGO MINDSTORMS Robotics Invention System 1.0 (9719)](#rcx)<br>[Plus kits: Exploration Mars, RoboSports, Extreme Creatures, Ultimate Builders Set](#rcx-expansion-sets) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527) |
-| **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set) |
+| **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[Design Engineering robots (45544)](#ev3-design-engineering)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set)<br>[LEGO MINDSTORMS Education EV3 Space Challenge (45570)](#ev3-space-challenge) |
 | **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
@@ -35,7 +35,7 @@
 
 ## 🏆 What we have achieved
 
-- **17 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
+- **18 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
 - **More than 350 PDFs, 650 videos and 500 programs**, sorted by set and by robot.
 - **The 12 bonus models of NXT 2.0 together again**, all with building instructions. LEGO no longer has them on its site.
 - **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 bonus models, the EV3 Expansion Set and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
@@ -292,6 +292,32 @@ The four models of the Education core set (45544), with building videos and EV3 
 <td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><img src="Lego%20EV3%20Education/Core%20Set%20Models/Robot%20Arm%20H25/Robot%20Arm%20H25.png" height="95" alt="Robot Arm H25"></a><br><a href="Lego%20EV3%20Education/README.md#bot-robot-arm-h25"><b>Robot Arm H25</b></a><br><sub>Picks up objects and moves them to other places</sub></td>
 </tr></table>
 
+<a name="ev3-design-engineering"></a>
+
+### EV3 Education: Design Engineering robots (45544)
+
+The 15 sample robots of the Design Engineering Projects: a gorilla, an insect, a robot that draws and more, with PDF building instructions, EV3 Lab programs and videos. **[See the files →](Lego%20EV3%20Education/README.md#-design-engineering-robots)**
+
+<table><tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-bevel-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Bevel%20Bot/Bevel%20Bot.png" height="80" alt="Bevel Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-bevel-bot"><b>Bevel Bot</b></a><br><sub>Two bevel gears move it with one motor</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-speed-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Speed%20Bot/Speed%20Bot.png" height="80" alt="Speed Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-speed-bot"><b>Speed Bot</b></a><br><sub>Measures its speed and shows it on the screen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-toddle-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Toddle%20Bot/Toddle%20Bot.png" height="80" alt="Toddle Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-toddle-bot"><b>Toddle Bot</b></a><br><sub>Walks without wheels</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-gear-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Gear%20Bot/Gear%20Bot.png" height="80" alt="Gear Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-gear-bot"><b>Gear Bot</b></a><br><sub>Its gears give it force to climb a ramp</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-plot-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Plot%20Bot/Plot%20Bot.png" height="80" alt="Plot Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-plot-bot"><b>Plot Bot</b></a><br><sub>Draws shapes on paper with a pen</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-turtle"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Turtle/Turtle.png" height="80" alt="Turtle"></a><br><a href="Lego%20EV3%20Education/README.md#bot-turtle"><b>Turtle</b></a><br><sub>Sleeps, and wakes up when you turn it</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-insect"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Insect/Insect.png" height="80" alt="Insect"></a><br><a href="Lego%20EV3%20Education/README.md#bot-insect"><b>Insect</b></a><br><sub>Walks, and reacts when something comes close</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-flower"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Flower/Flower.png" height="80" alt="Flower"></a><br><a href="Lego%20EV3%20Education/README.md#bot-flower"><b>Flower</b></a><br><sub>Opens with light and reacts to touch</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-gorilla"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Gorilla/Gorilla.png" height="80" alt="Gorilla"></a><br><a href="Lego%20EV3%20Education/README.md#bot-gorilla"><b>Gorilla</b></a><br><sub>Wakes up, roars and eats what you give it</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-anglerfish"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Anglerfish/Anglerfish.png" height="80" alt="Anglerfish"></a><br><a href="Lego%20EV3%20Education/README.md#bot-anglerfish"><b>Anglerfish</b></a><br><sub>Swim it with your hands and feed it</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-ball-conveyor"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Ball%20Conveyor/Ball%20Conveyor.png" height="80" alt="Ball Conveyor"></a><br><a href="Lego%20EV3%20Education/README.md#bot-ball-conveyor"><b>Ball Conveyor</b></a><br><sub>Lifts a steel ball and drops it on a ramp</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-pick-and-place"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Pick%20and%20Place/Pick%20and%20Place.png" height="80" alt="Pick and Place"></a><br><a href="Lego%20EV3%20Education/README.md#bot-pick-and-place"><b>Pick and Place</b></a><br><sub>An arm that takes a cube to another place</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-pen-arm"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Pen%20Arm/Pen%20Arm.png" height="80" alt="Pen Arm"></a><br><a href="Lego%20EV3%20Education/README.md#bot-pen-arm"><b>Pen Arm</b></a><br><sub>An arm that draws with a pen</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-sorter-bot"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Sorter%20Bot/Sorter%20Bot.png" height="80" alt="Sorter Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-sorter-bot"><b>Sorter Bot</b></a><br><sub>Drives each color to its place</sub></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20EV3%20Education/README.md#bot-track-rover"><img src="Lego%20EV3%20Education/Design%20Engineering%20Projects%2045544/Track%20Rover/Track%20Rover.png" height="80" alt="Track Rover"></a><br><a href="Lego%20EV3%20Education/README.md#bot-track-rover"><b>Track Rover</b></a><br><sub>Follows a line and says the colors that it sees</sub></td>
+</tr></table>
+
 <a name="ev3-expansion-set"></a>
 
 ### LEGO MINDSTORMS Education EV3 Expansion Set (45560)
@@ -299,13 +325,30 @@ The four models of the Education core set (45544), with building videos and EV3 
 The six models of the Expansion Set (45560), with PDF building instructions, the original EV3 Lab programs, [Pybricks versions](Lego%20EV3%20Education/README.md#-pybricks-versions-test) in testing and videos. **[See the files →](Lego%20EV3%20Education/README.md#-expansion-set-robots)**
 
 <table><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Tank%20Bot/Tank%20Bot.png" height="95" alt="Tank Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><b>Tank Bot</b></a><br><sub>Two tank treads for super grip, and it draws shapes on the floor</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-znap"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Znap/Znap.png" height="95" alt="Znap"></a><br><a href="Lego%20EV3%20Education/README.md#bot-znap"><b>Znap</b></a><br><sub>A grumpy little monster: keep your distance or it bites</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Stair%20Climber/Stair%20Climber.png" height="95" alt="Stair Climber"></a><br><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><b>Stair Climber</b></a><br><sub>Climbs the stairs, as many steps as you tell it</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Tank%20Bot/Tank%20Bot.png" height="95" alt="Tank Bot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-tank-bot"><b>Tank Bot</b></a><br><sub>Two tank treads for super grip, and it draws shapes on the floor</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-znap"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Znap/Znap.png" height="95" alt="Znap"></a><br><a href="Lego%20EV3%20Education/README.md#bot-znap"><b>Znap</b></a><br><sub>A grumpy little monster: keep your distance or it bites</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Stair%20Climber/Stair%20Climber.png" height="95" alt="Stair Climber"></a><br><a href="Lego%20EV3%20Education/README.md#bot-stair-climber"><b>Stair Climber</b></a><br><sub>Climbs the stairs, as many steps as you tell it</sub></td>
 </tr><tr>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-elephant"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Elephant/Elephant.png" height="95" alt="Elephant"></a><br><a href="Lego%20EV3%20Education/README.md#bot-elephant"><b>Elephant</b></a><br><sub>Walks, roars and picks up objects with its trunk</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Remote%20Control/Remote%20Control.png" height="95" alt="Remote Control"></a><br><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><b>Remote Control</b></a><br><sub>Moves Znap, or your own robots, over Bluetooth</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><img src="Lego%20EV3%20Education/Expansion%20Set%20Models/Spinner%20Factory/Spinner%20Factory.png" height="95" alt="Spinner Factory"></a><br><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><b>Spinner Factory</b></a><br><sub>Builds the spinning top that you choose and launches it</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-elephant"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Elephant/Elephant.png" height="95" alt="Elephant"></a><br><a href="Lego%20EV3%20Education/README.md#bot-elephant"><b>Elephant</b></a><br><sub>Walks, roars and picks up objects with its trunk</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Remote%20Control/Remote%20Control.png" height="95" alt="Remote Control"></a><br><a href="Lego%20EV3%20Education/README.md#bot-remote-control"><b>Remote Control</b></a><br><sub>Moves Znap, or your own robots, over Bluetooth</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><img src="Lego%20EV3%20Education/Expansion%20Set%2045560/Spinner%20Factory/Spinner%20Factory.png" height="95" alt="Spinner Factory"></a><br><a href="Lego%20EV3%20Education/README.md#bot-spinner-factory"><b>Spinner Factory</b></a><br><sub>Builds the spinning top that you choose and launches it</sub></td>
+</tr></table>
+
+<a name="ev3-space-challenge"></a>
+
+### LEGO MINDSTORMS Education EV3 Space Challenge (45570)
+
+Seven missions on Mars, with the models, the robot, the programs and the videos. **[See the missions →](Lego%20EV3%20Education/README.md#-space-challenge)**
+
+<table><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-activate-communication"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/01%20-%20Activate%20Communication/01%20-%20Activate%20Communication.png" height="80" alt="Activate Communication"></a><br><a href="Lego%20EV3%20Education/README.md#bot-activate-communication"><b>Activate Communication</b></a><br><sub>Raise the satellite dish</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-assemble-your-crew"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/02%20-%20Assemble%20Your%20Crew/02%20-%20Assemble%20Your%20Crew.png" height="80" alt="Assemble Your Crew"></a><br><a href="Lego%20EV3%20Education/README.md#bot-assemble-your-crew"><b>Assemble Your Crew</b></a><br><sub>Bring the flight commander to the base</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-free-the-msl-robot"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/03%20-%20Free%20the%20MSL%20Robot/03%20-%20Free%20the%20MSL%20Robot.png" height="80" alt="Free the MSL Robot"></a><br><a href="Lego%20EV3%20Education/README.md#bot-free-the-msl-robot"><b>Free the MSL Robot</b></a><br><sub>Take the MSL robot out of the crater</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-launch-the-satellite"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/04%20-%20Launch%20the%20Satellite/04%20-%20Launch%20the%20Satellite.png" height="80" alt="Launch the Satellite"></a><br><a href="Lego%20EV3%20Education/README.md#bot-launch-the-satellite"><b>Launch the Satellite</b></a><br><sub>Put the satellite into orbit</sub></td>
+</tr><tr>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-return-the-rock-samples"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/05%20-%20Return%20the%20Rock%20Samples/05%20-%20Return%20the%20Rock%20Samples.png" height="80" alt="Return the Rock Samples"></a><br><a href="Lego%20EV3%20Education/README.md#bot-return-the-rock-samples"><b>Return the Rock Samples</b></a><br><sub>Bring the rocks of Mars to the base</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-secure-your-power-supply"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/06%20-%20Secure%20Your%20Power%20Supply/06%20-%20Secure%20Your%20Power%20Supply.png" height="80" alt="Secure Your Power Supply"></a><br><a href="Lego%20EV3%20Education/README.md#bot-secure-your-power-supply"><b>Secure Your Power Supply</b></a><br><sub>Turn on the solar panel</sub></td>
+<td align="center" valign="top" width="25%"><a href="Lego%20EV3%20Education/README.md#bot-initiate-launch"><img src="Lego%20EV3%20Education/Space%20Challenge%2045570/07%20-%20Initiate%20Launch/07%20-%20Initiate%20Launch.png" height="80" alt="Initiate Launch"></a><br><a href="Lego%20EV3%20Education/README.md#bot-initiate-launch"><b>Initiate Launch</b></a><br><sub>Press the button and launch the rocket</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
@@ -421,7 +464,7 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 | **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 bonus models (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Expansion Set (test)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (word blocks) | SPIKE Prime | [Lessons of the SPIKE Prime set](Lego%20SPIKE%20Prime) |
-| **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) · [EV3 Expansion Set](Lego%20EV3%20Education/README.md#-expansion-set-robots) |
+| **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) · [EV3 Education: Design Engineering, Expansion Set, Space Challenge](Lego%20EV3%20Education/README.md) |
 | **EV3 Classroom** (word blocks) | EV3 | [Robots of the EV3 Education set](Lego%20EV3%20Education) |
 | **NXT-G** | NXT | [Robots of the NXT 2.0 set](Lego%20NXT%202.0) |
 | **NQC** | RCX, Scout | [RIS 2.0 programs](Lego%20RCX%202.0) · [RIS 1.0 challenges](Lego%20RCX%201.0#challenges-and-programs) · [RCX Plus kits](#rcx-expansion-sets) · [Scout Robotics Discovery Set](Lego%20Scout%20Robotics%20Discovery%20Set) |

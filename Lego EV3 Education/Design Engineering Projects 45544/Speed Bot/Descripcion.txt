@@ -1,0 +1,7 @@
+Speed Bot
+
+Measures its speed and shows it on the screen.
+
+Sample solution of the Design Engineering project "Make It Move: And Display Speed". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 28

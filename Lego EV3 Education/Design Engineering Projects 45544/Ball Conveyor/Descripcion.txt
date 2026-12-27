@@ -1,0 +1,7 @@
+Ball Conveyor
+
+Lifts a steel ball and drops it on a ramp.
+
+Sample solution of the Design Engineering project "Make A System: That Moves A Ball". You build it with the EV3 Core Set (45544).
+
+Pages of the building instructions: 81
