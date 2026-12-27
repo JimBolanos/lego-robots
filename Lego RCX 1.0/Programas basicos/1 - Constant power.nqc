@@ -7,5 +7,6 @@
 task main()
 {
   PlaySound(SOUND_DOUBLE_BEEP);
-  OnFwd(OUT_A + OUT_C);     // until you press Run again
+  OnFwd(OUT_A + OUT_C);
+  while (true);             // until you press Run again
 }

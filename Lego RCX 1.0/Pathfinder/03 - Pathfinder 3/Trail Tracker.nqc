@@ -1,36 +1,37 @@
 // Trail Tracker (Pathfinder 3) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// NQC version of LEGO's .prg program, made from its blocks.
 // Wiring: motors on A and C, touch sensor on 1, light sensor on 2.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define MOTORS  OUT_A + OUT_C
-#define BUMPER  SENSOR_1
-#define EYE     SENSOR_2
+#define DARK    38      // dark: from 0 to 38
+#define BRIGHT  41      // bright: from 41 to 100
 
-#define MARGIN  5
-
-int line;
+task touch()
+{
+  while (true)
+  {
+    until (SENSOR_1 == 1);
+    Off(OUT_A + OUT_C);     // stop
+    until (SENSOR_1 == 0);
+  }
+}
 
 task main()
 {
-  SetSensor(BUMPER, SENSOR_TOUCH);
-  SetSensor(EYE, SENSOR_LIGHT);
-  Wait(100);
-  line = EYE;           // start with the sensor over the dark line
-
-  while (BUMPER == 0)   // press the touch sensor to stop
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Rev(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_C);
+  start touch;
+  while (true)              // follow the line
   {
-    if (EYE <= line + MARGIN)
-    {
-      OnFwd(OUT_A);
-      Off(OUT_C);
-    }
-    else
-    {
-      OnFwd(OUT_C);
-      Off(OUT_A);
-    }
+    until (SENSOR_2 <= DARK);
+    Off(OUT_A + OUT_C);
+    On(OUT_A);
+    until (SENSOR_2 >= BRIGHT);
+    Off(OUT_A + OUT_C);
+    On(OUT_C);
   }
-  Off(MOTORS);
 }

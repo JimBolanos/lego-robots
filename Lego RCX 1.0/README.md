@@ -51,7 +51,7 @@
 
 The 12 challenges of the CD-ROM. The `.prg` files are RCX Code programs: download them and open them with the Robotics Invention System 1.0 software (GitHub cannot display them). The Constructopedia has building instructions for models 1 and 2 only.
 
-The `.nqc` files are new programs written from the goals of each challenge, not conversions of the `.prg` files. **They are in testing**: times, power and light thresholds can be adjusted.
+The `.nqc` files are NQC versions of the `.prg` files, made from their blocks: same ports, times, power and light values. **They are in testing**: they compile and were checked in a simple simulator, but not yet on a real RCX. Adjust the light values to your room.
 
 | Model | Challenge | Program it to | Program | NQC | Card |
 |---|---|---|:-:|:-:|:-:|

@@ -1,20 +1,22 @@
 // Robobumper (Robo 2) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
-// Wiring: motor on A, touch sensor on 1.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
-
-#define MOTORS  OUT_A + OUT_C
-#define BUMPER  SENSOR_1
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motor on A, touch sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
 task main()
 {
-  SetSensor(BUMPER, SENSOR_TOUCH);
+  SetSensor(SENSOR_2, SENSOR_TOUCH);
+  Fwd(OUT_A);
+  SetPower(OUT_A, 1);
+  On(OUT_A);
   while (true)
   {
-    OnFwd(MOTORS);
-    until (BUMPER == 1);
-    OnRev(MOTORS);
-    Wait(150);          // back up for more than 1 second
+    until (SENSOR_2 == 1);
+    PlaySound(SOUND_CLICK);
+    Toggle(OUT_A);          // go back
+    Wait(160);
+    Toggle(OUT_A);          // and forward again
+    until (SENSOR_2 == 0);
   }
 }

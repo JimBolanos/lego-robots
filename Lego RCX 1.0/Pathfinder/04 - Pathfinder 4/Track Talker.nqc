@@ -1,62 +1,37 @@
 // Track Talker (Pathfinder 4) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
-// Wiring: motors on A and C, touch sensor on 1, light sensor on 2.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// NQC version of LEGO's .prg program, made from its blocks.
+// Wiring: motors on A and C, light sensor on 2.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define MOTORS  OUT_A + OUT_C
-#define BUMPER  SENSOR_1
-#define EYE     SENSOR_2
+#define DARK    38      // dark: from 0 to 38
+#define BRIGHT  41      // bright: from 41 to 100
+#define COLOR   51      // it beeps from 51 to 100
 
-// Before it starts: put the sensor over the chosen color and press the
-// touch sensor, then put it over the line and press it again.
-#define MARGIN  5
-
-int color;
-int line;
-int count;
-
-sub waitPress()
+task talk()
 {
-  until (BUMPER == 1);
-  until (BUMPER == 0);
-  PlaySound(SOUND_CLICK);
+  while (true)
+  {
+    until (SENSOR_2 >= COLOR);
+    PlaySound(SOUND_CLICK);
+    until (SENSOR_2 < COLOR);
+  }
 }
 
 task main()
 {
-  SetSensor(BUMPER, SENSOR_TOUCH);
-  SetSensor(EYE, SENSOR_LIGHT);
-  waitPress();
-  color = EYE;
-  waitPress();
-  line = EYE;
-  Wait(100);
-  count = 0;
-
-  while (true)
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Rev(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_C);
+  start talk;
+  while (true)              // follow the line
   {
-    if (EYE <= line + MARGIN)
-    {
-      OnFwd(OUT_A);
-      Off(OUT_C);
-    }
-    else
-    {
-      OnFwd(OUT_C);
-      Off(OUT_A);
-    }
-
-    if (EYE >= color - 2 && EYE <= color + 2)
-    {
-      count += 1;
-      if (count == 10)  // the color stayed there: beep once
-        PlaySound(SOUND_DOUBLE_BEEP);
-    }
-    else
-    {
-      count = 0;
-    }
-    Wait(1);
+    until (SENSOR_2 <= DARK);
+    Off(OUT_A + OUT_C);
+    On(OUT_A);
+    until (SENSOR_2 >= BRIGHT);
+    Off(OUT_A + OUT_C);
+    On(OUT_C);
   }
 }

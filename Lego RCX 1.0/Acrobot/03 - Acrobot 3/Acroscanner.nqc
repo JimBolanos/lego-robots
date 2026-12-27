@@ -1,36 +1,41 @@
 // Acroscanner (Acrobot 3) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// NQC version of LEGO's .prg program, made from its blocks.
 // Wiring: motors on A and C, light sensor on 2.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define MOTORS  OUT_A + OUT_C
-#define EYE     SENSOR_2
+// The color that it looks for, as the light sensor reads it
+#define COLOR_MIN  33
+#define COLOR_MAX  41
 
-#define CHANGE  8       // difference between the floor and the color
-#define FLIP    30
-
-int floorLight;
-
-sub flip()
+sub flip()                  // onto its back
 {
-  OnRev(MOTORS);
-  Wait(FLIP);
-  OnFwd(MOTORS);
+  Toggle(OUT_A + OUT_C);
+  Wait(40);
+  Toggle(OUT_A + OUT_C);
+  Wait(30);
+  Off(OUT_A + OUT_C);
+}
+
+sub flip_fwd()              // onto its front again
+{
+  On(OUT_A + OUT_C);
+  Wait(50);
+  Toggle(OUT_A + OUT_C);
+  Wait(60);
+  Toggle(OUT_A + OUT_C);
+  Off(OUT_A + OUT_C);
 }
 
 task main()
 {
-  SetSensor(EYE, SENSOR_LIGHT);
-  Wait(100);
-  floorLight = EYE;
-  OnFwd(MOTORS);
-  until (EYE > floorLight + CHANGE || EYE < floorLight - CHANGE);
-
-  PlaySound(SOUND_DOUBLE_BEEP);
-  flip();               // onto its back
-  Wait(300);
-  flip();               // onto its front again
-  Wait(100);
-  Off(MOTORS);
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Rev(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_A + OUT_C);
+  until (SENSOR_2 >= COLOR_MIN && SENSOR_2 <= COLOR_MAX);
+  PlaySound(SOUND_DOWN);
+  flip();
+  OnFor(OUT_A + OUT_C, 200);
+  flip_fwd();
 }

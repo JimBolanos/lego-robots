@@ -1,31 +1,29 @@
 // Light Tracker (Pathfinder 2) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// NQC version of LEGO's .prg program, made from its blocks.
 // Wiring: motors on A and C, light sensor on 2.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define MOTORS  OUT_A + OUT_C
-#define EYE     SENSOR_2
-
-#define CHANGE  5       // how much brighter the lamp is than the room
-
-int room;
+#define BRIGHT  60      // bright: from 60 to 100
 
 task main()
 {
-  SetSensor(EYE, SENSOR_LIGHT);
-  Wait(100);
-  room = EYE;           // start facing away from the lamp
+  SetSensor(SENSOR_2, SENSOR_LIGHT);
+  Fwd(OUT_A + OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
   while (true)
   {
-    if (EYE > room + CHANGE)
+    if (SENSOR_2 < BRIGHT)  // dark: turn a little and look again
     {
-      OnFwd(MOTORS);    // light ahead
+      On(OUT_C);
+      Wait(Random(200));    // from 0 to 2 seconds
+      On(OUT_A);
+      Wait(Random(200));
+      Off(OUT_A + OUT_C);
     }
-    else
+    if (SENSOR_2 >= BRIGHT) // it sees the light: go
     {
-      OnFwd(OUT_A);     // spin to look for it
-      OnRev(OUT_C);
+      On(OUT_A + OUT_C);
     }
   }
 }

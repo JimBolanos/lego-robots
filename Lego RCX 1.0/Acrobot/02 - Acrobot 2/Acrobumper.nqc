@@ -1,25 +1,29 @@
 // Acrobumper (Acrobot 2) - RCX 1.0 (9719)
-// New NQC program written for this repository from the goals of the
-// CD-ROM challenge. It is NOT a conversion of LEGO's .prg program.
+// NQC version of LEGO's .prg program, made from its blocks.
 // Wiring: motors on A and C, touch sensor on 1.
-// STATUS: IN TESTING. Times, power and light thresholds can be adjusted.
+// STATUS: IN TESTING. Not yet run on a real RCX. If a motor turns the wrong
+// way, turn its connector around.
 
-#define MOTORS  OUT_A + OUT_C
-#define BUMPER  SENSOR_1
-
-#define FLIP    30
+sub touch()
+{
+  until (SENSOR_1 == 1);
+  PlaySound(SOUND_CLICK);
+  Toggle(OUT_A + OUT_C);    // each sudden change flips it
+  Wait(80);
+  Toggle(OUT_A + OUT_C);
+  Wait(80);
+  Toggle(OUT_A + OUT_C);
+}
 
 task main()
 {
-  SetSensor(BUMPER, SENSOR_TOUCH);
+  SetSensor(SENSOR_1, SENSOR_TOUCH);
+  Fwd(OUT_A);
+  Rev(OUT_C);
+  SetPower(OUT_A + OUT_C, 7);
+  On(OUT_A + OUT_C);
   while (true)
   {
-    OnFwd(MOTORS);
-    until (BUMPER == 1);
-    OnRev(MOTORS);      // flip
-    Wait(FLIP);
-    OnFwd(MOTORS);
-    Wait(100);
-    until (BUMPER == 0);
+    touch();
   }
 }
