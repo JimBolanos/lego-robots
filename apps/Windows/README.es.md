@@ -6,7 +6,7 @@
 
 ## Instalación
 
-Necesita Windows 10 u 11 con Microsoft Edge o Google Chrome. **En pruebas:** este instalador todavía no se ha probado en una PC con Windows.
+Necesita Windows 10 u 11 con Microsoft Edge o Google Chrome.
 
 1. Descarga el zip, haz clic derecho y elige **Extraer todo**.
 2. Abre la carpeta extraída y haz doble clic en **install.bat**. Si Windows avisa sobre el archivo, elige **Más información → Ejecutar de todas formas**.
