@@ -1,6 +1,6 @@
 <a name="lego-mindstorms-robots"></a>
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
-<p align="center"><img src="assets/banner.png" width="100%" alt="Robots LEGO MINDSTORMS: instrucciones de armado, programas y videos"></p>
+<p align="center"><img src="assets/banner-robots.png" width="100%" alt="Robots LEGO MINDSTORMS: instrucciones de armado, programas y videos"></p>
 
 **Un archivo gratis de la historia de LEGO MINDSTORMS: 24 sets y 9 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
 
