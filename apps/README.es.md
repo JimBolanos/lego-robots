@@ -1,14 +1,16 @@
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
 
-# App Robot Encyclopedia
+# App MINDSTORMS Encyclopedia
+
+Antes se llamaba *Robot Encyclopedia*. Es una app hecha por un aficionado: no es oficial. LEGO y MINDSTORMS son marcas del Grupo LEGO, que no la patrocina ni la respalda.
 
 Todo este archivo como una app, con su propio reproductor de video.
 
 | Sistema | Descarga | Guía |
 |---|---|---|
-| **Mac** | [**⬇ RobotEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/RobotEncyclopedia-Mac.zip) | [Cómo instalar](Mac/README.es.md) |
-| **Windows** | [**⬇ RobotEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/RobotEncyclopedia-Windows.zip) | [Cómo instalar](Windows/README.es.md) |
-| **Linux** | [**⬇ RobotEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/RobotEncyclopedia-Linux.zip) | [Cómo instalar](Linux/README.es.md) |
+| **Mac** | [**⬇ MindstormsEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/MindstormsEncyclopedia-Mac.zip) | [Cómo instalar](Mac/README.es.md) |
+| **Windows** | [**⬇ MindstormsEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/MindstormsEncyclopedia-Windows.zip) | [Cómo instalar](Windows/README.es.md) |
+| **Linux** | [**⬇ MindstormsEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/MindstormsEncyclopedia-Linux.zip) | [Cómo instalar](Linux/README.es.md) |
 
 > **En Mac**, macOS pide permiso la primera vez: permite la app en **Ajustes del Sistema → Privacidad y seguridad → Abrir de todos modos**. [Pasos](Mac/README.es.md#dale-permiso-en-privacidad-y-seguridad)
 
