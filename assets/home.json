@@ -1,11 +1,11 @@
 [
  {"name": "MicroScout", "card": "card-microscout.svg", "tone": "#2f62c4", "sets": ["Lego Droid Developer Kit", "Lego Dark Side Developer Kit"], "es": ["Set 9748", "Droid Developer Kit"], "en": ["Set 9748", "Droid Developer Kit"]},
- {"name": "Scout", "card": "card-scout.png", "tone": "#85206b", "sets": ["Lego Scout Robotics Discovery Set"], "es": ["Set 9735", "3 robots"], "en": ["Set 9735", "3 robots"]},
- {"name": "RCX", "card": "card-rcx.png", "tone": "#7b3fc4", "sets": ["Lego RCX 2.0", "Lego RCX 1.0", "Lego RCX Exploration Mars", "Lego RCX RoboSports", "Lego RCX Extreme Creatures", "Lego RCX Ultimate Builders Set", "Lego RCX Vision Command"], "es": ["Clásicos", "43 modelos"], "en": ["Classic", "43 models"]},
+ {"name": "Scout", "card": "card-scout.png", "tone": "#85206b", "sets": ["Lego Scout Robotics Discovery Set"], "es": ["Set 9735", "3 robots · 6 programas"], "en": ["Set 9735", "3 robots · 6 programs"]},
+ {"name": "RCX", "card": "card-rcx.png", "tone": "#7b3fc4", "sets": ["Lego RCX 2.0", "Lego RCX 1.0", "Lego RCX Exploration Mars", "Lego RCX RoboSports", "Lego RCX Extreme Creatures", "Lego RCX Ultimate Builders Set", "Lego RCX Vision Command"], "es": ["Clásicos", "43 modelos · 272 programas"], "en": ["Classic", "43 models · 272 programs"]},
  {"name": "Spybotics", "card": "card-spybotics.png", "tone": "#2b3fb0", "sets": ["Lego Spybotics"], "es": ["Sets 3806 a 3809", "4 robots"], "en": ["Sets 3806 to 3809", "4 robots"]},
- {"name": "NXT", "card": "card-nxt.png", "tone": "#0e8f8f", "sets": ["Lego NXT 2.0", "Lego NXT 1.0", "Lego NXT Education"], "es": ["Sets 8527 · 8547 · 9695", "25 robots"], "en": ["Sets 8527 · 8547 · 9695", "25 robots"]},
- {"name": "EV3", "card": "card-ev3.png", "tone": "#3b4f9e", "sets": ["Lego EV3 Home", "Lego EV3 Education", "pybricks"], "es": ["Home · Education", "44 robots"], "en": ["Home · Education", "44 robots"]},
+ {"name": "NXT", "card": "card-nxt.png", "tone": "#0e8f8f", "sets": ["Lego NXT 2.0", "Lego NXT 1.0", "Lego NXT Education"], "es": ["Sets 8527 · 8547 · 9695", "25 robots · 93 programas"], "en": ["Sets 8527 · 8547 · 9695", "25 robots · 93 programs"]},
+ {"name": "EV3", "card": "card-ev3.png", "tone": "#3b4f9e", "sets": ["Lego EV3 Home", "Lego EV3 Education", "pybricks"], "es": ["Home · Education", "44 robots · 150 programas"], "en": ["Home · Education", "44 robots · 150 programs"]},
  {"name": "BOOST", "card": "card-boost.png", "tone": "#d9682a", "sets": ["Lego BOOST"], "es": ["Set 17101", "5 robots"], "en": ["Set 17101", "5 robots"]},
- {"name": "Robot Inventor", "card": "card-inventor.png", "tone": "#117f8c", "sets": ["Lego Robot Inventor"], "es": ["Set 51515", "26 robots"], "en": ["Set 51515", "26 robots"]},
- {"name": "SPIKE Prime", "card": "card-spike.png", "tone": "#b88400", "sets": ["Lego SPIKE Prime"], "es": ["LEGO Education", "37 lecciones"], "en": ["LEGO Education", "37 lessons"]}
+ {"name": "Robot Inventor", "card": "card-inventor.png", "tone": "#117f8c", "sets": ["Lego Robot Inventor"], "es": ["Set 51515", "26 robots · 167 programas"], "en": ["Set 51515", "26 robots · 167 programs"]},
+ {"name": "SPIKE Prime", "card": "card-spike.png", "tone": "#b88400", "sets": ["Lego SPIKE Prime"], "es": ["LEGO Education", "37 lecciones · 52 programas"], "en": ["LEGO Education", "37 lessons · 52 programs"]}
 ]
