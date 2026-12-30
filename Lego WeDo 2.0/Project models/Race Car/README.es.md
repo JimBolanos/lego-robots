@@ -6,6 +6,8 @@
 
 <img src="Race%20Car.png" alt="Race Car" width="420">
 
+> **⬇ [Descargar todos los programas (.zip)](https://github.com/JimBolanos/lego-robots/raw/main/Lego%20WeDo%202.0/WeDo-programs.zip)**. Para uno solo: abre el archivo y pulsa el botón **Download raw file** (⬇). No uses «Guardar enlace como»: guarda la página web (HTML) y BrickCode Studio no la puede abrir.
+
 ## Programas
 
 Abre el archivo `.wedo` en el editor de bloques WeDo de [BrickCode Studio](https://github.com/JimBolanos/brickcode-studio-apple-linux) con **Open**. **En pruebas:** no se ha ejecutado en un hub real.

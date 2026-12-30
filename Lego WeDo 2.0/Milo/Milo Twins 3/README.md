@@ -6,6 +6,8 @@
 
 <img src="Milo%20Twins%203.png" alt="Milo Twins 3" width="420">
 
+> **⬇ [Download every program (.zip)](https://github.com/JimBolanos/lego-robots/raw/main/Lego%20WeDo%202.0/WeDo-programs.zip)**. For a single one: open the file and press the **Download raw file** (⬇) button. Do not use “Save link as”: it saves the web page (HTML), which BrickCode Studio cannot open.
+
 ## Programs
 
 Open the `.wedo` file with **Open** in the WeDo block editor of [BrickCode Studio](https://github.com/JimBolanos/brickcode-studio-apple-linux). **In testing:** not run on a real hub yet.
