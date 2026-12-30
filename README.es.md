@@ -398,15 +398,15 @@ Siete misiones en Marte, con los modelos, el robot, los programas y los videos. 
 
 40 instrucciones de armado en PDF para los modelos WeDo 2.0. **[Ver todos los modelos →](Lego%20WeDo%202.0/README.es.md)**
 
-**[51 programas en bloques para BrickCode Studio →](Lego%20WeDo%202.0/Programs/README.es.md)** (en pruebas)
+**[51 programas en bloques para BrickCode Studio →](Lego%20WeDo%202.0/README.es.md)** (en pruebas)
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail.png" width="200" alt="Primeros pasos"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Primeros pasos</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Milo</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Cody</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter.png" width="200" alt="Modelos de proyecto"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Modelos de proyecto</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Design%20Library/Drive.png" width="200" alt="Biblioteca de diseño"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Biblioteca de diseño</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail/Snail.png" width="200" alt="Primeros pasos"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Primeros pasos</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Milo/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Milo</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Cody/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Cody</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter/Helicopter.png" width="200" alt="Modelos de proyecto"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Modelos de proyecto</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Design%20Library/Drive/Drive.png" width="200" alt="Biblioteca de diseño"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Biblioteca de diseño</b></a></td>
 </tr>
 </table>
 

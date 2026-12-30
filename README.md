@@ -394,15 +394,15 @@ Seven missions on Mars, with the models, the robot, the programs and the videos.
 
 40 PDF building instructions for the WeDo 2.0 models. **[See every model →](Lego%20WeDo%202.0)**
 
-**[51 block programs for BrickCode Studio →](Lego%20WeDo%202.0/Programs/README.md)** (in testing)
+**[51 block programs for BrickCode Studio →](Lego%20WeDo%202.0/README.md)** (in testing)
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail.png" width="200" alt="Getting Started"></a><br><a href="Lego%20WeDo%202.0"><b>Getting Started</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0"><b>Milo</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0"><b>Cody</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter.png" width="200" alt="Project models"></a><br><a href="Lego%20WeDo%202.0"><b>Project models</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Design%20Library/Drive.png" width="200" alt="Design Library"></a><br><a href="Lego%20WeDo%202.0"><b>Design Library</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail/Snail.png" width="200" alt="Getting Started"></a><br><a href="Lego%20WeDo%202.0"><b>Getting Started</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Milo/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0"><b>Milo</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Cody/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0"><b>Cody</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter/Helicopter.png" width="200" alt="Project models"></a><br><a href="Lego%20WeDo%202.0"><b>Project models</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Design%20Library/Drive/Drive.png" width="200" alt="Design Library"></a><br><a href="Lego%20WeDo%202.0"><b>Design Library</b></a></td>
 </tr>
 </table>
 
