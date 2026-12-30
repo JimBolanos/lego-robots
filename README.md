@@ -14,6 +14,7 @@
 <a href="#boost"><img src="assets/card-boost.png" width="10%" alt="BOOST: 5 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="10%" alt="Robot Inventor: 26 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="10%" alt="SPIKE Prime: 37 lessons"></a>
+<a href="#wedo-2"><img src="assets/card-wedo.svg" width="14%" alt="WeDo 2.0"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
@@ -29,6 +30,7 @@
 | **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
+| **WeDo 2.0** | [LEGO Education WeDo 2.0 (45300)](#wedo-2) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 > 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
@@ -490,6 +492,24 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
+<a name="wedo-2"></a>
+
+## LEGO Education WeDo 2.0 (45300)
+
+40 PDF building instructions for the WeDo 2.0 models. **[See every model →](Lego%20WeDo%202.0)**
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail.png" width="200" alt="Getting Started"></a><br><a href="Lego%20WeDo%202.0"><b>Getting Started</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0"><b>Milo</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0"><b>Cody</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter.png" width="200" alt="Project models"></a><br><a href="Lego%20WeDo%202.0"><b>Project models</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Design%20Library/Drive.png" width="200" alt="Design Library"></a><br><a href="Lego%20WeDo%202.0"><b>Design Library</b></a></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 ## Find by language
 
 | Language | Hardware | Projects |
@@ -512,5 +532,7 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.
 
 The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego BOOST/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/`, `Lego NXT Education/`, `Lego Spybotics/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [NXT Education](Lego%20NXT%20Education/README.md#-credits) · [Spybotics](Lego%20Spybotics/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+
+The `Lego WeDo 2.0/` folder is not covered by this license either: the instructions are LEGO's.
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>
