@@ -4,6 +4,8 @@
 
 The 40 PDF building instructions as published by [LEGO Education](https://education.lego.com/en-us/product-resources/wedo-2/downloads/building-instructions/). The grouping is this archive's.
 
+**[51 block programs for BrickCode Studio →](Programs/README.md)** (in testing)
+
 ## Getting Started
 
 <table>

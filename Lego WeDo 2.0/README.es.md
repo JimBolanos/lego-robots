@@ -4,6 +4,8 @@
 
 Las 40 instrucciones de armado en PDF, tal como las publica [LEGO Education](https://education.lego.com/en-us/product-resources/wedo-2/downloads/building-instructions/). Los grupos son de este archivo.
 
+**[51 programas en bloques para BrickCode Studio →](Programs/README.es.md)** (en pruebas)
+
 ## Primeros pasos
 
 <table>

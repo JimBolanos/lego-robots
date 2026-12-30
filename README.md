@@ -2,19 +2,19 @@
 <p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center"><img src="assets/banner-robots.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
-**A free archive of LEGO MINDSTORMS history: 24 sets and 9 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
+**A free archive of LEGO MINDSTORMS history: 25 sets and 10 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
 
 <p align="center">
-<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="10%" alt="Droid Developer Kit"></a>
-<a href="#scout"><img src="assets/card-scout.png" width="10%" alt="Scout: 3 robots"></a>
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="10%" alt="RCX: 43 models"></a>
-<a href="#spybotics"><img src="assets/card-spybotics.png" width="10%" alt="Spybotics: 4 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="10%" alt="NXT: 25 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="10%" alt="EV3: 44 robots"></a>
-<a href="#boost"><img src="assets/card-boost.png" width="10%" alt="BOOST: 5 robots"></a>
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="10%" alt="Robot Inventor: 26 robots"></a>
-<a href="#spike-prime"><img src="assets/card-spike.png" width="10%" alt="SPIKE Prime: 37 lessons"></a>
-<a href="#wedo-2"><img src="assets/card-wedo.svg" width="14%" alt="WeDo 2.0"></a>
+<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="9%" alt="Droid Developer Kit"></a>
+<a href="#scout"><img src="assets/card-scout.png" width="9%" alt="Scout: 3 robots"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="9%" alt="RCX: 43 models"></a>
+<a href="#spybotics"><img src="assets/card-spybotics.png" width="9%" alt="Spybotics: 4 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="9%" alt="NXT: 25 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="9%" alt="EV3: 44 robots"></a>
+<a href="#wedo-2"><img src="assets/card-wedo.png" width="9%" alt="WeDo 2.0"></a>
+<a href="#boost"><img src="assets/card-boost.png" width="9%" alt="BOOST: 5 robots"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="9%" alt="Robot Inventor: 26 robots"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="9%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
 
 **Click a brick to jump to its robots, then click a photo to open the robot.**
@@ -27,10 +27,10 @@
 | **Spybotics** | [LEGO MINDSTORMS Spybotics (3806, 3807, 3808, 3809)](#spybotics) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527)<br>[LEGO MINDSTORMS Education NXT Resource Set (9695)](#nxt-resource-set) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[Design Engineering robots (45544)](#ev3-design-engineering)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set)<br>[LEGO MINDSTORMS Education EV3 Space Challenge (45570)](#ev3-space-challenge) |
+| **WeDo 2.0** | [LEGO Education WeDo 2.0 (45300)](#wedo-2) |
 | **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
-| **WeDo 2.0** | [LEGO Education WeDo 2.0 (45300)](#wedo-2) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
 
 > 🎬 **How to open the videos (`.webm`):** click the video, then **Download raw file**. Open the downloaded file with [VLC](https://www.videolan.org/vlc/) (free), Chrome, Edge or Firefox. On a Mac, drag it onto the browser window or use *Open With*: QuickTime Player does not play WebM.
@@ -39,7 +39,7 @@
 
 ## 🏆 What we have achieved
 
-- **24 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
+- **25 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, Spybotics, NXT, EV3, WeDo 2.0, BOOST, Robot Inventor and SPIKE Prime.
 - **More than 450 PDFs, 700 videos and 700 programs**, sorted by set and by robot.
 - **The 12 bonus models of NXT 2.0 together again**, all with building instructions. LEGO no longer has them on its site.
 - **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 Home, EV3 Education and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
@@ -388,6 +388,26 @@ Seven missions on Mars, with the models, the robot, the programs and the videos.
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
+<a name="wedo-2"></a>
+
+## LEGO Education WeDo 2.0 (45300)
+
+40 PDF building instructions for the WeDo 2.0 models. **[See every model →](Lego%20WeDo%202.0)**
+
+**[51 block programs for BrickCode Studio →](Lego%20WeDo%202.0/Programs/README.md)** (in testing)
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail.png" width="200" alt="Getting Started"></a><br><a href="Lego%20WeDo%202.0"><b>Getting Started</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0"><b>Milo</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0"><b>Cody</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter.png" width="200" alt="Project models"></a><br><a href="Lego%20WeDo%202.0"><b>Project models</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Design%20Library/Drive.png" width="200" alt="Design Library"></a><br><a href="Lego%20WeDo%202.0"><b>Design Library</b></a></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 <a name="boost"></a>
 
 ## LEGO BOOST Creative Toolbox (17101)
@@ -487,24 +507,6 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><img src="Lego%20SPIKE%20Prime/04%20-%20Competition%20Ready/Competition%20Ready.png" height="130" alt="Competition Ready"></a><br><a href="Lego%20SPIKE%20Prime/README.md#competition-ready"><b>Competition Ready</b></a><br><sub>8 lessons</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><img src="Lego%20SPIKE%20Prime/05%20-%20Training%20Trackers/Training%20Trackers.png" height="130" alt="Training Trackers"></a><br><a href="Lego%20SPIKE%20Prime/README.md#training-trackers"><b>Training Trackers</b></a><br><sub>6 lessons</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><img src="Lego%20SPIKE%20Prime/06%20-%20Supplementary%20Lessons/Supplementary%20Lessons.png" height="130" alt="Supplementary Lessons"></a><br><a href="Lego%20SPIKE%20Prime/README.md#supplementary-lessons"><b>Supplementary Lessons</b></a><br><sub>5 lessons</sub></td>
-</tr>
-</table>
-
-<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
-
-<a name="wedo-2"></a>
-
-## LEGO Education WeDo 2.0 (45300)
-
-40 PDF building instructions for the WeDo 2.0 models. **[See every model →](Lego%20WeDo%202.0)**
-
-<table>
-<tr>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail.png" width="200" alt="Getting Started"></a><br><a href="Lego%20WeDo%202.0"><b>Getting Started</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0"><b>Milo</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0"><b>Cody</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter.png" width="200" alt="Project models"></a><br><a href="Lego%20WeDo%202.0"><b>Project models</b></a></td>
-<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0"><img src="Lego%20WeDo%202.0/Design%20Library/Drive.png" width="200" alt="Design Library"></a><br><a href="Lego%20WeDo%202.0"><b>Design Library</b></a></td>
 </tr>
 </table>
 
