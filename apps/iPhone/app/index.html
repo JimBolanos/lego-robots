@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MINDSTORMS">
+<meta name="description" content="Fan archive of LEGO MINDSTORMS robots: instructions, programs and videos.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>MINDSTORMS Encyclopedia</title>
+<style>
+:root{--bg:#101115;--panel:#1a1c23;--line:#2a2d37;--text:#eceef4;--muted:#8d93a5;--accent:#c0078a;--blue:#4c8dff;--ok:#22c55e}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:90px}
+header{display:flex;align-items:center;justify-content:center;gap:12px;padding:18px 16px 4px;position:relative}
+h1{font-size:24px;letter-spacing:3px;margin:0;display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px;flex:none}
+.lang{position:absolute;right:16px;top:18px;background:var(--panel);border-radius:20px;padding:3px}
+.lang button{border:0;background:none;color:var(--muted);padding:5px 12px;border-radius:16px;font-weight:700;cursor:pointer}
+.lang button.on{background:var(--blue);color:#fff}
+@media (max-width:640px){h1{font-size:17px;letter-spacing:1px}header{justify-content:flex-start}}
+.sub{text-align:center;color:var(--muted);margin:0 0 14px}
+main{max-width:1240px;margin:0 auto;padding:0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 16px}
+input[type=search]{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:22px;padding:10px 16px}
+.btn{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:22px;padding:9px 16px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{border-color:var(--accent)}
+.btn.on{border:2px solid var(--accent)}
+.bricks{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.brick{border:0;border-radius:22px;padding:0;cursor:pointer;aspect-ratio:6/7;color:#fff;text-align:left;position:relative;overflow:hidden}
+.brick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.brick span{position:absolute;left:18px;top:16px;font-size:20px;font-weight:800;letter-spacing:2px}
+.brick img{-webkit-mask-image:linear-gradient(transparent 25%,#000 31%,#000 81%,transparent 86%);mask-image:linear-gradient(transparent 25%,#000 31%,#000 81%,transparent 86%)}
+.brick span{top:34px;z-index:1;line-height:1.15;right:10px}
+.brick small,.brick em{position:absolute;left:18px;right:10px;z-index:1;font-style:normal;font-weight:700;font-size:12px}
+.brick small{top:16px;opacity:.8;letter-spacing:1px;text-transform:uppercase}
+.brick em{bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;color:var(--text);padding:0;text-align:left}
+.card:hover{border-color:var(--accent)}
+.thumb{height:130px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:40px;color:#333}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.thumb.dark{background:#ffffff1a;color:#fff}
+/* one theme for every cover: brick colour, same white frame, same size */
+.card{background:linear-gradient(160deg,var(--tone,#3a3f55),#1d1b33);border:0;border-radius:22px;color:#fff}
+.card:hover{outline:2px solid var(--accent)}
+.card .thumb{height:180px;margin:10px 10px 0;border-radius:14px;padding:8px;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:contain}
+.card div.t{padding:10px 14px 14px}
+.card small{color:#ffffffb0}
+.card div.t{padding:9px 12px;font-weight:700;overflow-wrap:anywhere}
+.card small{display:block;color:var(--muted);font-weight:400}
+h2{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:26px 0 12px}
+.crumbs button{background:none;border:0;color:var(--blue);cursor:pointer;padding:0;font:inherit}
+.status{position:fixed;z-index:2;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:9px 16px;color:var(--muted);display:flex;gap:10px;align-items:center}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--ok);flex:none}
+.status span{flex:1}
+.status b{font-weight:600;white-space:nowrap}
+.status b.new{color:#ff5fc4}
+.upd{border-color:#c10085;padding:6px 14px;font-size:13px}
+.upd:hover{background:#c10085}
+.ver{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.ver strong{color:#ff5fc4;letter-spacing:1px}
+.over{position:fixed;inset:0;background:rgba(5,6,9,.95);display:none;flex-direction:column;padding:12px;z-index:5}
+.over.on{display:flex}
+.over header{justify-content:space-between;padding:0 0 8px}
+.over .body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+video{width:100%;height:100%;background:#000;border-radius:12px}
+iframe{width:100%;height:100%;border:0;background:#fff;border-radius:12px}
+.prog{width:100%;height:100%;display:flex;flex-direction:column;gap:8px}
+.prog pre{flex:1;min-height:0}
+.how{color:var(--muted);margin:0}
+.about{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px;text-align:center;max-width:640px;margin:0 auto}
+.about img{width:120px;height:120px;border-radius:50%;border:2px solid var(--accent)}
+.about h3{font-size:22px;margin:10px 0 2px;letter-spacing:1px}
+.badge{background:var(--accent);color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:8px}
+pre{width:100%;height:100%;overflow:auto;background:var(--panel);border-radius:12px;padding:16px;margin:0;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace}
+.over img.big{max-width:100%;max-height:100%}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding-top:10px}
+/* phone */
+@media (max-width:900px){header{flex-wrap:wrap;padding-right:110px}}
+html{-webkit-text-size-adjust:100%}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(90px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.status{padding-bottom:calc(9px + env(safe-area-inset-bottom))}
+.over{padding:calc(12px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))}
+.over header{flex-wrap:nowrap}
+#otitle{overflow-wrap:anywhere;min-width:0}
+.hint{display:flex;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:0 0 14px}
+.hint span{flex:1}
+.pdf{width:100%;height:100%;overflow:auto;display:flex;-webkit-overflow-scrolling:touch}
+.pdf canvas{margin:auto;flex:none;background:#fff;border-radius:6px}
+.count{align-self:center;min-width:76px;text-align:center}
+@media (max-width:640px){
+  input[type=search]{font-size:16px;order:-1;flex-basis:100%}
+  .lang{top:calc(14px + env(safe-area-inset-top));right:12px}
+  .lang button{min-height:36px;min-width:40px}
+  h1{font-size:15px;letter-spacing:.3px;gap:8px}
+  .logo{width:32px;height:32px}
+  .bricks,.grid{grid-template-columns:1fr 1fr;gap:12px}
+  .brick span{font-size:17px;letter-spacing:1px}
+  .card .thumb{height:130px}
+  .btn{min-height:44px;padding:9px 14px;display:inline-flex;align-items:center;justify-content:center}
+}
+@media (max-height:480px){.over{padding-top:6px}.ctrl{padding-top:6px}}
+</style>
+</head>
+<body>
+<header><h1><svg class="logo" viewBox="6 6 888 888" aria-hidden="true"><rect x="14" y="14" width="872" height="872" rx="196" fill="#14161b" stroke="#3a3f4d" stroke-width="16"/><g fill="#c10085"><rect x="246" y="197" width="155" height="120" rx="30"/><rect x="500" y="197" width="154" height="120" rx="30"/><rect x="141" y="274" width="618" height="436" rx="76"/></g><path d="M327 405L236 492L327 579M495 376L404 608M573 405L664 492L573 579" fill="none" stroke="#fff" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></svg>MINDSTORMS Encyclopedia</h1>
+  <div class="lang"><button id="en">EN</button><button id="es">ES</button></div></header>
+<p class="sub" id="sub"></p>
+<main>
+  <div class="bar">
+    <button class="btn" id="home"></button>
+    <button class="btn" id="back">←</button>
+    <input type="search" id="q">
+    <button class="btn" id="local"></button>
+    <a class="btn" id="studio" target="_blank" rel="noopener"></a>
+    <button class="btn" id="about"></button>
+    <button class="btn" id="save" hidden></button>
+    <input type="file" id="pick" webkitdirectory hidden>
+  </div>
+  <div id="view"></div>
+</main>
+<div class="status"><i></i><span id="status"></span><button class="btn" id="stop" hidden></button><b id="version"></b></div>
+<div class="over" id="over">
+  <header><strong id="otitle"></strong><button class="btn" id="close">✕</button></header>
+  <div class="body" id="obody"></div>
+  <div class="ctrl" id="ctrl"></div>
+</div>
+<script>
+const VERSION='2.0';
+// iPhone and iPad (an iPad says that it is a Mac, but it has a touch screen)
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
+const WEB={
+ es:{ver:'Versión web, siempre al día',hint:'Para tenerla como app: abre el menú Compartir de Safari y elige «Añadir a pantalla de inicio».',howStudio:'Aquí puedes leer y copiar el programa. Para pasarlo al brick usa BrickCode Studio en una computadora.',howPy:'Aquí puedes leer y copiar el programa. Para pasarlo al hub usa code.pybricks.com en una computadora: Safari no tiene Bluetooth para páginas web.',share:'Guardar o compartir',getting:'Descargando…',again:'Listo: pulsa otra vez',zoom:'Zoom',page:(i,n)=>`${i} de ${n}`},
+ en:{ver:'Web version, always up to date',hint:'To keep it as an app: open the Share menu in Safari and choose "Add to Home Screen".',howStudio:'Here you can read and copy the program. To send it to the brick, use BrickCode Studio on a computer.',howPy:'Here you can read and copy the program. To send it to the hub, use code.pybricks.com on a computer: Safari has no Bluetooth for web pages.',share:'Save or share',getting:'Downloading…',again:'Ready: tap again',zoom:'Zoom',page:(i,n)=>`${i} of ${n}`}};
+const w=()=>WEB[lang];
+const REPO='JimBolanos/lego-robots';
+const RAW=`https://raw.githubusercontent.com/${REPO}/main/`;
+const STUDIO={
+  mac:'https://github.com/JimBolanos/brickcode-studio-apple-linux/releases/latest',
+  win:'https://github.com/JimBolanos/brickcode-studio-win11/releases/latest'};
+// The home screen. These are the values the app ships with; assets/home.json in the repository replaces them.
+let BRICKS=[
+ ["MicroScout","card-microscout.svg",["Lego Droid Developer Kit","Lego Dark Side Developer Kit"]],
+ ["Scout","card-scout.png",["Lego Scout Robotics Discovery Set"]],
+ ["RCX","card-rcx.png",["Lego RCX 2.0","Lego RCX 1.0","Lego RCX Exploration Mars","Lego RCX RoboSports","Lego RCX Extreme Creatures","Lego RCX Ultimate Builders Set","Lego RCX Vision Command"]],
+ ["Spybotics","card-spybotics.png",["Lego Spybotics"]],
+ ["NXT","card-nxt.png",["Lego NXT 2.0","Lego NXT 1.0","Lego NXT Education"]],
+ ["EV3","card-ev3.png",["Lego EV3 Home","Lego EV3 Education","pybricks"]],
+ ["BOOST","card-boost.png",["Lego BOOST"]],
+ ["Robot Inventor","card-inventor.png",["Lego Robot Inventor"]],
+ ["SPIKE Prime","card-spike.png",["Lego SPIKE Prime"]]];
+const T={
+ es:{studio:'BrickCode Studio',mac:'BrickCode Studio (Mac/Linux) ↗',win:'BrickCode Studio (Windows) ↗',copy:'Copiar código',copied:'Código copiado.',test:'En pruebas',howStudio:'Para programar: pulsa Descargar, abre BrickCode Studio, elige tu brick, usa Open… y pulsa F5.',howPy:'Pybricks: copia o descarga el archivo y ábrelo en code.pybricks.com, con el firmware Pybricks en tu brick.',sub:'Elige tu brick',home:'Inicio',search:'Buscar un robot, video o programa…',local:'Usar carpeta local',save:'⬇ Descargar este set',videos:'Videos',docs:'Instrucciones',code:'Programas',img:'Imágenes',other:'Otros archivos',folders:'Robots y carpetas',loading:'Cargando el catálogo…',ready:n=>`Listo · ${n} archivos`,cached:'Sin conexión con GitHub: catálogo guardado.',fail:'No se pudo cargar el catálogo. Revisa la conexión o usa una carpeta local.',localOn:n=>`Carpeta local: ${n} archivos (sin internet)`,none:'No hay resultados.',files:'archivos',slow:'Velocidad',full:'Pantalla completa',prev:'⏮ Anterior',next:'Siguiente ⏭',download:'Descargar',github:'Abrir en GitHub',opening:'Abriendo…',err:'No se pudo abrir el archivo.',stop:'Cancelar',saving:(i,n)=>`Descargando ${i} de ${n}…`,saved:(n,f)=>`Descarga terminada: ${n} archivos${f?`, ${f} fallaron`:''}.`,cancel:'Descarga cancelada.',confirm:(s,m)=>`¿Descargar "${s}" (${m})? Elige la carpeta donde guardarlo.`},
+ en:{studio:'BrickCode Studio',mac:'BrickCode Studio (Mac/Linux) ↗',win:'BrickCode Studio (Windows) ↗',copy:'Copy code',copied:'Code copied.',test:'In testing',howStudio:'To program: press Download, open BrickCode Studio, pick your brick, use Open… and press F5.',howPy:'Pybricks: copy or download the file and open it on code.pybricks.com, with the Pybricks firmware on your brick.',sub:'Pick your brick',home:'Home',search:'Search a robot, video or program…',local:'Use local folder',save:'⬇ Download this set',videos:'Videos',docs:'Instructions',code:'Programs',img:'Pictures',other:'Other files',folders:'Robots and folders',loading:'Loading the catalogue…',ready:n=>`Ready · ${n} files`,cached:'GitHub not reachable: using the saved catalogue.',fail:'The catalogue could not be loaded. Check the connection or use a local folder.',localOn:n=>`Local folder: ${n} files (offline)`,none:'No results.',files:'files',slow:'Speed',full:'Full screen',prev:'⏮ Previous',next:'Next ⏭',download:'Download',github:'Open on GitHub',opening:'Opening…',err:'The file could not be opened.',stop:'Cancel',saving:(i,n)=>`Downloading ${i} of ${n}…`,saved:(n,f)=>`Download finished: ${n} files${f?`, ${f} failed`:''}.`,cancel:'Download cancelled.',confirm:(s,m)=>`Download "${s}" (${m})? Choose the folder to save it in.`}};
+let lang=localStorage.getItem('lang')||(/^es/i.test(navigator.language)?'es':'en'), files=[], local=null, path=history.state?.path||[], stop=false, blob=null;
+const $=id=>document.getElementById(id), t=()=>T[lang];
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const enc=p=>p.split('/').map(encodeURIComponent).join('/');
+const ext=p=>p.slice(p.lastIndexOf('.')+1).toLowerCase();
+const base=p=>p.slice(p.lastIndexOf('/')+1);
+const sort=(a,b)=>a.localeCompare(b,undefined,{numeric:true});
+const mb=n=>n>1e9?(n/1e9).toFixed(1)+' GB':Math.max(1,Math.round(n/1e6))+' MB';
+const url=p=>local?URL.createObjectURL(local.get(p)):RAW+enc(p);
+const isImg=p=>/\.(png|jpe?g|gif|webp)$/i.test(p);
+const kind=p=>/\.(webm|mp4)$/i.test(p)?'videos':/\.pdf$/i.test(p)?'docs':isImg(p)?'img':/\.(nqc|nxc|py|lsc|txt|prg|rcx|rbtx?|ev3|lms|llsp3|lmsp)$/i.test(p)?'code':'other';
+const say=m=>$('status').textContent=m;
+
+// Display names only: files and folders keep their real names. Robot and set names are not translated.
+const pairs=s=>Object.fromEntries(s.trim().split('\n').map(l=>l.split('=')));
+const ES=pairs(`
+Videos=Videos
+Programas basicos=Programas básicos
+Instrucciones de armado=Instrucciones de armado
+Guia=Guía
+Guia de programacion=Guía de programación
+Guia de prueba=Guía de prueba
+Codigo original=Código original
+Demostracion=Demostración
+Presentacion=Presentación
+Descripcion=Descripción
+Video de la mision=Video de la misión
+Models=Modelos
+Frames=Chasis
+MicroScout Droid=Droide MicroScout
+Modules=Módulos
+Plus models=Modelos extra
+Core Set Models=Modelos del set básico
+Getting Started=Primeros pasos
+More Robots=Más robots
+Robot Remix=Robots remezclados
+Community=Comunidad
+Challenges=Retos
+Pro challenges=Retos avanzados
+Programs=Programas
+Extras=Extras
+Expansion set programs=Programas de expansiones
+Installer programs=Programas del instalador
+LEGO Script include files=Archivos include de LEGO Script
+Training programs=Programas de entrenamiento
+Training=Entrenamiento
+photos=Fotos
+Color Sorter=Clasificador de colores
+Color Detector=Detector de color
+Sorting Tray=Bandeja clasificadora
+Color Catapult=Catapulta de colores
+Hello World=Hola mundo
+Hello world=Hola mundo
+Motors and Sensors=Motores y sensores
+Get Moving - Driving Base=En marcha - Base motriz
+Driving Base=Base motriz
+Driving base=Base motriz
+Driving and Turning=Avanzar y girar
+Activate!=¡Activar!
+Stay Out of the Dark=Lejos de la oscuridad
+Attack on Sight=Atacar al ver
+Command and Blast=Mandar y disparar
+Search and Destroy=Buscar y destruir
+Grasping It=Agarrar
+Moving Around the Tire Stack=Rodear la pila de llantas
+Pick That Up!=¡Recoge eso!
+At Your Service!=¡A su servicio!
+Slither like a Snake=Reptar como serpiente
+Rattling R3PTAR=R3PTAR cascabel
+Hunting=De caza
+Take Control=Toma el control
+Lightning Tail=Cola relámpago
+Crawling Maneuvers=Maniobras de arrastre
+Crush It!=¡Aplástalo!
+Wait for It=Espéralo
+Catch That Bug=Atrapa el bicho
+Blend It with Precision=Licuar con precisión
+Blast It Away=Derribar a disparos
+Take Them Away=Llévatelos
+Tactical Defense System=Sistema táctico de defensa
+Time Trial=Contrarreloj
+Walk=Caminar
+NXT as body - Turn Around=El NXT como cuerpo - Media vuelta
+See=Ver
+Talk, Hear and Feel=Hablar, oír y sentir
+Light=Luz
+Basic arm=Brazo básico
+Hand=Mano
+Recognize colors=Reconocer colores
+Crawling Base=Base reptante
+Tail=Cola
+Sound Sensor=Sensor de sonido
+Reactions=Reacciones
+Bumper=Parachoques
+Grabber=Pinza
+Sound Control=Control por sonido
+Light Sensor=Sensor de luz
+Light sensor=Sensor de luz
+Locate Object=Localizar objeto
+Locate Objects=Localizar objetos
+Legs=Piernas
+Arms=Brazos
+Head=Cabeza
+Color Sensor=Sensor de color
+Dispenser=Dispensador
+Jaws=Mandíbulas
+Eyes=Ojos
+Color detection=Detección de color
+Shooter=Lanzador
+Front wheel=Rueda delantera
+Single bumper=Parachoques simple
+Double bumper=Parachoques doble
+Wheel sets=Juegos de ruedas
+Tracks=Orugas
+Body=Cuerpo
+Standing base=Base de pie
+Hat arm=Brazo del sombrero
+Wave arm=Brazo que saluda
+Squeeze arm=Brazo que aprieta
+Throwing arm=Brazo lanzador
+Flip=Voltereta
+Blink Start=Arranque por parpadeo
+Greetings=Saludos
+Thrower=Lanzador
+Security Guard=Guardia de seguridad
+Explorer=Explorador
+Line Follower=Seguidor de línea
+Activate display=Activar la pantalla
+Bring Blast to life=Dar vida a Blast
+Armed and ready!=¡Armado y listo!
+Time to move=Hora de moverse
+Target Practice=Práctica de tiro
+Guard my room=Vigila mi cuarto
+Hammer time!=¡Hora del martillo!
+Hurricane punch=Puñetazo huracán
+Grab and move=Agarrar y mover
+Battle=Batalla
+Winner!=¡Ganador!
+Here I go!=¡Allá voy!
+Up in arms=Brazos arriba
+Time to celebrate=Hora de celebrar
+My favorite color=Mi color favorito
+Customize Charlie=Personaliza a Charlie
+Shaky shopping=Compras temblorosas
+Shy guy=El tímido
+Drum solo=Solo de batería
+Drum master!=¡Maestro de la batería!
+High five!=¡Choca esos cinco!
+Surprise!=¡Sorpresa!
+Skiboard time=Hora del esquí
+Multiplayer mini-golf=Minigolf multijugador
+Advanced prototype=Prototipo avanzado
+Mission ready=Listo para la misión
+Mission Ready=Listo para la misión
+Object detection=Detección de objetos
+Wrecking time!=¡Hora de demoler!
+Seeing red=Viendo rojo
+Hang tight=Agárrate fuerte
+Remote Control=Control remoto
+Remote Control - Intro=Control remoto - Introducción
+The MVP Buggy=El buggy MVP
+Test driver=Piloto de pruebas
+MVP Crane=Grúa MVP
+MVP Brick Eater=MVP come-bricks
+MVP Turret=Torreta MVP
+Introducing Tricky!=¡Este es Tricky!
+Basketball hero=Héroe del baloncesto
+Slam dunk!=¡Clavada!
+Follow the line=Sigue la línea
+Soccer - penalty kick=Fútbol - tiro penal
+Remote-control sports=Deportes a control remoto
+Chain reaction=Reacción en cadena
+Drawing robot=Robot dibujante
+Bowling=Boliche
+Spin bowling=Boliche con efecto
+Invention Squad=Escuadrón de inventores
+Help!=¡Ayuda!
+Hopper Race=Carrera de saltarines
+Super Cleanup=Súper limpieza
+Broken=Roto
+Design for Someone=Diseña para alguien
+Kickstart a Business=Emprende un negocio
+Place Your Order=Haz tu pedido
+Out of Order=Fuera de servicio
+Track Your Packages=Rastrea tus paquetes
+Keep It Safe=Mantenlo seguro
+Keep it really safe!=¡Mantenlo muy seguro!
+Automate it!=¡Automatízalo!
+Life Hacks=Trucos para la vida
+Break Dance=Break dance
+Repeat 5 Times=Repite 5 veces
+Rain or shine=Llueva o truene
+Wind Speed=Velocidad del viento
+Veggie Love=Amor vegetal
+Brain Game=Juego mental
+The Coach=El entrenador
+Competition Ready=Listos para competir
+Driving Around=Conducir
+Playing with Objects=Jugar con objetos
+Reacting to Lines=Reaccionar a líneas
+The Guided Mission 2026-27=La misión guiada 2026-27
+Assembling an Advanced Driving Base=Armar una base motriz avanzada
+My Code, Our Program=Mi código, nuestro programa
+Time for an Upgrade=Hora de mejorar
+Training Trackers=Rastreadores de entrenamiento
+Stretch with Data=Estírate con datos
+This Is Uphill=Cuesta arriba
+Time for Squat Jumps=Saltos en cuclillas
+Watch Your Steps=Cuenta tus pasos
+Aim for It=Apunta
+The Obstacle Course=La pista de obstáculos
+Supplementary Lessons=Lecciones complementarias
+Pass the Brick=Pasa el brick
+Ideas, the LEGO way!=¡Ideas al estilo LEGO!
+What is this=¿Qué es esto?
+Going the Distance=Llegar lejos
+Goal!=¡Gol!
+Program brief=Resumen del programa
+Overview=Vista general
+Manual=Manual
+instructions=instrucciones
+steps=pasos
+Cover=Portada
+Special features=Funciones especiales
+Tips and tricks=Consejos y trucos
+Top secret plans=Planos ultrasecretos
+Motor=Motor
+Touch Sensor=Sensor de contacto
+Grabber=Pinza
+Markers=Marcadores
+Crates=Cajas
+Parts list=Lista de piezas
+Introduction=Introducción
+Tram Sensor Module=Módulo sensor del teleférico
+Winch Module=Módulo de cabrestante
+Grabber Module=Módulo de pinza
+Cleaner Module=Módulo de limpieza
+Left Table Sensor=Sensor de mesa izquierdo
+Right Table Sensor=Sensor de mesa derecho
+Rear Table Sensor=Sensor de mesa trasero
+Pneumatic Module=Módulo neumático
+Gear Rack Module=Módulo de cremallera
+Pen Module=Módulo del bolígrafo
+Plotter Table Module=Módulo de mesa del plotter
+Shooter Module=Módulo lanzador
+Shooter Track Module=Módulo alimentador de discos`);
+const EN=pairs(`
+Robots del set=Set robots
+Programas basicos=Basic programs
+imagenes=Pictures
+Tarjetas=Cards
+Instrucciones de armado=Building instructions
+Instrucciones completas=Full instructions
+Control remoto=Remote control
+Guia=Guide
+Guia de programacion=Programming guide
+Guia de prueba=Test guide
+Codigo original=Original code
+datos=data
+Demostracion=Demo
+Presentacion=Introduction
+Video de la mision=Mission video
+Reto=Challenge
+Descripcion=Description
+Foto=Photo
+Ficha=Fact sheet
+Portada=Cover`);
+// Names that carry a number.
+const RULES=[
+  [/^Level (\d+)$/,'Nivel $1','Level $1'],[/^Level (\d+) brief$/,'Nivel $1 - resumen','Level $1 brief'],[/^Level (\d+) check list$/,'Nivel $1 - lista','Level $1 check list'],
+  [/^Training Camp (\d+)$/,'Campo de entrenamiento $1','Training Camp $1'],[/^Module (\d+)$/,'Módulo $1','Module $1'],[/^Motor Module (\d+)$/,'Módulo de motor $1','Motor Module $1'],[/^Module demo (\d+)$/,'Demo del módulo $1','Module demo $1'],
+  [/^MicroScout program (\w+)$/,'Programa MicroScout $1','MicroScout program $1'],[/^sequence (\w+)$/,'secuencia $1','sequence $1'],[/^Frame (\w)$/,'Chasis $1','Frame $1'],
+  [/^Arms (\w)$/,'Brazos $1','Arms $1'],[/^Head (\w)$/,'Cabeza $1','Head $1'],[/^Manual (\d+)$/,'Manual $1','Manual $1'],[/^Video paso (\d+)$/,'Video paso $1','Video step $1'],
+  [/^Paso (\d+)( \(pista\))?( \d+)?$/,'Paso $1$2$3',(m,n,h,x)=>`Step ${n}${h?' (hint)':''}${x||''}`],[/^(\d+) Boton de inicio$/,'$1 Botón de inicio','$1 Start button'],[/^Video de la mision (\d+)$/,'Video de la misión $1','Mission video $1'],
+  [/^Mision (\d+)$/,'Misión $1','Mission $1'],[/^card(\d+)$/,'Tarjeta $1','Card $1'],[/^(.*) \(miniatura\)$/,'$1 (miniatura)','$1 (thumbnail)']];
+function part(s){
+  const d=lang==='es'?ES:EN; if(d[s]) return d[s];
+  for(const [re,es,en] of RULES) if(re.test(s)) return s.replace(re,lang==='es'?es:en);
+  return s;
+}
+function nice(name){
+  const m=name.match(/^(\d+ - )(.*)$/), pre=m?m[1]:'', rest=m?m[2]:name;
+  return pre+((lang==='es'?ES:EN)[rest]||rest.split(' - ').map(part).join(' - '));
+}
+const title=p=>{const n=base(p), i=n.lastIndexOf('.'); return i>0?nice(n.slice(0,i))+n.slice(i):n};
+
+// Robot Inventor keeps its pictures in one folder; its README says which picture belongs to which robot.
+let PICS={};
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+async function loadPics(){
+  const p='Lego Robot Inventor/README.md';
+  try{
+    const txt=local?await local.get(p).text():await (await ok(fetch(RAW+enc(p)))).text();
+    PICS=Object.fromEntries([...txt.matchAll(/<img src="(imagenes\/[^"]+)"[^>]*alt="([^"]+)"/g)].map(m=>[norm(m[2]),'Lego Robot Inventor/'+decodeURIComponent(m[1])]));
+    render();
+  }catch{}
+}
+function thumb(list,name){
+  const imgs=list.map(f=>f.p).filter(isImg);
+  // A folder of robots has a picture with its own name: all its robots in miniature.
+  const mine=list[0]?.p.startsWith('Lego Robot Inventor/')&&PICS[norm(name)];
+  const good=(mine&&files.some(f=>f.p===mine)?mine:null)||imgs.find(p=>base(p).replace(/\.\w+$/,'')===name)||imgs.find(p=>/portada|cover/i.test(base(p)))||imgs.sort((a,b)=>a.split('/').length-b.split('/').length||sort(a,b))[0];
+  return good?el('div',{className:'thumb'},el('img',{loading:'lazy',src:url(good),alt:name})):el('div',{className:'thumb dark',textContent:'🧱'});
+}
+const inside=dir=>files.filter(f=>f.p.startsWith(dir+'/'));
+// Box art is linked from Brickset by set number; the repository picture is the fallback.
+const BOX={'Lego Droid Developer Kit':'9748','Lego Dark Side Developer Kit':'9754','Lego RCX 2.0':'3804','Lego RCX 1.0':'9719','Lego RCX Exploration Mars':'9736','Lego RCX RoboSports':'9730','Lego RCX Extreme Creatures':'9732','Lego NXT 2.0':'8547','Lego EV3 Home':'31313','Lego EV3 Education':'45544','Lego Robot Inventor':'51515','Lego SPIKE Prime':'45678'};
+// NXT 1.0 shows Alpha Rex: nxt10.webp next to this page if it is there, otherwise the Rebrickable picture.
+const ALPHA=['nxt10.webp','https://cdn.rebrickable.com/media/sets/8527-1.jpg'];
+function cover(list,dir){
+  const own=thumb(list,base(dir));
+  // A folder picture with the folder's name (all its robots in miniature) wins over the box art.
+  if(list.some(f=>isImg(f.p)&&f.p.replace(/\.\w+$/,'')===dir+'/'+base(dir))) return own;
+  const sources=dir==='Lego NXT 1.0'?[...(local?ALPHA.slice(0,1):ALPHA)]:BOX[dir]&&!local?[...(dir==='Lego NXT 2.0'?['https://img.bricklink.com/ItemImage/ON/0/8547-1.png']:[]),`https://images.brickset.com/sets/images/${BOX[dir]}-1.jpg`]:[];
+  if(!sources.length) return own;
+  const img=el('img',{loading:'lazy',alt:base(dir),referrerPolicy:'no-referrer',src:sources.shift()});
+  const box=el('div',{className:'thumb'},img);
+  img.onerror=()=>sources.length?img.src=sources.shift():box.replaceWith(own);
+  // The Rebrickable picture is wide with empty sides: trim them so the robot is as big as the others.
+  img.onload=()=>{ if(img.src.includes('rebrickable')){img.style.objectFit='cover'; img.style.objectPosition='44% 50%'} };
+  return box;
+}
+
+let TONES=["#2f62c4","#85206b","#7b3fc4","#2b3fb0","#0e8f8f","#3b4f9e","#d9682a","#117f8c","#b88400"];
+let CARDS={
+  es:[["Set 9748","Droid Developer Kit"],["Set 9735","3 robots · 6 programas"],["Clásicos","43 modelos · 277 programas"],["Sets 3806 a 3809","4 robots"],["Sets 8527 · 8547 · 9695","25 robots · 93 programas"],["Home · Education","44 robots · 174 programas"],["Set 17101","5 robots"],["Set 51515","26 robots · 167 programas"],["LEGO Education","37 lecciones · 52 programas"]],
+  en:[["Set 9748","Droid Developer Kit"],["Set 9735","3 robots · 6 programs"],["Classic","43 models · 277 programs"],["Sets 3806 to 3809","4 robots"],["Sets 8527 · 8547 · 9695","25 robots · 93 programs"],["Home · Education","44 robots · 174 programs"],["Set 17101","5 robots"],["Set 51515","26 robots · 167 programs"],["LEGO Education","37 lessons · 52 programs"]]};
+const toned=(c,p)=>{const i=BRICKS.findIndex(b=>b[2].includes(p.split('/')[0])); if(i>=0) c.style.setProperty('--tone',TONES[i]); return c};
+function folderCard(dir,label){
+  const list=inside(dir), c=toned(el('button',{className:'card'}),dir);
+  c.append(cover(list,dir),el('div',{className:'t'},label||nice(base(dir)),el('small',{textContent:`${list.length} ${t().files} · ${mb(list.reduce((s,f)=>s+f.s,0))}`})));
+  c.onclick=()=>go(['dir',dir]); return c;
+}
+function fileCard(f,playlist,dir){
+  const k=kind(f.p), stem=f.p.replace(/\.\w+$/,''), poster=files.find(x=>isImg(x.p)&&x.p.replace(/\.\w+$/,'')===stem);
+  const c=toned(el('button',{className:'card'}),f.p);
+  const pic=k==='img'?f:(k==='videos'?poster:null);
+  c.append(pic?el('div',{className:'thumb'},el('img',{loading:'lazy',src:url(pic.p),alt:base(f.p)})):el('div',{className:'thumb dark',textContent:{videos:'▶',docs:'📘',code:'📄',img:'🖼',other:'📦'}[k]}),
+    el('div',{className:'t'},title(f.p),el('small',{textContent:(dir&&f.p.slice(dir.length+1).includes('/')?f.p.slice(dir.length+1).split('/').slice(0,-1).map(nice).join(' › ')+' · ':'')+mb(f.s)+' · '+ext(f.p).toUpperCase()})));
+  c.onclick=()=>open(f,playlist); return c;
+}
+function section(title,cards){ $('view').append(el('h2',{textContent:title}),el('div',{className:'grid'},...cards)); }
+function fileSections(list,dir){
+  for(const k of ['videos','docs','code','img','other']){
+    const some=list.filter(f=>kind(f.p)===k).sort((a,b)=>sort(a.p,b.p));
+    if(some.length) section(`${t()[k]} (${some.length})`,some.map(f=>fileCard(f,some,dir)));
+  }
+}
+
+const ABOUT={
+  es:{title:'Sobre mí',role:'Ingeniero mecánico',bio:['Me encanta jugar con LEGO Mindstorms y otras placas electrónicas: Micro:Bit, Arduino y Raspberry Pi.','Construyo y programo robots LEGO como pasatiempo (RCX, Scout, NXT y hubs Powered Up). Creé BrickCode Studio para que esos bricks clásicos sigan funcionando en computadoras modernas.'],links:'Mis enlaces',blog:'Mi blog',enc:'MINDSTORMS Encyclopedia',mac:'BrickCode Studio para Mac y Linux',win:'BrickCode Studio para Windows',tower:'Interfaz para la torre USB del RCX 2.0',note:'Archivo no oficial hecho por un aficionado. LEGO y MINDSTORMS son marcas de LEGO Group, que no patrocina ni respalda este proyecto. Las instrucciones del Battle Droid en STAP y del AAT son de Arturo Moncada-Torres.'},
+  en:{title:'About me',role:'Mechanical engineer',bio:['I love playing with LEGO Mindstorms and other electronic boards: Micro:Bit, Arduino and Raspberry Pi.','I build and program LEGO robots as a hobby (RCX, Scout, NXT and Powered Up hubs). I made BrickCode Studio so these classic bricks keep running on modern computers.'],links:'My links',blog:'My blog',enc:'MINDSTORMS Encyclopedia',mac:'BrickCode Studio for Mac and Linux',win:'BrickCode Studio for Windows',tower:'GUI for the RCX 2.0 USB IR tower',note:'Unofficial fan archive. LEGO and MINDSTORMS are trademarks of the LEGO Group, which does not sponsor or endorse this project. The Battle Droid on STAP and AAT instructions are by Arturo Moncada-Torres.'}};
+const UPD={es:{v:'Versión'},en:{v:'Version'}};
+function showUpdate(){
+  $('version').textContent=`${UPD[lang].v} ${VERSION}`; if($('updbox')) $('updbox').textContent=w().ver;
+}
+function renderAbout(v){
+  const a=ABOUT[lang], gh='https://github.com/JimBolanos';
+  const links=[['GitHub',gh],[a.blog,'https://jimroboticsbit.blogspot.com'],[a.enc,gh+'/lego-robots'],[a.mac,gh+'/brickcode-studio-apple-linux'],[a.win,gh+'/brickcode-studio-win11'],[a.tower,gh+'/rcx-tower-gui']];
+  v.append(el('div',{className:'about'},
+    el('div',{className:'ver'},el('strong',{textContent:`${UPD[lang].v.toUpperCase()} ${VERSION}`}),el('span',{id:'updbox'})),
+    el('img',{src:gh+'.png?size=240',alt:'Jim Bolaños',onerror:e=>e.target.remove()}),
+    el('h3',{textContent:'Jim Bolaños'}),el('p',{className:'how',textContent:a.role}),
+    ...a.bio.map(x=>el('p',{textContent:x}))));
+  v.append(el('h2',{textContent:a.links}),el('div',{className:'grid'},...links.map(([name,href])=>{
+    const c=el('a',{className:'card',href,target:'_blank',rel:'noopener',style:'text-decoration:none'});
+    c.append(el('div',{className:'t'},name+' ↗',el('small',{textContent:href.replace('https://','')}))); return c;
+  })),el('p',{className:'how',textContent:a.note,style:'margin-top:22px'}));
+}
+
+function render(){
+  draw(); showUpdate();
+}
+function draw(){
+  const v=$('view'); v.textContent=''; const [type,arg]=path.at(-1)||['home'];
+  const q=$('q').value.trim().toLowerCase();
+  $('save').hidden=!(type==='dir'&&window.showDirectoryPicker&&!local);
+  if(type==='about'&&!q) return renderAbout(v);
+  if(q){
+    const found=n=>n.toLowerCase().includes(q);
+    const dirs=new Set(); files.forEach(f=>{const s=f.p.split('/');s.slice(0,-1).forEach((n,i)=>{if(found(n)||found(nice(n)))dirs.add(s.slice(0,i+1).join('/'))})});
+    const hits=files.filter(f=>found(base(f.p))||found(title(f.p))).slice(0,120);
+    if(dirs.size) section(t().folders,[...dirs].sort(sort).slice(0,60).map(d=>folderCard(d)));
+    fileSections(hits); if(!dirs.size&&!hits.length) v.append(el('p',{textContent:t().none}));
+    return;
+  }
+  if(type==='home'){
+    if(IOS&&!navigator.standalone&&!localStorage.getItem('nohint')){
+      const h=el('div',{className:'hint'},el('span',{textContent:w().hint}),el('button',{className:'btn',textContent:'✕',ariaLabel:'OK',onclick:()=>{localStorage.setItem('nohint','1');h.remove()}})); v.append(h);
+    }
+    const g=el('div',{className:'bricks'});
+    BRICKS.forEach(([name,card],i)=>{
+      // The card pictures carry English text, so only the drawing of the brick is shown and the text is written here.
+      const [over,under]=CARDS[lang][i];
+      const b=el('button',{className:'brick'}), img=el('img',{alt:name});
+      b.style.background=`linear-gradient(160deg,${TONES[i]},#1d1b33)`;
+      b.append(el('small',{textContent:over}),el('span',{textContent:name}),el('em',{textContent:under}));
+      loadCard(card).then(src=>{if(src){img.src=src;b.prepend(img)}});
+      b.onclick=()=>go(['brick',i]); g.append(b);
+    });
+    v.append(g); return;
+  }
+  if(type==='brick'){
+    const [name,,sets]=BRICKS[arg];
+    section(name,sets.filter(s=>inside(s).length).map(s=>folderCard(s,s.replace(/^Lego /,'')))); return;
+  }
+  const parts=arg.split('/');
+  const crumbs=el('p',{className:'crumbs'});
+  parts.forEach((n,i)=>{ if(i) crumbs.append(' › '); crumbs.append(el('button',{textContent:nice(n),onclick:()=>go(['dir',parts.slice(0,i+1).join('/')])})); });
+  v.append(crumbs);
+  const list=inside(arg), sub=new Set(), here=[];
+  list.forEach(f=>{const r=f.p.slice(arg.length+1); if(!r.includes('/')) here.push(f); else if(r.split('/')[0]!=='imagenes') sub.add(arg+'/'+r.split('/')[0]); });
+  // Models first; folders of loose material (videos, programs, extras) go after them.
+  const loose=d=>/^(videos|extras|programs|programas basicos|training programs|installer programs|expansion set programs|lego script include files)$/i.test(base(d))||!inside(d).some(f=>isImg(f.p))&&!d.startsWith('Lego Robot Inventor/');
+  if(sub.size) section(t().folders,[...sub].sort((a,b)=>loose(a)-loose(b)||sort(a,b)).map(d=>folderCard(d)));
+  // Programs kept in subfolders also show here, so there are fewer folders to open. Very big sets are left out.
+  const deep=list.filter(f=>f.p.slice(arg.length+1).includes('/')&&kind(f.p)==='code'&&!/\.txt$/i.test(f.p));
+  if(deep.length<=45) here.push(...deep);
+  fileSections(here.filter(f=>!/\.md$/i.test(f.p)&&!base(f.p).startsWith('.')),arg);
+}
+async function loadCard(name){
+  const p='assets/'+name;
+  try{
+    if(!name.endsWith('.svg')) return local?(local.has(p)?url(p):null):RAW+p;
+    const txt=local?await local.get(p).text():await (await fetch(RAW+p)).text();
+    return URL.createObjectURL(new Blob([txt],{type:'image/svg+xml'}));
+  }catch{return null}
+}
+function go(step){
+  history.replaceState({path,y:scrollY},''); $('q').value=''; path=step?[...path,step]:[];
+  history.pushState({path},''); render(); scrollTo(0,0);
+}
+addEventListener('popstate',e=>{
+  if($('over').classList.contains('on')) return close();
+  path=e.state?.path||[]; render(); scrollTo(0,e.state?.y||0);
+});
+
+function close(){ $('over').classList.remove('on'); $('obody').textContent=''; $('ctrl').textContent=''; if(blob){URL.revokeObjectURL(blob);blob=null} if(pdf){pdf.destroy();pdf=null} }
+let pdf=null;
+const button=(text,fn)=>el('button',{className:'btn',textContent:text,onclick:fn});
+// iOS opens its Share menu only right after a tap, so a big file needs a second tap.
+const MIME={pdf:'application/pdf',mp4:'video/mp4',webm:'video/webm',png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',webp:'image/webp',gif:'image/gif'};
+let saved=null;
+async function download(f,b){
+  const label=b.textContent;
+  try{
+    if(saved?.p!==f.p){
+      b.textContent=w().getting; b.disabled=true;
+      const data=local?local.get(f.p):await (await ok(fetch(RAW+enc(f.p)))).blob();
+      saved={p:f.p,file:new File([data],base(f.p),{type:MIME[ext(f.p)]||'text/plain'})};
+    }
+    if(IOS&&navigator.canShare?.({files:[saved.file]})) await navigator.share({files:[saved.file]});
+    else{ const a=el('a',{href:URL.createObjectURL(saved.file),download:base(f.p)}); document.body.append(a); a.click(); a.remove(); }
+    b.textContent=label; saved=null;
+  }catch(e){ b.textContent=e.name==='NotAllowedError'?w().again:e.name==='AbortError'?label:t().err }
+  b.disabled=false;
+}
+const ok=async r=>{const x=await r; if(!x.ok) throw new Error(x.status); return x};
+async function open(f,playlist){
+  if(!$('over').classList.contains('on')) history.pushState({path,y:scrollY},'');
+  close(); const k=kind(f.p), body=$('obody'), ctrl=$('ctrl');
+  $('otitle').textContent=title(f.p); $('over').classList.add('on');
+  const github=()=>el('a',{className:'btn',textContent:t().github,target:'_blank',rel:'noopener',href:`https://github.com/${REPO}/blob/main/${enc(f.p)}`});
+  if(k==='videos'){
+    const v=el('video',{controls:true,autoplay:true,playsInline:true,src:url(f.p)}); body.append(v);
+    v.onerror=async()=>{
+      v.onerror=()=>{body.textContent=t().err};
+      try{ const d=await (await ok(fetch(url(f.p)))).arrayBuffer(); if(v.isConnected) v.src=blob=URL.createObjectURL(new Blob([d],{type:MIME[ext(f.p)]})) }catch{body.textContent=t().err}
+    };
+    const i=playlist.indexOf(f), jump=n=>playlist[i+n]&&open(playlist[i+n],playlist);
+    const rates=[0.5,1,1.5].map(r=>{const b=button(r+'×',()=>{v.playbackRate=r;rates.forEach(x=>x.classList.toggle('on',x===b))}); if(r===1)b.classList.add('on'); return b});
+    ctrl.append(button(t().prev,()=>jump(-1)),button('−5 s',()=>v.currentTime-=5),button('⏯',()=>v.paused?v.play():v.pause()),button('+5 s',()=>v.currentTime+=5),button(t().next,()=>jump(1)),
+      el('span',{textContent:t().slow+':',style:'align-self:center;color:var(--muted)'}),...rates,button(t().full,()=>(v.requestFullscreen||v.webkitEnterFullscreen).call(v)));
+    return;
+  }
+  const get=button(IOS?w().share:t().download,()=>download(f,get)); ctrl.append(get); if(!local) ctrl.append(github());
+  if(k==='img'){ body.append(el('img',{className:'big',src:url(f.p),alt:base(f.p)})); return; }
+  const isText=/\.(nqc|nxc|py|lsc|txt)$/i.test(f.p);
+  if(k!=='docs'&&!isText){ body.append(el('p',{textContent:base(f.p)+' · '+mb(f.s)})); return; }
+  body.textContent=t().opening;
+  if(k==='docs') return showPdf(f);
+  try{
+    const data=local?local.get(f.p):await (await ok(fetch(RAW+enc(f.p)))).blob();
+    if($('otitle').textContent!==title(f.p)) return;
+    body.textContent='';
+    showProgram(f,await data.text());
+  }catch{ body.textContent=t().err }
+}
+
+// PDFs are drawn here with pdf.js, one page at a time: Safari on the iPhone shows only the first page inside a web app.
+let pdfjs=null;
+async function loadPdf(f){
+  const PIECE=524288, src={isEvalSupported:false};
+  if(local) return pdfjs.getDocument({...src,data:await local.get(f.p).arrayBuffer()}).promise;
+  const piece=async(a,b)=>{const r=await fetch(RAW+enc(f.p),{headers:{Range:`bytes=${a}-${b-1}`}}); if(r.status!==206) throw new Error(r.status); return new Uint8Array(await r.arrayBuffer())};
+  if(f.s>2*PIECE) try{
+    // Ask only for the parts that are needed.
+    const range=new pdfjs.PDFDataRangeTransport(f.s,await piece(0,PIECE)); let task;
+    range.requestDataRange=(a,b)=>piece(a,b).catch(()=>piece(a,b)).then(d=>range.onDataRange(a,d),()=>task.destroy());
+    task=pdfjs.getDocument({...src,range,rangeChunkSize:PIECE,disableAutoFetch:true,disableStream:true});
+    return await task.promise;
+  }catch{}
+  return pdfjs.getDocument({...src,data:await (await ok(fetch(RAW+enc(f.p)))).arrayBuffer()}).promise;
+}
+async function showPdf(f){
+  const body=$('obody'), here=()=>$('over').classList.contains('on')&&$('otitle').textContent===title(f.p);
+  let doc;
+  try{
+    if(!pdfjs){ const m=await import('./pdf.min.mjs'); m.GlobalWorkerOptions.workerSrc='pdf.worker.min.mjs'; pdfjs=m; }
+    doc=await loadPdf(f);
+  }catch{ if(here()) body.textContent=t().err; return }
+  if(!here()) return doc.destroy();
+  pdf=doc; let n=1, zoom=1, job=null, turn=0;
+  const box=el('div',{className:'pdf'}), count=el('span',{className:'count'}); body.replaceChildren(box);
+  async function draw(){
+    const mine=++turn; count.textContent=w().page(n,doc.numPages); job?.cancel();
+    try{
+      const page=await doc.getPage(n), size=page.getViewport({scale:1});
+      if(mine!==turn||doc!==pdf) return;
+      const fit=Math.min(box.clientWidth/size.width,box.clientHeight/size.height)*zoom;
+      // Safari does not draw very big canvases.
+      const sharp=Math.min(devicePixelRatio||1,Math.sqrt(8e6/(size.width*size.height*fit*fit)));
+      const view=page.getViewport({scale:fit*sharp}), c=el('canvas',{width:Math.floor(view.width),height:Math.floor(view.height)});
+      c.style.width=size.width*fit+'px'; c.style.height=size.height*fit+'px';
+      job=page.render({canvasContext:c.getContext('2d'),viewport:view}); await job.promise;
+      if(mine===turn){ for(const old of box.querySelectorAll('canvas')) old.width=old.height=0; box.replaceChildren(c); box.scrollTo(0,0); }
+      page.cleanup();
+    }catch(e){ if(mine===turn&&doc===pdf&&e.name!=='RenderingCancelledException') box.textContent=t().err }
+  }
+  const jump=i=>{const x=Math.min(doc.numPages,Math.max(1,n+i)); if(x!==n){n=x;draw()}};
+  let x0=null;
+  box.ontouchstart=e=>x0=zoom===1&&e.touches.length===1?e.touches[0].clientX:null;
+  box.ontouchend=e=>{ if(x0===null) return; const d=e.changedTouches[0].clientX-x0; x0=null; if(Math.abs(d)>50) jump(d<0?1:-1) };
+  const z=button(w().zoom+' 1×',()=>{zoom=zoom===1?2:zoom===2?3:1; z.textContent=`${w().zoom} ${zoom}×`; draw()});
+  $('ctrl').prepend(button('−10',()=>jump(-10)),button('◀',()=>jump(-1)),count,button('▶',()=>jump(1)),button('+10',()=>jump(10)),z);
+  pdfKey=jump; let wait; new ResizeObserver(()=>{clearTimeout(wait);wait=setTimeout(()=>{if(doc===pdf&&box.isConnected)draw()},200)}).observe(box);
+}
+let pdfKey=null;
+const link=(text,href)=>el('a',{className:'btn',textContent:text,href,target:'_blank',rel:'noopener'});
+function showProgram(f,code){
+  const studio=/\.(nqc|nxc)$/i.test(f.p), py=/pybricks[^]*\.py$/i.test(f.p), box=el('div',{className:'prog'});
+  if(studio||py){
+    const how=el('p',{className:'how'});
+    if(py||/in testing/i.test(code)) how.append(el('span',{className:'badge',textContent:t().test}));
+    how.append(IOS?(studio?w().howStudio:w().howPy):studio?t().howStudio:t().howPy); box.append(how);
+    const copy=button(t().copy,async()=>{try{await navigator.clipboard.writeText(code);say(t().copied)}catch{say(t().err)}});
+    $('ctrl').append(copy,...(IOS?[]:studio?[link(t().mac,STUDIO.mac),link(t().win,STUDIO.win)]:[link('code.pybricks.com ↗','https://code.pybricks.com')]));
+  }
+  box.append(el('pre',{textContent:code})); $('obody').append(box);
+}
+
+async function saveSet(){
+  const [,dir]=path.at(-1), set=dir.split('/')[0], list=inside(set);
+  if(!confirm(t().confirm(set,mb(list.reduce((s,f)=>s+f.s,0))))) return;
+  let root; try{root=await showDirectoryPicker({mode:'readwrite'})}catch{return}
+  let done=0, failed=0; stop=false; $('stop').hidden=false; $('save').disabled=true;
+  for(const f of list){
+    if(stop) break; say(t().saving(done+failed+1,list.length));
+    try{
+      const names=f.p.split('/'), name=names.pop(); let d=root;
+      for(const n of names) d=await d.getDirectoryHandle(n,{create:true});
+      const h=await d.getFileHandle(name,{create:true});
+      if((await h.getFile()).size!==f.s){
+        const data=await (await ok(fetch(RAW+enc(f.p)))).blob(), w=await h.createWritable(); await w.write(data); await w.close();
+      }
+      done++;
+    }catch{failed++}
+  }
+  $('stop').hidden=true; $('save').disabled=false; say(stop?t().cancel:t().saved(done,failed));
+}
+
+function labels(){
+  $('local').hidden=$('studio').hidden=IOS;
+  showUpdate();
+  document.documentElement.lang=lang; $('sub').textContent=t().sub; $('home').textContent=t().home; $('q').placeholder=t().search;
+  $('local').textContent=t().local; $('studio').textContent=t().studio+' ↗'; $('studio').href=/Win/i.test(navigator.platform)?STUDIO.win:STUDIO.mac; $('save').textContent=t().save; $('stop').textContent=t().stop;
+  $('about').textContent=ABOUT[lang].title; $('es').classList.toggle('on',lang==='es'); $('en').classList.toggle('on',lang==='en');
+  if(files.length) say(local?t().localOn(files.length):t().ready(files.length));
+}
+for(const l of ['es','en']) $(l).onclick=()=>{lang=l;localStorage.setItem('lang',l);labels();render()};
+$('home').onclick=()=>{ if(path.length) go(); else {$('q').value='';render()} };
+$('back').onclick=()=>{ if($('q').value){$('q').value='';render()} else if(path.length) history.back(); };
+$('q').oninput=render;
+$('about').onclick=()=>{ if(path.at(-1)?.[0]!=='about') go(['about']); };
+$('close').onclick=()=>history.back();
+$('stop').onclick=()=>stop=true;
+$('save').onclick=saveSet;
+$('local').onclick=()=>$('pick').click();
+$('pick').onchange=e=>{
+  const map=new Map();
+  for(const f of e.target.files){
+    let p=f.webkitRelativePath.split('/').slice(1).join('/');
+    if(!/^(Lego |pybricks\/|assets\/)/.test(p)) p=f.webkitRelativePath;
+    if(!p.split('/').some(s=>s.startsWith('.'))) map.set(p,f);
+  }
+  if(!map.size) return;
+  local=map; files=[...map].map(([p,f])=>({p,s:f.size})); path=[]; PICS={}; labels(); render(); loadPics();
+};
+addEventListener('keydown',e=>{
+  if(!$('over').classList.contains('on')) return;
+  if(e.key==='Escape') return history.back();
+  if(pdf&&/^Arrow(Left|Right)$/.test(e.key)) return pdfKey(e.key==='ArrowLeft'?-1:1);
+  const v=document.querySelector('video'); if(!v||e.target===v||e.target.tagName==='BUTTON') return;
+  if(e.key===' '){e.preventDefault(); v.paused?v.play():v.pause()}
+  if(e.key==='ArrowLeft') v.currentTime-=5;
+  if(e.key==='ArrowRight') v.currentTime+=5;
+});
+// Read the home screen from the repository, so new bricks and counts show up without a new app
+function setHome(list){
+  if(!Array.isArray(list)||!list.length||!list.every(b=>b.name&&b.card&&b.tone&&Array.isArray(b.sets)&&b.es&&b.en)) return false;
+  BRICKS=list.map(b=>[b.name,b.card,b.sets]); TONES=list.map(b=>b.tone);
+  CARDS={es:list.map(b=>b.es),en:list.map(b=>b.en)}; return true;
+}
+async function loadHome(){
+  try{ setHome(JSON.parse(localStorage.getItem('home'))) }catch{}
+  try{
+    const list=await (await ok(fetch(RAW+'assets/home.json',{cache:'no-cache'}))).json();
+    if(setHome(list)) try{localStorage.setItem('home',JSON.stringify(list))}catch{}
+  }catch{}
+}
+async function start(){
+  labels(); say(t().loading); render();
+  const home=loadHome();
+  try{
+    const j=await (await ok(fetch(`https://api.github.com/repos/${REPO}/git/trees/main?recursive=1`))).json();
+    files=j.tree.filter(e=>e.type==='blob').map(e=>({p:e.path,s:e.size}));
+    try{localStorage.setItem('catalog',JSON.stringify(files))}catch{}
+    say(t().ready(files.length));
+  }catch{
+    try{files=JSON.parse(localStorage.getItem('catalog'))||[]}catch{}
+    if(!files.length) try{files=(await (await ok(fetch('catalog.json'))).json()).map(([p,s])=>({p,s}))}catch{}
+    say(files.length?t().cached:t().fail);
+  }
+  await home; render(); loadPics();
+}
+history.scrollRestoration='manual'; history.replaceState({path},'');
+navigator.serviceWorker?.register('sw.js').catch(()=>{});
+start();
+</script>
+</body>
+</html>

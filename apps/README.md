@@ -11,6 +11,7 @@ This whole archive as an app, with its own video player.
 | **Mac** | [**⬇ MindstormsEncyclopedia-Mac.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Mac/MindstormsEncyclopedia-Mac.zip) | [How to install](Mac/README.md) |
 | **Windows** | [**⬇ MindstormsEncyclopedia-Windows.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Windows/MindstormsEncyclopedia-Windows.zip) | [How to install](Windows/README.md) |
 | **Linux** | [**⬇ MindstormsEncyclopedia-Linux.zip**](https://github.com/JimBolanos/lego-robots/raw/main/apps/Linux/MindstormsEncyclopedia-Linux.zip) | [How to install](Linux/README.md) |
+| **iPhone and iPad** | [**Open the web app**](https://jimbolanos.github.io/lego-robots/) | [How to add it to the Home Screen](iPhone/README.md) |
 
 > **On a Mac**, macOS asks for permission the first time: allow the app in **System Settings → Privacy & Security → Open Anyway**. [Steps](Mac/README.md#allow-it-in-privacy--security)
 

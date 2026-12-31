@@ -51,7 +51,7 @@ The robots belong to LEGO and to the fans who designed them. Each set page gives
 
 ## 📱 App for Mac, Windows and Linux
 
-Browse this archive as an app, with a built-in video player: [**Mac**](apps/Mac/README.md) · [**Windows**](apps/Windows/README.md) · [**Linux**](apps/Linux/README.md) · [How to browse](apps/README.md)
+Browse this archive as an app, with a built-in video player: [**Mac**](apps/Mac/README.md) · [**Windows**](apps/Windows/README.md) · [**Linux**](apps/Linux/README.md) · [**iPhone**](apps/iPhone/README.md) · [How to browse](apps/README.md)
 
 <a name="droid-developer-kit"></a>
 
