@@ -437,7 +437,7 @@ The three droids of the set, with their PDF instructions, and Pybricks programs 
 
 <table><tr>
 <td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><img src="Lego%20BOOST%20Star%20Wars/R2-D2/R2-D2.jpg" height="120" alt="R2-D2"></a><br><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><b>R2-D2</b></a><br><sub>Pybricks program</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Gonk%20Droid/Gonk%20Droid.jpg" height="120" alt="Gonk Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><b>Gonk Droid</b></a><br><sub>2 Pybricks programs (test)</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Gonk%20Droid/Gonk%20Droid.jpg" height="120" alt="Gonk Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><b>Gonk Droid</b></a><br><sub>3 Pybricks programs (test)</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Mouse%20Droid/Mouse%20Droid.jpg" height="120" alt="Mouse Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><b>Mouse Droid</b></a><br><sub>3 Pybricks programs (test)</sub></td>
 </tr></table>
 
