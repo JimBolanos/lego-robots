@@ -9,10 +9,10 @@ The three droids of the 2019 set, with one Move Hub, an external motor and the c
 | Picture | Droid | What it does | Instructions | Program |
 |---|---|---|---|---|
 | <img src="R2-D2/R2-D2.jpg" width="260" alt="R2-D2"> | **R2-D2** | Drives, stands up on two legs, leans on three and turns his head. | [📕 PDF](R2-D2/R2-D2%20-%20Instrucciones%20completas.pdf) (127 pages, with the Move Hub) | [🐍 Pybricks](R2-D2/R2-D2%20-%20Pybricks.py) |
-| <img src="Gonk%20Droid/Gonk%20Droid.jpg" width="260" alt="Gonk Droid"> | **Gonk Droid** | A walking droid with a saw and a shooting arm. | [📕 PDF](Gonk%20Droid/Gonk%20Droid%20-%20Instrucciones%20completas.pdf) (127 pages, **without** the Move Hub) | — |
+| <img src="Gonk%20Droid/Gonk%20Droid.jpg" width="260" alt="Gonk Droid"> | **Gonk Droid** | A walking droid with a saw and a shooting arm. | [📕 PDF](Gonk%20Droid/Gonk%20Droid%20-%20Instrucciones%20completas.pdf) (127 pages, **without** the Move Hub) | [🐍 Walk](Gonk%20Droid/Gonk%20Droid%20-%20Pybricks.py)<br>[🐍 Remote control](Gonk%20Droid/Gonk%20Droid%20-%20Remote%20-%20Pybricks.py)<br>*in testing* |
 | <img src="Mouse%20Droid/Mouse%20Droid.jpg" width="260" alt="Mouse Droid"> | **Mouse Droid** | Drives on four wheels and opens its side panels. | [📕 PDF](Mouse%20Droid/Mouse%20Droid%20-%20Instrucciones%20completas.pdf) (85 pages, **without** the Move Hub) | [🐍 Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py)<br>[🐍 Avoid obstacles](Mouse%20Droid/Mouse%20Droid%20-%20Avoid%20obstacles%20-%20Pybricks.py)<br>[🐍 Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py)<br>*in testing* |
 
-> **Gonk and Mouse are display versions.** LEGO's PDFs build these two without the hub, the motor or the sensor. The steps to motorise them, and the accessories of the missions, were only in the LEGO BOOST Star Wars app. If you saved those steps, or wrote a Python program for the Gonk Droid, please open an issue.
+> **Gonk and Mouse are display versions.** LEGO's PDFs build these two without the hub, the motor or the sensor. The steps to motorise them, and the accessories of the missions, were only in the LEGO BOOST Star Wars app. If you saved those steps, please open an issue.
 
 ## 🐍 Run R2-D2 with Pybricks
 
@@ -27,6 +27,24 @@ The three droids of the 2019 set, with one Move Hub, an external motor and the c
 | D | External motor: head and front leg |
 
 If your cables are on the other ports, change `Port.C` and `Port.D` at the top of the program. It comes from the [Pybricks project page](https://pybricks.com/projects/sets/boost/droid-commander/r2-d2/), which has a [video](https://www.youtube.com/watch?v=aDA_RQq4t3k). It has not been run on a robot for this archive.
+
+**Which port is which?** Look at the end of the hub where the motors A and B come out, with the green button up: **D is on the left and C on the right.**
+
+## 🐍 Gonk Droid programs (in testing)
+
+Written for this archive and checked in a simulation, not on a real droid. The external motor, on port **D**, moves both legs. It is one motor for the two, so Gonk walks forward and back but cannot turn. Try it on a hard floor.
+
+- **[Walk](Gonk%20Droid/Gonk%20Droid%20-%20Pybricks.py):** walks forward, rests and walks back, three times.
+- **[Remote control](Gonk%20Droid/Gonk%20Droid%20-%20Remote%20-%20Pybricks.py):** with the LEGO Powered Up remote (88010). Press its green button when the program starts.
+
+| Remote | Droid |
+|---|---|
+| Left **+** / **−** | Walk forward / back |
+| Right **+** / **−** | Motor A of the hub, one way / the other |
+| Left red / right red | Motor B of the hub, one way / the other |
+| Green | End the program |
+
+We think that the motors A and B move the arms, but have not confirmed it.
 
 ## 🐍 Mouse Droid programs (in testing)
 
