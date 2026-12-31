@@ -437,12 +437,12 @@ Los cinco modelos del BOOST Creative Toolbox, con sus instrucciones completas en
 
 ## LEGO BOOST Star Wars Droid Commander (75253)
 
-Los tres droides del set, con sus instrucciones en PDF, y un programa de Pybricks para R2-D2. **[Ver todos los modelos →](Lego%20BOOST%20Star%20Wars)**
+Los tres droides del set, con sus instrucciones en PDF, y programas de Pybricks para R2-D2 y el Mouse Droid. **[Ver todos los modelos →](Lego%20BOOST%20Star%20Wars)**
 
 <table><tr>
 <td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><img src="Lego%20BOOST%20Star%20Wars/R2-D2/R2-D2.jpg" height="120" alt="R2-D2"></a><br><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><b>R2-D2</b></a><br><sub>Programa de Pybricks</sub></td>
 <td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Gonk%20Droid/Gonk%20Droid.jpg" height="120" alt="Gonk Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><b>Gonk Droid</b></a><br><sub>Versión de exhibición, sin hub</sub></td>
-<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Mouse%20Droid/Mouse%20Droid.jpg" height="120" alt="Mouse Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><b>Mouse Droid</b></a><br><sub>Versión de exhibición, sin hub</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Mouse%20Droid/Mouse%20Droid.jpg" height="120" alt="Mouse Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><b>Mouse Droid</b></a><br><sub>2 programas de Pybricks (en pruebas)</sub></td>
 </tr></table>
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Volver arriba</a></p>
@@ -540,7 +540,7 @@ Las 37 lecciones del set LEGO Education SPIKE Prime (45678), con videos de armad
 
 | Lenguaje | Equipo | Proyectos |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, BOOST Move Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 Home: todos los programas (en pruebas)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lecciones y misiones (en pruebas)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Programas de Robot Inventor (en pruebas)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) · [BOOST R2-D2](Lego%20BOOST%20Star%20Wars/README.md) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, BOOST Move Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 Home: todos los programas (en pruebas)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lecciones y misiones (en pruebas)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Programas de Robot Inventor (en pruebas)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) · [BOOST Star Wars: R2-D2 y Mouse Droid](Lego%20BOOST%20Star%20Wars/README.md) |
 | **Bloques de texto y Python** | Robot Inventor | [Robots del set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Modelos de la comunidad](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (bloques de texto) | SPIKE Prime | [Lecciones del set SPIKE Prime](Lego%20SPIKE%20Prime) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots del set EV3 Home](Lego%20EV3%20Home) · [EV3 Education: Design Engineering, Expansion Set, Space Challenge](Lego%20EV3%20Education/README.md) |

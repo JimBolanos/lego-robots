@@ -10,9 +10,9 @@ The three droids of the 2019 set, with one Move Hub, an external motor and the c
 |---|---|---|---|---|
 | <img src="R2-D2/R2-D2.jpg" width="260" alt="R2-D2"> | **R2-D2** | Drives, stands up on two legs, leans on three and turns his head. | [📕 PDF](R2-D2/R2-D2%20-%20Instrucciones%20completas.pdf) (127 pages, with the Move Hub) | [🐍 Pybricks](R2-D2/R2-D2%20-%20Pybricks.py) |
 | <img src="Gonk%20Droid/Gonk%20Droid.jpg" width="260" alt="Gonk Droid"> | **Gonk Droid** | A walking droid with a saw and a shooting arm. | [📕 PDF](Gonk%20Droid/Gonk%20Droid%20-%20Instrucciones%20completas.pdf) (127 pages, **without** the Move Hub) | — |
-| <img src="Mouse%20Droid/Mouse%20Droid.jpg" width="260" alt="Mouse Droid"> | **Mouse Droid** | The small droid that runs around the Death Star. | [📕 PDF](Mouse%20Droid/Mouse%20Droid%20-%20Instrucciones%20completas.pdf) (85 pages, **without** the Move Hub) | — |
+| <img src="Mouse%20Droid/Mouse%20Droid.jpg" width="260" alt="Mouse Droid"> | **Mouse Droid** | Drives on four wheels and opens its side panels. | [📕 PDF](Mouse%20Droid/Mouse%20Droid%20-%20Instrucciones%20completas.pdf) (85 pages, **without** the Move Hub) | [🐍 Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py)<br>[🐍 Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py)<br>*in testing* |
 
-> **Gonk and Mouse are display versions.** LEGO's PDFs build these two without the hub, the motor or the sensor. The steps to motorise them, and the accessories of the missions, were only in the LEGO BOOST Star Wars app. If you saved those steps, or wrote a Python program for either droid, please open an issue.
+> **Gonk and Mouse are display versions.** LEGO's PDFs build these two without the hub, the motor or the sensor. The steps to motorise them, and the accessories of the missions, were only in the LEGO BOOST Star Wars app. If you saved those steps, or wrote a Python program for the Gonk Droid, please open an issue.
 
 ## 🐍 Run R2-D2 with Pybricks
 
@@ -28,9 +28,30 @@ The three droids of the 2019 set, with one Move Hub, an external motor and the c
 
 If your cables are on the other ports, change `Port.C` and `Port.D` at the top of the program. It comes from the [Pybricks project page](https://pybricks.com/projects/sets/boost/droid-commander/r2-d2/), which has a [video](https://www.youtube.com/watch?v=aDA_RQq4t3k). It has not been run on a robot for this archive.
 
+## 🐍 Mouse Droid programs (in testing)
+
+Written for this archive. They need the droid with the Move Hub inside: one motor of the hub on each side drives the wheels, and the external motor moves the side panels. They were checked in a simulation, not on a real droid.
+
+| Port | Part |
+|---|---|
+| A, B | Wheels, with the motors inside the hub |
+| D | External motor: side panels (change it to `Port.C` if your cable is there) |
+
+- **[Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py):** drives in a square. At each corner it opens and closes the panels.
+- **[Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py):** with the LEGO Powered Up remote (88010). Press its green button when the program starts.
+
+| Remote | Droid |
+|---|---|
+| Left **+** / **−** | Forward / back |
+| Right **+** / **−** | Turn right / turn left |
+| Left red / right red | Open / close the side panels, while you hold it |
+| Green | End the program |
+
+If it drives backwards, or the panels move the wrong way, change the sign of the numbers at the top of the program.
+
 ## Credits
 
-- **Program:** The Pybricks Authors, MIT licence, from [pybricks-projects](https://github.com/pybricks/pybricks-projects/tree/master/sets/boost/droid-commander/r2-d2).
+- **R2-D2 program:** The Pybricks Authors, MIT licence, from [pybricks-projects](https://github.com/pybricks/pybricks-projects/tree/master/sets/boost/droid-commander/r2-d2).
 - **Instructions and pictures:** the LEGO Group. The PDFs are the originals from [LEGO's page for set 75253](https://www.lego.com/en-us/service/building-instructions/75253).
 
 LEGO® and BOOST are trademarks of the LEGO Group. Star Wars™ is a trademark of Lucasfilm Ltd. This project is not affiliated with or endorsed by either of them.
