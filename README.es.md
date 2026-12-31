@@ -2,18 +2,19 @@
 <p align="right"><a href="README.md">English</a> · <b>Español</b></p>
 <p align="center"><img src="assets/banner-robots.png" width="100%" alt="Robots LEGO MINDSTORMS: instrucciones de armado, programas y videos"></p>
 
-**Un archivo gratis de la historia de LEGO MINDSTORMS: 25 sets y 9 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
+**Un archivo gratis de la historia de LEGO MINDSTORMS: 26 sets y 10 bricks programables, desde el RCX de 1998 hasta Robot Inventor y SPIKE Prime.** LEGO ya cerró muchas de las páginas donde estaban estos robots. Aquí todavía puedes armarlos, programarlos y verlos moverse.
 
 <p align="center">
-<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="10%" alt="Droid Developer Kit"></a>
-<a href="#scout"><img src="assets/card-scout.png" width="10%" alt="Scout: 3 robots"></a>
-<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="10%" alt="RCX: 43 modelos"></a>
-<a href="#spybotics"><img src="assets/card-spybotics.png" width="10%" alt="Spybotics: 4 robots"></a>
-<a href="#nxt"><img src="assets/card-nxt.png" width="10%" alt="NXT: 25 robots"></a>
-<a href="#ev3"><img src="assets/card-ev3.png" width="10%" alt="EV3: 44 robots"></a>
-<a href="#boost"><img src="assets/card-boost.png" width="10%" alt="BOOST: 8 robots"></a>
-<a href="#robot-inventor"><img src="assets/card-inventor.png" width="10%" alt="Robot Inventor: 26 robots"></a>
-<a href="#spike-prime"><img src="assets/card-spike.png" width="10%" alt="SPIKE Prime: 37 lecciones"></a>
+<a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="9%" alt="Droid Developer Kit"></a>
+<a href="#scout"><img src="assets/card-scout.png" width="9%" alt="Scout: 3 robots"></a>
+<a href="#rcx-20-set-3804"><img src="assets/card-rcx.png" width="9%" alt="RCX: 43 modelos"></a>
+<a href="#spybotics"><img src="assets/card-spybotics.png" width="9%" alt="Spybotics: 4 robots"></a>
+<a href="#nxt"><img src="assets/card-nxt.png" width="9%" alt="NXT: 25 robots"></a>
+<a href="#ev3"><img src="assets/card-ev3.png" width="9%" alt="EV3: 44 robots"></a>
+<a href="#wedo-2"><img src="assets/card-wedo.png" width="9%" alt="WeDo 2.0"></a>
+<a href="#boost"><img src="assets/card-boost.png" width="9%" alt="BOOST: 8 robots"></a>
+<a href="#robot-inventor"><img src="assets/card-inventor.png" width="9%" alt="Robot Inventor: 26 robots"></a>
+<a href="#spike-prime"><img src="assets/card-spike.png" width="9%" alt="SPIKE Prime: 37 lecciones"></a>
 </p>
 
 **Haz clic en un brick para ir a sus robots y luego en una foto para abrir el robot.**
@@ -26,6 +27,7 @@
 | **Spybotics** | [LEGO MINDSTORMS Spybotics (3806, 3807, 3808, 3809)](#spybotics) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527)<br>[LEGO MINDSTORMS Education NXT Resource Set (9695)](#nxt-resource-set) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[Más robots y Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[Robots de Design Engineering (45544)](#ev3-design-engineering)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set)<br>[LEGO MINDSTORMS Education EV3 Space Challenge (45570)](#ev3-space-challenge) |
+| **WeDo 2.0** | [LEGO Education WeDo 2.0 (45300)](#wedo-2) |
 | **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost)<br>[LEGO BOOST Star Wars Droid Commander (75253)](#boost-star-wars) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Modelos de la comunidad](#robot-inventor-community-models) · [Versiones Pybricks](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [Todas las lecciones](Lego%20SPIKE%20Prime) |
@@ -39,7 +41,7 @@
 
 ## 🏆 Lo que hemos logrado
 
-- **25 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor y SPIKE Prime.
+- **26 sets en un solo lugar**, cada uno con su página y sus imágenes: MicroScout, Scout, RCX, Spybotics, NXT, EV3, WeDo 2.0, BOOST, Robot Inventor y SPIKE Prime.
 - **Más de 450 PDF, 700 videos y 700 programas**, ordenados por set y por robot.
 - **Los 12 modelos bonus del NXT 2.0 juntos otra vez**, todos con instrucciones de armado. LEGO ya no los tiene en su sitio.
 - **Programas antiguos en lenguajes abiertos**: NQC para el RCX, NXC para el NXT y Pybricks para el EV3 Home, EV3 Education y Robot Inventor. Las versiones nuevas dicen *in testing* (en prueba) hasta que corran en un robot real.
@@ -390,6 +392,26 @@ Siete misiones en Marte, con los modelos, el robot, los programas y los videos. 
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Volver arriba</a></p>
 
+<a name="wedo-2"></a>
+
+## LEGO Education WeDo 2.0 (45300)
+
+40 instrucciones de armado en PDF para los modelos WeDo 2.0. **[Ver todos los modelos →](Lego%20WeDo%202.0/README.es.md)**
+
+**[51 programas en bloques para BrickCode Studio →](Lego%20WeDo%202.0/README.es.md)** (en pruebas)
+
+<table>
+<tr>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Getting%20Started/Snail/Snail.png" width="200" alt="Primeros pasos"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Primeros pasos</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Milo/Milo/Milo.png" width="200" alt="Milo"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Milo</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Cody/Cody/Cody.png" width="200" alt="Cody"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Cody</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Project%20models/Helicopter/Helicopter.png" width="200" alt="Modelos de proyecto"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Modelos de proyecto</b></a></td>
+<td align="center" valign="top" width="20%"><a href="Lego%20WeDo%202.0/README.es.md"><img src="Lego%20WeDo%202.0/Design%20Library/Drive/Drive.png" width="200" alt="Biblioteca de diseño"></a><br><a href="Lego%20WeDo%202.0/README.es.md"><b>Biblioteca de diseño</b></a></td>
+</tr>
+</table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Volver arriba</a></p>
+
 <a name="boost"></a>
 
 ## LEGO BOOST Creative Toolbox (17101)
@@ -538,5 +560,7 @@ Las 37 lecciones del set LEGO Education SPIKE Prime (45678), con videos de armad
 Instrucciones de armado del Battle Droid on STAP y del AAT Battle Tank: © su autor, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres es autor solo de dos PDF: las instrucciones de armado del Battle Droid on STAP y del AAT Battle Tank. Los demás manuales, imágenes y videos de estos sets son de LEGO.
 
 Las carpetas `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego BOOST/`, `Lego BOOST Star Wars/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/`, `Lego NXT Education/`, `Lego Spybotics/` y `Lego SPIKE Prime/` no están cubiertas por esta licencia. Consulta sus créditos: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [NXT Education](Lego%20NXT%20Education/README.md#-credits) · [Spybotics](Lego%20Spybotics/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+
+La carpeta `Lego WeDo 2.0/` tampoco está cubierta por esta licencia: las instrucciones son de LEGO.
 
 <sub>LEGO® and MINDSTORMS® son marcas de LEGO Group, que no patrocina ni respalda este repositorio.</sub>
