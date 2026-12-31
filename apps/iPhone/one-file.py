@@ -16,6 +16,7 @@ swap("navigator.serviceWorker?.register('sw.js').catch(()=>{});\n", '')
 swap("await (await ok(fetch('catalog.json'))).json()", "JSON.parse(await part64('catalog').text())")
 swap("import('./pdf.min.mjs')", "import(URL.createObjectURL(part64('pdf')))")
 swap("'pdf.worker.min.mjs'", "URL.createObjectURL(part64('worker'))")
+swap('if(IOS&&!navigator.standalone', 'if(false')  # no Home Screen hint
 # A file has no safe place for history and storage in every viewer, so they are kept in memory if needed.
 s = re.sub(r'(?<![\w.])history\.', 'nav.', s)
 s = re.sub(r'(?<![\w.])localStorage\.', 'store.', s)
