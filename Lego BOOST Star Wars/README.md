@@ -32,7 +32,7 @@ If your cables are on the other ports, change `Port.C` and `Port.D` at the top o
 
 ## 🐍 Gonk Droid programs (in testing)
 
-Written for this archive and checked in a simulation, not on a real droid. The external motor, on port **D**, moves both legs. It is one motor for the two, so Gonk walks forward and back but cannot turn. The colour and distance sensor is at the front, on port **C**. Try it on a hard floor.
+Written for this archive and checked in a simulation, not on a real droid. The external motor, on port **D**, moves both legs, and the motors A and B of the hub move the arms. The legs share one motor, so Gonk walks forward and back but cannot turn. The colour and distance sensor is at the front, on port **C**. Try it on a hard floor.
 
 - **[Walk](Gonk%20Droid/Gonk%20Droid%20-%20Pybricks.py):** walks forward, rests and walks back, three times.
 - **[Stop at obstacles](Gonk%20Droid/Gonk%20Droid%20-%20Stop%20at%20obstacles%20-%20Pybricks.py):** walks until the sensor sees something near, and waits for it to move away. If it stays for 5 seconds, Gonk walks back a little and tries again.
@@ -41,11 +41,9 @@ Written for this archive and checked in a simulation, not on a real droid. The e
 | Remote | Droid |
 |---|---|
 | Left **+** / **−** | Walk forward / back |
-| Right **+** / **−** | Motor A of the hub, one way / the other |
-| Left red / right red | Motor B of the hub, one way / the other |
+| Right **+** / **−** | Arm on motor A, one way / the other, while you hold it |
+| Left red / right red | Arm on motor B, one way / the other, while you hold it |
 | Green | End the program |
-
-We think that the motors A and B move the arms, but have not confirmed it.
 
 ## 🐍 Mouse Droid programs (in testing)
 

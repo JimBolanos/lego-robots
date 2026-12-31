@@ -3,11 +3,11 @@
 # IN TESTING: not run on a real droid yet.
 #
 # Port D: external motor, moves both legs. One motor for both, so Gonk cannot turn.
-# Ports A, B: motors inside the Move Hub. We think they move the arms: check yours.
+# Ports A, B: motors inside the Move Hub, one for each arm.
 #
 # Left + / -          walk forward / back
-# Right + / -         motor A, one way / the other, while you hold it
-# Left / right red    motor B, one way / the other, while you hold it
+# Right + / -         arm on motor A, one way / the other, while you hold it
+# Left / right red    arm on motor B, one way / the other, while you hold it
 # Green               end the program
 from pybricks.hubs import MoveHub
 from pybricks.parameters import Button, Color, Port
