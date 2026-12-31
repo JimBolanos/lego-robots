@@ -10,7 +10,7 @@ The three droids of the 2019 set, with one Move Hub, an external motor and the c
 |---|---|---|---|---|
 | <img src="R2-D2/R2-D2.jpg" width="260" alt="R2-D2"> | **R2-D2** | Drives, stands up on two legs, leans on three and turns his head. | [📕 PDF](R2-D2/R2-D2%20-%20Instrucciones%20completas.pdf) (127 pages, with the Move Hub) | [🐍 Pybricks](R2-D2/R2-D2%20-%20Pybricks.py) |
 | <img src="Gonk%20Droid/Gonk%20Droid.jpg" width="260" alt="Gonk Droid"> | **Gonk Droid** | A walking droid with a saw and a shooting arm. | [📕 PDF](Gonk%20Droid/Gonk%20Droid%20-%20Instrucciones%20completas.pdf) (127 pages, **without** the Move Hub) | — |
-| <img src="Mouse%20Droid/Mouse%20Droid.jpg" width="260" alt="Mouse Droid"> | **Mouse Droid** | Drives on four wheels and opens its side panels. | [📕 PDF](Mouse%20Droid/Mouse%20Droid%20-%20Instrucciones%20completas.pdf) (85 pages, **without** the Move Hub) | [🐍 Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py)<br>[🐍 Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py)<br>*in testing* |
+| <img src="Mouse%20Droid/Mouse%20Droid.jpg" width="260" alt="Mouse Droid"> | **Mouse Droid** | Drives on four wheels and opens its side panels. | [📕 PDF](Mouse%20Droid/Mouse%20Droid%20-%20Instrucciones%20completas.pdf) (85 pages, **without** the Move Hub) | [🐍 Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py)<br>[🐍 Avoid obstacles](Mouse%20Droid/Mouse%20Droid%20-%20Avoid%20obstacles%20-%20Pybricks.py)<br>[🐍 Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py)<br>*in testing* |
 
 > **Gonk and Mouse are display versions.** LEGO's PDFs build these two without the hub, the motor or the sensor. The steps to motorise them, and the accessories of the missions, were only in the LEGO BOOST Star Wars app. If you saved those steps, or wrote a Python program for the Gonk Droid, please open an issue.
 
@@ -30,14 +30,16 @@ If your cables are on the other ports, change `Port.C` and `Port.D` at the top o
 
 ## 🐍 Mouse Droid programs (in testing)
 
-Written for this archive. They need the droid with the Move Hub inside: one motor of the hub on each side drives the wheels, and the external motor moves the side panels. They were checked in a simulation, not on a real droid.
+Written for this archive. They need the droid with the Move Hub inside: one motor of the hub on each side drives the wheels, the external motor moves the side panels, and the sensor looks forward. They were checked in a simulation, not on a real droid.
 
 | Port | Part |
 |---|---|
 | A, B | Wheels, with the motors inside the hub |
-| D | External motor: side panels (change it to `Port.C` if your cable is there) |
+| C | Colour and distance sensor, at the front |
+| D | External motor: side panels (swap C and D in the program if your cables are the other way) |
 
 - **[Patrol](Mouse%20Droid/Mouse%20Droid%20-%20Pybricks.py):** drives in a square. At each corner it opens and closes the panels.
+- **[Avoid obstacles](Mouse%20Droid/Mouse%20Droid%20-%20Avoid%20obstacles%20-%20Pybricks.py):** drives until the sensor sees something near, opens and closes the panels, backs up and turns. If the way is still blocked, it keeps turning.
 - **[Remote control](Mouse%20Droid/Mouse%20Droid%20-%20Remote%20-%20Pybricks.py):** with the LEGO Powered Up remote (88010). Press its green button when the program starts.
 
 | Remote | Droid |
