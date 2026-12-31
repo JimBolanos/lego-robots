@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="MINDSTORMS">
 <meta name="description" content="Fan archive of LEGO MINDSTORMS robots: instructions, programs and videos.">
+<meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
@@ -122,7 +123,6 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
     <input type="search" id="q">
     <button class="btn" id="local"></button>
     <a class="btn" id="studio" target="_blank" rel="noopener"></a>
-    <button class="btn" id="about"></button>
     <button class="btn" id="save" hidden></button>
     <input type="file" id="pick" webkitdirectory hidden>
   </div>
@@ -139,8 +139,8 @@ const VERSION='2.0';
 // iPhone and iPad (an iPad says that it is a Mac, but it has a touch screen)
 const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
 const WEB={
- es:{ver:'Versión web, siempre al día',hint:'Para tenerla como app: abre el menú Compartir de Safari y elige «Añadir a pantalla de inicio».',howStudio:'Aquí puedes leer y copiar el programa. Para pasarlo al brick usa BrickCode Studio en una computadora.',howPy:'Aquí puedes leer y copiar el programa. Para pasarlo al hub usa code.pybricks.com en una computadora: Safari no tiene Bluetooth para páginas web.',share:'Guardar o compartir',getting:'Descargando…',again:'Listo: pulsa otra vez',zoom:'Zoom',page:(i,n)=>`${i} de ${n}`},
- en:{ver:'Web version, always up to date',hint:'To keep it as an app: open the Share menu in Safari and choose "Add to Home Screen".',howStudio:'Here you can read and copy the program. To send it to the brick, use BrickCode Studio on a computer.',howPy:'Here you can read and copy the program. To send it to the hub, use code.pybricks.com on a computer: Safari has no Bluetooth for web pages.',share:'Save or share',getting:'Downloading…',again:'Ready: tap again',zoom:'Zoom',page:(i,n)=>`${i} of ${n}`}};
+ es:{hint:'Para tenerla como app: abre el menú Compartir de Safari y elige «Añadir a pantalla de inicio».',howStudio:'Aquí puedes leer y copiar el programa. Para pasarlo al brick usa BrickCode Studio en una computadora.',howPy:'Aquí puedes leer y copiar el programa. Para pasarlo al hub usa code.pybricks.com en una computadora: Safari no tiene Bluetooth para páginas web.',share:'Guardar o compartir',getting:'Descargando…',again:'Listo: pulsa otra vez',zoom:'Zoom',page:(i,n)=>`${i} de ${n}`},
+ en:{hint:'To keep it as an app: open the Share menu in Safari and choose "Add to Home Screen".',howStudio:'Here you can read and copy the program. To send it to the brick, use BrickCode Studio on a computer.',howPy:'Here you can read and copy the program. To send it to the hub, use code.pybricks.com on a computer: Safari has no Bluetooth for web pages.',share:'Save or share',getting:'Downloading…',again:'Ready: tap again',zoom:'Zoom',page:(i,n)=>`${i} of ${n}`}};
 const w=()=>WEB[lang];
 const REPO='JimBolanos/lego-robots';
 const RAW=`https://raw.githubusercontent.com/${REPO}/main/`;
@@ -510,27 +510,10 @@ function fileSections(list,dir){
   }
 }
 
-const ABOUT={
-  es:{title:'Sobre mí',role:'Ingeniero mecánico',bio:['Me encanta jugar con LEGO Mindstorms y otras placas electrónicas: Micro:Bit, Arduino y Raspberry Pi.','Construyo y programo robots LEGO como pasatiempo (RCX, Scout, NXT y hubs Powered Up). Creé BrickCode Studio para que esos bricks clásicos sigan funcionando en computadoras modernas.'],links:'Mis enlaces',blog:'Mi blog',enc:'MINDSTORMS Encyclopedia',mac:'BrickCode Studio para Mac y Linux',win:'BrickCode Studio para Windows',tower:'Interfaz para la torre USB del RCX 2.0',note:'Archivo no oficial hecho por un aficionado. LEGO y MINDSTORMS son marcas de LEGO Group, que no patrocina ni respalda este proyecto. Las instrucciones del Battle Droid en STAP y del AAT son de Arturo Moncada-Torres.'},
-  en:{title:'About me',role:'Mechanical engineer',bio:['I love playing with LEGO Mindstorms and other electronic boards: Micro:Bit, Arduino and Raspberry Pi.','I build and program LEGO robots as a hobby (RCX, Scout, NXT and Powered Up hubs). I made BrickCode Studio so these classic bricks keep running on modern computers.'],links:'My links',blog:'My blog',enc:'MINDSTORMS Encyclopedia',mac:'BrickCode Studio for Mac and Linux',win:'BrickCode Studio for Windows',tower:'GUI for the RCX 2.0 USB IR tower',note:'Unofficial fan archive. LEGO and MINDSTORMS are trademarks of the LEGO Group, which does not sponsor or endorse this project. The Battle Droid on STAP and AAT instructions are by Arturo Moncada-Torres.'}};
 const UPD={es:{v:'Versión'},en:{v:'Version'}};
 function showUpdate(){
-  $('version').textContent=`${UPD[lang].v} ${VERSION}`; if($('updbox')) $('updbox').textContent=w().ver;
+  $('version').textContent=`${UPD[lang].v} ${VERSION}`;
 }
-function renderAbout(v){
-  const a=ABOUT[lang], gh='https://github.com/JimBolanos';
-  const links=[['GitHub',gh],[a.blog,'https://jimroboticsbit.blogspot.com'],[a.enc,gh+'/lego-robots'],[a.mac,gh+'/brickcode-studio-apple-linux'],[a.win,gh+'/brickcode-studio-win11'],[a.tower,gh+'/rcx-tower-gui']];
-  v.append(el('div',{className:'about'},
-    el('div',{className:'ver'},el('strong',{textContent:`${UPD[lang].v.toUpperCase()} ${VERSION}`}),el('span',{id:'updbox'})),
-    el('img',{src:gh+'.png?size=240',alt:'Jim Bolaños',onerror:e=>e.target.remove()}),
-    el('h3',{textContent:'Jim Bolaños'}),el('p',{className:'how',textContent:a.role}),
-    ...a.bio.map(x=>el('p',{textContent:x}))));
-  v.append(el('h2',{textContent:a.links}),el('div',{className:'grid'},...links.map(([name,href])=>{
-    const c=el('a',{className:'card',href,target:'_blank',rel:'noopener',style:'text-decoration:none'});
-    c.append(el('div',{className:'t'},name+' ↗',el('small',{textContent:href.replace('https://','')}))); return c;
-  })),el('p',{className:'how',textContent:a.note,style:'margin-top:22px'}));
-}
-
 function render(){
   draw(); showUpdate();
 }
@@ -538,7 +521,6 @@ function draw(){
   const v=$('view'); v.textContent=''; const [type,arg]=path.at(-1)||['home'];
   const q=$('q').value.trim().toLowerCase();
   $('save').hidden=!(type==='dir'&&window.showDirectoryPicker&&!local);
-  if(type==='about'&&!q) return renderAbout(v);
   if(q){
     const found=n=>n.toLowerCase().includes(q);
     const dirs=new Set(); files.forEach(f=>{const s=f.p.split('/');s.slice(0,-1).forEach((n,i)=>{if(found(n)||found(nice(n)))dirs.add(s.slice(0,i+1).join('/'))})});
@@ -706,7 +688,14 @@ function showProgram(f,code){
     const how=el('p',{className:'how'});
     if(py||/in testing/i.test(code)) how.append(el('span',{className:'badge',textContent:t().test}));
     how.append(IOS?(studio?w().howStudio:w().howPy):studio?t().howStudio:t().howPy); box.append(how);
-    const copy=button(t().copy,async()=>{try{await navigator.clipboard.writeText(code);say(t().copied)}catch{say(t().err)}});
+    const copy=button(t().copy,async()=>{
+      let done=true;
+      try{await navigator.clipboard.writeText(code)}
+      catch{ // a page on the home network (http) has no clipboard
+        const x=el('textarea',{value:code,readOnly:true}); $('obody').append(x); x.select(); x.setSelectionRange(0,code.length); done=document.execCommand('copy'); x.remove();
+      }
+      copy.textContent=done?'✓ '+t().copied:t().err; setTimeout(()=>copy.textContent=t().copy,2000);
+    });
     $('ctrl').append(copy,...(IOS?[]:studio?[link(t().mac,STUDIO.mac),link(t().win,STUDIO.win)]:[link('code.pybricks.com ↗','https://code.pybricks.com')]));
   }
   box.append(el('pre',{textContent:code})); $('obody').append(box);
@@ -737,14 +726,13 @@ function labels(){
   showUpdate();
   document.documentElement.lang=lang; $('sub').textContent=t().sub; $('home').textContent=t().home; $('q').placeholder=t().search;
   $('local').textContent=t().local; $('studio').textContent=t().studio+' ↗'; $('studio').href=/Win/i.test(navigator.platform)?STUDIO.win:STUDIO.mac; $('save').textContent=t().save; $('stop').textContent=t().stop;
-  $('about').textContent=ABOUT[lang].title; $('es').classList.toggle('on',lang==='es'); $('en').classList.toggle('on',lang==='en');
+  $('es').classList.toggle('on',lang==='es'); $('en').classList.toggle('on',lang==='en');
   if(files.length) say(local?t().localOn(files.length):t().ready(files.length));
 }
 for(const l of ['es','en']) $(l).onclick=()=>{lang=l;localStorage.setItem('lang',l);labels();render()};
 $('home').onclick=()=>{ if(path.length) go(); else {$('q').value='';render()} };
 $('back').onclick=()=>{ if($('q').value){$('q').value='';render()} else if(path.length) history.back(); };
 $('q').oninput=render;
-$('about').onclick=()=>{ if(path.at(-1)?.[0]!=='about') go(['about']); };
 $('close').onclick=()=>history.back();
 $('stop').onclick=()=>stop=true;
 $('save').onclick=saveSet;
