@@ -2,7 +2,7 @@
 <p align="right"><b>English</b> · <a href="README.es.md">Español</a></p>
 <p align="center"><img src="assets/banner-robots.png" width="100%" alt="LEGO MINDSTORMS Robots: building instructions, programs and videos"></p>
 
-**A free archive of LEGO MINDSTORMS history: 24 sets and 9 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
+**A free archive of LEGO MINDSTORMS history: 25 sets and 9 programmable bricks, from the RCX of 1998 to Robot Inventor and SPIKE Prime.** LEGO has closed many of the pages where these robots lived. Here you can still build them, program them and watch them move.
 
 <p align="center">
 <a href="#droid-developer-kit"><img src="assets/card-microscout.svg" width="10%" alt="Droid Developer Kit"></a>
@@ -11,7 +11,7 @@
 <a href="#spybotics"><img src="assets/card-spybotics.png" width="10%" alt="Spybotics: 4 robots"></a>
 <a href="#nxt"><img src="assets/card-nxt.png" width="10%" alt="NXT: 25 robots"></a>
 <a href="#ev3"><img src="assets/card-ev3.png" width="10%" alt="EV3: 44 robots"></a>
-<a href="#boost"><img src="assets/card-boost.png" width="10%" alt="BOOST: 5 robots"></a>
+<a href="#boost"><img src="assets/card-boost.png" width="10%" alt="BOOST: 8 robots"></a>
 <a href="#robot-inventor"><img src="assets/card-inventor.png" width="10%" alt="Robot Inventor: 26 robots"></a>
 <a href="#spike-prime"><img src="assets/card-spike.png" width="10%" alt="SPIKE Prime: 37 lessons"></a>
 </p>
@@ -26,7 +26,7 @@
 | **Spybotics** | [LEGO MINDSTORMS Spybotics (3806, 3807, 3808, 3809)](#spybotics) |
 | **NXT** | [LEGO MINDSTORMS NXT 2.0 (8547)](#nxt-20-set-8547)<br>[LEGO MINDSTORMS NXT 1.0 (8527)](#nxt-10-set-8527)<br>[LEGO MINDSTORMS Education NXT Resource Set (9695)](#nxt-resource-set) |
 | **EV3** | [LEGO MINDSTORMS EV3 Home Edition (31313)](#ev3-home-set)<br>[More Robots and Robot Remix](#ev3-more-robots-and-robot-remix)<br>[LEGO MINDSTORMS Education EV3 Core Set (45544)](#ev3-education-set)<br>[Design Engineering robots (45544)](#ev3-design-engineering)<br>[LEGO MINDSTORMS Education EV3 Expansion Set (45560)](#ev3-expansion-set)<br>[LEGO MINDSTORMS Education EV3 Space Challenge (45570)](#ev3-space-challenge) |
-| **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost) |
+| **BOOST** | [LEGO BOOST Creative Toolbox (17101)](#boost)<br>[LEGO BOOST Star Wars Droid Commander (75253)](#boost-star-wars) |
 | **Robot Inventor** | [LEGO MINDSTORMS Robot Inventor (51515)](#robot-inventor-set-robots) · [Community models](#robot-inventor-community-models) · [Pybricks versions](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
 | **SPIKE Prime** | [LEGO Education SPIKE Prime (45678)](#spike-prime) · [All the lessons](Lego%20SPIKE%20Prime) |
 | **All** | [Find by language](#find-by-language) · [License](#license) |
@@ -37,7 +37,7 @@
 
 ## 🏆 What we have achieved
 
-- **24 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
+- **25 sets in one place**, each with its own page and pictures: MicroScout, Scout, RCX, Spybotics, NXT, EV3, BOOST, Robot Inventor and SPIKE Prime.
 - **More than 450 PDFs, 700 videos and 700 programs**, sorted by set and by robot.
 - **The 12 bonus models of NXT 2.0 together again**, all with building instructions. LEGO no longer has them on its site.
 - **Old programs in open languages**: NQC for the RCX, NXC for the NXT and Pybricks for the EV3 Home, EV3 Education and Robot Inventor. The new versions are marked *in testing* until they run on a real robot.
@@ -407,6 +407,20 @@ The five models of the BOOST Creative Toolbox, with their complete PDF instructi
 
 <p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
 
+<a name="boost-star-wars"></a>
+
+## LEGO BOOST Star Wars Droid Commander (75253)
+
+The three droids of the set, with their PDF instructions, and a Pybricks program for R2-D2. **[See every model →](Lego%20BOOST%20Star%20Wars)**
+
+<table><tr>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><img src="Lego%20BOOST%20Star%20Wars/R2-D2/R2-D2.jpg" height="120" alt="R2-D2"></a><br><a href="Lego%20BOOST%20Star%20Wars/R2-D2"><b>R2-D2</b></a><br><sub>Pybricks program</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Gonk%20Droid/Gonk%20Droid.jpg" height="120" alt="Gonk Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Gonk%20Droid"><b>Gonk Droid</b></a><br><sub>Display version, no hub</sub></td>
+<td align="center" valign="top" width="33%"><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><img src="Lego%20BOOST%20Star%20Wars/Mouse%20Droid/Mouse%20Droid.jpg" height="120" alt="Mouse Droid"></a><br><a href="Lego%20BOOST%20Star%20Wars/Mouse%20Droid"><b>Mouse Droid</b></a><br><sub>Display version, no hub</sub></td>
+</tr></table>
+
+<p align="right"><a href="#lego-mindstorms-robots">↑ Back to top</a></p>
+
 <a name="robot-inventor"></a>
 
 ## LEGO MINDSTORMS Robot Inventor (51515)
@@ -494,7 +508,7 @@ The 37 lessons of the LEGO Education SPIKE Prime set (45678), with building vide
 
 | Language | Hardware | Projects |
 |---|---|---|
-| **Pybricks** (MicroPython) | EV3, Technic Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 Home: all the programs (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lessons and space missions (test)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) |
+| **Pybricks** (MicroPython) | EV3, Technic Hub, BOOST Move Hub, Robot Inventor | [Robot Arm H25 v2](pybricks/robot-arm-h25) · [Doodlebot](pybricks/doodlebot) · [EV3 Home: all the programs (test)](Lego%20EV3%20Home/README.md#-pybricks-versions-test) · [EV3 Education: 25 robots, lessons and space missions (test)](Lego%20EV3%20Education/README.md#-pybricks-versions-test) · [Robot Inventor programs (test)](Lego%20Robot%20Inventor/README.md#-pybricks-versions-test) · [BOOST R2-D2](Lego%20BOOST%20Star%20Wars/README.md) |
 | **Word Blocks and Python** | Robot Inventor | [Robots of the set](Lego%20Robot%20Inventor/Robots%20del%20set) · [Community models](Lego%20Robot%20Inventor/Community) |
 | **SPIKE App 3** (word blocks) | SPIKE Prime | [Lessons of the SPIKE Prime set](Lego%20SPIKE%20Prime) |
 | **EV3-G** (LabVIEW) | EV3 | [Robots of the EV3 Home set](Lego%20EV3%20Home) · [EV3 Education: Design Engineering, Expansion Set, Space Challenge](Lego%20EV3%20Education/README.md) |
@@ -511,6 +525,6 @@ Want to write your own? Try [BrickCode Studio](https://github.com/JimBolanos/bri
 
 Building instructions for the Battle Droid on STAP and the AAT Battle Tank: © their author, **Arturo Moncada-Torres** (@amoncadatorres). Arturo Moncada-Torres is the author of only two PDFs: the Battle Droid on STAP and the AAT Battle Tank building instructions. The other manuals, pictures and videos of these sets are LEGO's.
 
-The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego BOOST/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/`, `Lego NXT Education/`, `Lego Spybotics/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [NXT Education](Lego%20NXT%20Education/README.md#-credits) · [Spybotics](Lego%20Spybotics/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
+The `Lego Robot Inventor/`, `Lego EV3 Home/`, `Lego EV3 Education/`, `Lego BOOST/`, `Lego BOOST Star Wars/`, `Lego RCX 2.0/`, `Lego RCX 1.0/`, `Lego RCX Ultimate Builders Set/`, `Lego Scout Robotics Discovery Set/`, `Lego NXT 1.0/`, `Lego NXT 2.0/`, `Lego NXT Education/`, `Lego Spybotics/` and `Lego SPIKE Prime/` folders are not covered by this license. See their credits: [Robot Inventor](Lego%20Robot%20Inventor/README.md#-credits) · [EV3 Home](Lego%20EV3%20Home/README.md#-credits) · [EV3 Education](Lego%20EV3%20Education/README.md#-credits) · [NXT 1.0](Lego%20NXT%201.0/README.md) · [NXT 2.0](Lego%20NXT%202.0/README.md#-credits) · [NXT Education](Lego%20NXT%20Education/README.md#-credits) · [Spybotics](Lego%20Spybotics/README.md#-credits) · [SPIKE Prime](Lego%20SPIKE%20Prime/README.md#-credits).
 
 <sub>LEGO® and MINDSTORMS® are trademarks of the LEGO Group, which does not sponsor or endorse this repository.</sub>
